@@ -1,0 +1,237 @@
+{
+ "instance": "data_m50",
+ "code_version": "r_a_patched",
+ "mip_gap": "1e-6",
+ "solver": "Gurobi",
+ "eps_exact": [
+  [
+   95.68,
+   2223.383520000003,
+   95.65253427263673
+  ],
+  [
+   96.885,
+   2056.181260000003,
+   96.86510360669486
+  ],
+  [
+   98.067,
+   1939.7353600000015,
+   98.04686632090161
+  ],
+  [
+   99.191,
+   1882.0488000000005,
+   99.18822629878996
+  ],
+  [
+   100.412,
+   1816.5993,
+   100.3802151047601
+  ],
+  [
+   101.541,
+   1779.620220000002,
+   101.52629817534537
+  ],
+  [
+   102.785,
+   1730.0432800000017,
+   102.77821386851556
+  ],
+  [
+   103.897,
+   1708.3075400000012,
+   103.8732738336409
+  ],
+  [
+   104.607,
+   1699.2432800000013,
+   104.60552318960755
+  ],
+  [
+   105.777,
+   1689.713420000001,
+   105.65471481481484
+  ]
+ ],
+ "heur": [
+  [
+   1702.4,
+   103.691
+  ],
+  [
+   1715.3,
+   102.477
+  ],
+  [
+   1782.4,
+   101.271
+  ],
+  [
+   1800.7,
+   100.198
+  ],
+  [
+   1864.5,
+   99.082
+  ],
+  [
+   1942.6,
+   97.962
+  ],
+  [
+   2047.8,
+   96.758
+  ],
+  [
+   2292.5,
+   95.645
+  ],
+  [
+   3970.6,
+   94.521
+  ]
+ ],
+ "points_detail": [
+  {
+   "eps": 95.68,
+   "f1_orig_rounded": 2292.525800000003,
+   "f1_new_raw": 2223.383520000003,
+   "f2_actual": 95.65253427263673,
+   "best_bound": 2223.38352,
+   "incumbent": 2223.38352,
+   "actual_gap_pct": 0.0,
+   "status": "OPTIMAL",
+   "status_code": 2,
+   "runtime_s": 1.082,
+   "delta_f1_vs_orig": -69.14228
+  },
+  {
+   "eps": 96.885,
+   "f1_orig_rounded": 2046.0734800000027,
+   "f1_new_raw": 2056.181260000003,
+   "f2_actual": 96.86510360669486,
+   "best_bound": 2056.18126,
+   "incumbent": 2056.18126,
+   "actual_gap_pct": 0.0,
+   "status": "OPTIMAL",
+   "status_code": 2,
+   "runtime_s": 0.657,
+   "delta_f1_vs_orig": 10.10778
+  },
+  {
+   "eps": 98.067,
+   "f1_orig_rounded": 1922.429620000001,
+   "f1_new_raw": 1939.7353600000015,
+   "f2_actual": 98.04686632090161,
+   "best_bound": 1939.7353599999992,
+   "incumbent": 1939.7353599999992,
+   "actual_gap_pct": 0.0,
+   "status": "OPTIMAL",
+   "status_code": 2,
+   "runtime_s": 1.187,
+   "delta_f1_vs_orig": 17.30574
+  },
+  {
+   "eps": 99.191,
+   "f1_orig_rounded": 1862.9210600000015,
+   "f1_new_raw": 1882.0488000000005,
+   "f2_actual": 99.18822629878996,
+   "best_bound": 1882.0488,
+   "incumbent": 1882.0488,
+   "actual_gap_pct": 0.0,
+   "status": "OPTIMAL",
+   "status_code": 2,
+   "runtime_s": 1.635,
+   "delta_f1_vs_orig": 19.12774
+  },
+  {
+   "eps": 100.412,
+   "f1_orig_rounded": 1797.1541599999998,
+   "f1_new_raw": 1816.5993,
+   "f2_actual": 100.3802151047601,
+   "best_bound": 1816.5992999999999,
+   "incumbent": 1816.5992999999999,
+   "actual_gap_pct": 0.0,
+   "status": "OPTIMAL",
+   "status_code": 2,
+   "runtime_s": 1.702,
+   "delta_f1_vs_orig": 19.44514
+  },
+  {
+   "eps": 101.541,
+   "f1_orig_rounded": 1777.9157200000018,
+   "f1_new_raw": 1779.620220000002,
+   "f2_actual": 101.52629817534537,
+   "best_bound": 1779.6202200000002,
+   "incumbent": 1779.6202200000002,
+   "actual_gap_pct": 0.0,
+   "status": "OPTIMAL",
+   "status_code": 2,
+   "runtime_s": 2.573,
+   "delta_f1_vs_orig": 1.7045
+  },
+  {
+   "eps": 102.785,
+   "f1_orig_rounded": 1710.0754600000018,
+   "f1_new_raw": 1730.0432800000017,
+   "f2_actual": 102.77821386851556,
+   "best_bound": 1730.0432799999996,
+   "incumbent": 1730.0432799999996,
+   "actual_gap_pct": 0.0,
+   "status": "OPTIMAL",
+   "status_code": 2,
+   "runtime_s": 2.168,
+   "delta_f1_vs_orig": 19.96782
+  },
+  {
+   "eps": 103.897,
+   "f1_orig_rounded": 1702.5468800000015,
+   "f1_new_raw": 1708.3075400000012,
+   "f2_actual": 103.8732738336409,
+   "best_bound": 1708.3075399999998,
+   "incumbent": 1708.30754,
+   "actual_gap_pct": 0.0,
+   "status": "OPTIMAL",
+   "status_code": 2,
+   "runtime_s": 1.955,
+   "delta_f1_vs_orig": 5.76066
+  },
+  {
+   "eps": 104.607,
+   "f1_orig_rounded": 1699.3576600000015,
+   "f1_new_raw": 1699.2432800000013,
+   "f2_actual": 104.60552318960755,
+   "best_bound": 1699.24328,
+   "incumbent": 1699.2432800000004,
+   "actual_gap_pct": 0.0,
+   "status": "OPTIMAL",
+   "status_code": 2,
+   "runtime_s": 2.03,
+   "delta_f1_vs_orig": -0.11438
+  },
+  {
+   "eps": 105.777,
+   "f1_orig_rounded": 1697.135040000002,
+   "f1_new_raw": 1689.713420000001,
+   "f2_actual": 105.65471481481484,
+   "best_bound": 1689.7134199999998,
+   "incumbent": 1689.7134199999998,
+   "actual_gap_pct": 0.0,
+   "status": "OPTIMAL",
+   "status_code": 2,
+   "runtime_s": 1.877,
+   "delta_f1_vs_orig": -7.42162
+  }
+ ],
+ "all_optimal": true,
+ "hv_exact": 35977.1,
+ "hv_heur": 36205.3,
+ "hv_ratio_pct": 100.6,
+ "igd": 0.0404,
+ "perpoint_gap_mean": 0.0936,
+ "perpoint_gap_max": 3.1086,
+ "perpoint_gap_min": -0.9324,
+ "total_time_s": 46.85
+}

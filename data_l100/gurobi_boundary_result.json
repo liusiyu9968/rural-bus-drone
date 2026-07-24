@@ -1,0 +1,28 @@
+{
+ "experiment": "Gurobi精确求解崩溃边界测试",
+ "purpose": "论证MOEA/D-ALNS启发式算法必要性的前提数据(回应审稿人'只有小规模不严谨'质疑)",
+ "date": "2026-07-02",
+ "seed": 20260701,
+ "config": {
+  "MAXLEN": 2,
+  "RANGE_KM": 9.0,
+  "solver": "gurobipy 13.0.1",
+  "time_limit_per_solve_s": "120-240",
+  "note": "耗时含任务列枚举+时空网络构建+ε-约束多次求解"
+ },
+ "results": [
+  {"scale": "s30", "customers": 30, "stations": 5, "R_enum": 8520,   "R_feasible": 386,   "NST": 855,  "solve_time_s": 2.1,   "status": "OPTIMAL", "pareto_pts": 1, "min_f1": 1410.0},
+  {"scale": "m50", "customers": 50, "stations": 7, "R_enum": 107013, "R_feasible": 5291,  "NST": 1987, "solve_time_s": 27.8,  "status": "OPTIMAL", "pareto_pts": 3, "min_f1": 2310.0},
+  {"scale": "m75", "customers": 75, "stations": 8, "R_enum": 317402, "R_feasible": 21754, "NST": 2671, "solve_time_s": 136.6, "status": "OPTIMAL", "pareto_pts": 5, "min_f1": 2443.7},
+  {"scale": "l100","customers": 100,"stations": 10,"R_enum": ">1e6(估749628组合×~50起飞时刻)", "R_feasible": null, "NST": null, "solve_time_s": ">590", "status": "CRASHED_KILLED", "pareto_pts": null, "min_f1": null},
+  {"scale": "l150","customers": 150,"stations": 12,"R_enum": "更大", "R_feasible": null, "NST": null, "solve_time_s": null, "status": "NOT_TESTED_必然崩溃", "pareto_pts": null, "min_f1": null}
+ ],
+ "l100_diagnosis": {
+  "cand_customers_per_station": {"D_gaoxu": 5, "D_yanji": 40, "D_longmiao": 8, "D_tongyang": 23, "D_xinhe": 77, "D_miaotou": 77, "D_nietou": 82, "D_zhaxia": 60, "D_fenshui": 58},
+  "combo_without_launchtime": 749628,
+  "root_cause": "候选客户密集起降站(埝头82/新河77/庙头77)在MAXLEN=2下排列组合达75万,再×每站~50起飞时刻→千万级任务列,Gurobi建模阶段即卡死"
+ },
+ "crash_boundary": "M75(75客户,可解137s) 与 L100(100客户,>590s崩溃) 之间",
+ "explosion_curve": "R_enum: 8520->107013(12.6x)->317402(3x)->1e6+; 耗时: 2.1s->27.8s->136.6s->崩溃",
+ "conclusion_for_paper": "精确求解在75客户尚可(137s),100客户即因任务列组合爆炸无法在10分钟内建模求解,故大规模必须依赖启发式算法。此曲线自证MOEA/D-ALNS存在价值,反驳'Gurobi都能解要启发式干嘛'质疑。"
+}

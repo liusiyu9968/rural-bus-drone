@@ -1,0 +1,46 @@
+{
+ "meta": {
+  "instance": "sparse",
+  "note": "G0全覆盖;低成本高服务损失",
+  "N_aux_max": 3
+ },
+ "routes": [
+  {
+   "route_id": "g1",
+   "villages": [
+    "C_s1",
+    "C_s2",
+    "C_s3",
+    "C_s4"
+   ],
+   "cost_aux": 210.0,
+   "loss_aux": 12.8
+  },
+  {
+   "route_id": "g2",
+   "villages": [
+    "C_s5",
+    "C_s6",
+    "C_s7",
+    "C_s8"
+   ],
+   "cost_aux": 210.0,
+   "loss_aux": 12.8
+  },
+  {
+   "route_id": "g_all",
+   "villages": [
+    "C_s1",
+    "C_s2",
+    "C_s3",
+    "C_s4",
+    "C_s5",
+    "C_s6",
+    "C_s7",
+    "C_s8"
+   ],
+   "cost_aux": 420.0,
+   "loss_aux": 25.6
+  }
+ ]
+}

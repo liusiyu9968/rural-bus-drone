@@ -1,0 +1,18 @@
+{
+ "meta": {
+  "instance": "m50_m0",
+  "view": "系统增量"
+ },
+ "cargo": {
+  "c_unit_bl_per_kg": 0.05,
+  "c_hold_d_per_kg_min": 0.002,
+  "c_hold_u_per_kg_min": 0.002,
+  "c_hold_a_per_kg_min": 0.0
+ },
+ "ride": {
+  "c_ride_arc": 0.0
+ },
+ "penalty": {
+  "c_pen_per_min_kg": 0.3
+ }
+}

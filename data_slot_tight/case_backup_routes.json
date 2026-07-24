@@ -1,0 +1,61 @@
+{
+ "meta": {
+  "instance": "slot_tight",
+  "note": "G0全覆盖;低成本高服务损失",
+  "N_aux_max": 4
+ },
+ "routes": [
+  {
+   "route_id": "g1",
+   "villages": [
+    "C_h1",
+    "C_h2",
+    "C_h3",
+    "C_h4"
+   ],
+   "cost_aux": 210.0,
+   "loss_aux": 12.8
+  },
+  {
+   "route_id": "g2",
+   "villages": [
+    "C_h5",
+    "C_h6",
+    "C_h7",
+    "C_h8"
+   ],
+   "cost_aux": 210.0,
+   "loss_aux": 12.8
+  },
+  {
+   "route_id": "g3",
+   "villages": [
+    "C_h9",
+    "C_h10",
+    "C_h11",
+    "C_h12"
+   ],
+   "cost_aux": 210.0,
+   "loss_aux": 12.8
+  },
+  {
+   "route_id": "g_all",
+   "villages": [
+    "C_h1",
+    "C_h2",
+    "C_h3",
+    "C_h4",
+    "C_h5",
+    "C_h6",
+    "C_h7",
+    "C_h8",
+    "C_h9",
+    "C_h10",
+    "C_h11",
+    "C_h12"
+   ],
+   "cost_aux": 600.0,
+   "loss_aux": 38.4
+  }
+ ]
+}

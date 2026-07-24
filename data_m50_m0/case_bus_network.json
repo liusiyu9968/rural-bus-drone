@@ -1,0 +1,5752 @@
+{
+ "meta": {
+  "instance": "m50_m0",
+  "coord_system": "WGS84",
+  "cruise_kmh": {
+   "urban": 25.0,
+   "rural": 30.0
+  },
+  "dwell_min": {
+   "S0": 5,
+   "D_gaoxu": 3,
+   "D_yanji": 3,
+   "D_longmiao": 3,
+   "D_tongyang": 3,
+   "D_xinhe": 3,
+   "D_miaotou": 3
+  },
+  "timing_note": "起降站串成走廊,站间时刻haversine×1.3÷巡航反推",
+  "Qbar": 187.5,
+  "Hbar": 3
+ },
+ "routes": {
+  "R_main": {
+   "name": "主干走廊",
+   "stations_fwd": [
+    "S0",
+    "D_miaotou",
+    "D_xinhe",
+    "D_tongyang",
+    "D_longmiao",
+    "D_yanji",
+    "D_gaoxu"
+   ],
+   "stations_bwd": [
+    "D_gaoxu",
+    "D_yanji",
+    "D_longmiao",
+    "D_tongyang",
+    "D_xinhe",
+    "D_miaotou",
+    "S0"
+   ],
+   "headway_min": 20,
+   "service_window": [
+    "06:00",
+    "18:30"
+   ]
+  }
+ },
+ "trips": [
+  {
+   "trip_id": "R_main_fwd_t1",
+   "route": "R_main",
+   "direction": "+1",
+   "stops": [
+    {
+     "station": "S0",
+     "arr": null,
+     "dep": "06:00"
+    },
+    {
+     "station": "D_miaotou",
+     "arr": "06:44",
+     "dep": "06:47"
+    },
+    {
+     "station": "D_xinhe",
+     "arr": "07:00",
+     "dep": "07:03"
+    },
+    {
+     "station": "D_tongyang",
+     "arr": "07:30",
+     "dep": "07:33"
+    },
+    {
+     "station": "D_longmiao",
+     "arr": "07:41",
+     "dep": "07:44"
+    },
+    {
+     "station": "D_yanji",
+     "arr": "08:24",
+     "dep": "08:27"
+    },
+    {
+     "station": "D_gaoxu",
+     "arr": "09:01",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "S0->D_miaotou",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_miaotou->D_xinhe",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_xinhe->D_tongyang",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_tongyang->D_longmiao",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_longmiao->D_yanji",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_yanji->D_gaoxu",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    }
+   ]
+  },
+  {
+   "trip_id": "R_main_fwd_t2",
+   "route": "R_main",
+   "direction": "+1",
+   "stops": [
+    {
+     "station": "S0",
+     "arr": null,
+     "dep": "06:20"
+    },
+    {
+     "station": "D_miaotou",
+     "arr": "07:04",
+     "dep": "07:07"
+    },
+    {
+     "station": "D_xinhe",
+     "arr": "07:20",
+     "dep": "07:23"
+    },
+    {
+     "station": "D_tongyang",
+     "arr": "07:50",
+     "dep": "07:53"
+    },
+    {
+     "station": "D_longmiao",
+     "arr": "08:01",
+     "dep": "08:04"
+    },
+    {
+     "station": "D_yanji",
+     "arr": "08:44",
+     "dep": "08:47"
+    },
+    {
+     "station": "D_gaoxu",
+     "arr": "09:21",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "S0->D_miaotou",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_miaotou->D_xinhe",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_xinhe->D_tongyang",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_tongyang->D_longmiao",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_longmiao->D_yanji",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_yanji->D_gaoxu",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    }
+   ]
+  },
+  {
+   "trip_id": "R_main_fwd_t3",
+   "route": "R_main",
+   "direction": "+1",
+   "stops": [
+    {
+     "station": "S0",
+     "arr": null,
+     "dep": "06:40"
+    },
+    {
+     "station": "D_miaotou",
+     "arr": "07:24",
+     "dep": "07:27"
+    },
+    {
+     "station": "D_xinhe",
+     "arr": "07:40",
+     "dep": "07:43"
+    },
+    {
+     "station": "D_tongyang",
+     "arr": "08:10",
+     "dep": "08:13"
+    },
+    {
+     "station": "D_longmiao",
+     "arr": "08:21",
+     "dep": "08:24"
+    },
+    {
+     "station": "D_yanji",
+     "arr": "09:04",
+     "dep": "09:07"
+    },
+    {
+     "station": "D_gaoxu",
+     "arr": "09:41",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "S0->D_miaotou",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_miaotou->D_xinhe",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_xinhe->D_tongyang",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_tongyang->D_longmiao",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_longmiao->D_yanji",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_yanji->D_gaoxu",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    }
+   ]
+  },
+  {
+   "trip_id": "R_main_fwd_t4",
+   "route": "R_main",
+   "direction": "+1",
+   "stops": [
+    {
+     "station": "S0",
+     "arr": null,
+     "dep": "07:00"
+    },
+    {
+     "station": "D_miaotou",
+     "arr": "07:44",
+     "dep": "07:47"
+    },
+    {
+     "station": "D_xinhe",
+     "arr": "08:00",
+     "dep": "08:03"
+    },
+    {
+     "station": "D_tongyang",
+     "arr": "08:30",
+     "dep": "08:33"
+    },
+    {
+     "station": "D_longmiao",
+     "arr": "08:41",
+     "dep": "08:44"
+    },
+    {
+     "station": "D_yanji",
+     "arr": "09:24",
+     "dep": "09:27"
+    },
+    {
+     "station": "D_gaoxu",
+     "arr": "10:01",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "S0->D_miaotou",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_miaotou->D_xinhe",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_xinhe->D_tongyang",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_tongyang->D_longmiao",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_longmiao->D_yanji",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_yanji->D_gaoxu",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    }
+   ]
+  },
+  {
+   "trip_id": "R_main_fwd_t5",
+   "route": "R_main",
+   "direction": "+1",
+   "stops": [
+    {
+     "station": "S0",
+     "arr": null,
+     "dep": "07:20"
+    },
+    {
+     "station": "D_miaotou",
+     "arr": "08:04",
+     "dep": "08:07"
+    },
+    {
+     "station": "D_xinhe",
+     "arr": "08:20",
+     "dep": "08:23"
+    },
+    {
+     "station": "D_tongyang",
+     "arr": "08:50",
+     "dep": "08:53"
+    },
+    {
+     "station": "D_longmiao",
+     "arr": "09:01",
+     "dep": "09:04"
+    },
+    {
+     "station": "D_yanji",
+     "arr": "09:44",
+     "dep": "09:47"
+    },
+    {
+     "station": "D_gaoxu",
+     "arr": "10:21",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "S0->D_miaotou",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_miaotou->D_xinhe",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_xinhe->D_tongyang",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_tongyang->D_longmiao",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_longmiao->D_yanji",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_yanji->D_gaoxu",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    }
+   ]
+  },
+  {
+   "trip_id": "R_main_fwd_t6",
+   "route": "R_main",
+   "direction": "+1",
+   "stops": [
+    {
+     "station": "S0",
+     "arr": null,
+     "dep": "07:40"
+    },
+    {
+     "station": "D_miaotou",
+     "arr": "08:24",
+     "dep": "08:27"
+    },
+    {
+     "station": "D_xinhe",
+     "arr": "08:40",
+     "dep": "08:43"
+    },
+    {
+     "station": "D_tongyang",
+     "arr": "09:10",
+     "dep": "09:13"
+    },
+    {
+     "station": "D_longmiao",
+     "arr": "09:21",
+     "dep": "09:24"
+    },
+    {
+     "station": "D_yanji",
+     "arr": "10:04",
+     "dep": "10:07"
+    },
+    {
+     "station": "D_gaoxu",
+     "arr": "10:41",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "S0->D_miaotou",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_miaotou->D_xinhe",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_xinhe->D_tongyang",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_tongyang->D_longmiao",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_longmiao->D_yanji",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_yanji->D_gaoxu",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    }
+   ]
+  },
+  {
+   "trip_id": "R_main_fwd_t7",
+   "route": "R_main",
+   "direction": "+1",
+   "stops": [
+    {
+     "station": "S0",
+     "arr": null,
+     "dep": "08:00"
+    },
+    {
+     "station": "D_miaotou",
+     "arr": "08:44",
+     "dep": "08:47"
+    },
+    {
+     "station": "D_xinhe",
+     "arr": "09:00",
+     "dep": "09:03"
+    },
+    {
+     "station": "D_tongyang",
+     "arr": "09:30",
+     "dep": "09:33"
+    },
+    {
+     "station": "D_longmiao",
+     "arr": "09:41",
+     "dep": "09:44"
+    },
+    {
+     "station": "D_yanji",
+     "arr": "10:24",
+     "dep": "10:27"
+    },
+    {
+     "station": "D_gaoxu",
+     "arr": "11:01",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "S0->D_miaotou",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_miaotou->D_xinhe",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_xinhe->D_tongyang",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_tongyang->D_longmiao",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_longmiao->D_yanji",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_yanji->D_gaoxu",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    }
+   ]
+  },
+  {
+   "trip_id": "R_main_fwd_t8",
+   "route": "R_main",
+   "direction": "+1",
+   "stops": [
+    {
+     "station": "S0",
+     "arr": null,
+     "dep": "08:20"
+    },
+    {
+     "station": "D_miaotou",
+     "arr": "09:04",
+     "dep": "09:07"
+    },
+    {
+     "station": "D_xinhe",
+     "arr": "09:20",
+     "dep": "09:23"
+    },
+    {
+     "station": "D_tongyang",
+     "arr": "09:50",
+     "dep": "09:53"
+    },
+    {
+     "station": "D_longmiao",
+     "arr": "10:01",
+     "dep": "10:04"
+    },
+    {
+     "station": "D_yanji",
+     "arr": "10:44",
+     "dep": "10:47"
+    },
+    {
+     "station": "D_gaoxu",
+     "arr": "11:21",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "S0->D_miaotou",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_miaotou->D_xinhe",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_xinhe->D_tongyang",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_tongyang->D_longmiao",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_longmiao->D_yanji",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_yanji->D_gaoxu",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    }
+   ]
+  },
+  {
+   "trip_id": "R_main_fwd_t9",
+   "route": "R_main",
+   "direction": "+1",
+   "stops": [
+    {
+     "station": "S0",
+     "arr": null,
+     "dep": "08:40"
+    },
+    {
+     "station": "D_miaotou",
+     "arr": "09:24",
+     "dep": "09:27"
+    },
+    {
+     "station": "D_xinhe",
+     "arr": "09:40",
+     "dep": "09:43"
+    },
+    {
+     "station": "D_tongyang",
+     "arr": "10:10",
+     "dep": "10:13"
+    },
+    {
+     "station": "D_longmiao",
+     "arr": "10:21",
+     "dep": "10:24"
+    },
+    {
+     "station": "D_yanji",
+     "arr": "11:04",
+     "dep": "11:07"
+    },
+    {
+     "station": "D_gaoxu",
+     "arr": "11:41",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "S0->D_miaotou",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_miaotou->D_xinhe",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_xinhe->D_tongyang",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_tongyang->D_longmiao",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_longmiao->D_yanji",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_yanji->D_gaoxu",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    }
+   ]
+  },
+  {
+   "trip_id": "R_main_fwd_t10",
+   "route": "R_main",
+   "direction": "+1",
+   "stops": [
+    {
+     "station": "S0",
+     "arr": null,
+     "dep": "09:00"
+    },
+    {
+     "station": "D_miaotou",
+     "arr": "09:44",
+     "dep": "09:47"
+    },
+    {
+     "station": "D_xinhe",
+     "arr": "10:00",
+     "dep": "10:03"
+    },
+    {
+     "station": "D_tongyang",
+     "arr": "10:30",
+     "dep": "10:33"
+    },
+    {
+     "station": "D_longmiao",
+     "arr": "10:41",
+     "dep": "10:44"
+    },
+    {
+     "station": "D_yanji",
+     "arr": "11:24",
+     "dep": "11:27"
+    },
+    {
+     "station": "D_gaoxu",
+     "arr": "12:01",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "S0->D_miaotou",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_miaotou->D_xinhe",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_xinhe->D_tongyang",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_tongyang->D_longmiao",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_longmiao->D_yanji",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_yanji->D_gaoxu",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    }
+   ]
+  },
+  {
+   "trip_id": "R_main_fwd_t11",
+   "route": "R_main",
+   "direction": "+1",
+   "stops": [
+    {
+     "station": "S0",
+     "arr": null,
+     "dep": "09:20"
+    },
+    {
+     "station": "D_miaotou",
+     "arr": "10:04",
+     "dep": "10:07"
+    },
+    {
+     "station": "D_xinhe",
+     "arr": "10:20",
+     "dep": "10:23"
+    },
+    {
+     "station": "D_tongyang",
+     "arr": "10:50",
+     "dep": "10:53"
+    },
+    {
+     "station": "D_longmiao",
+     "arr": "11:01",
+     "dep": "11:04"
+    },
+    {
+     "station": "D_yanji",
+     "arr": "11:44",
+     "dep": "11:47"
+    },
+    {
+     "station": "D_gaoxu",
+     "arr": "12:21",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "S0->D_miaotou",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_miaotou->D_xinhe",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_xinhe->D_tongyang",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_tongyang->D_longmiao",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_longmiao->D_yanji",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_yanji->D_gaoxu",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    }
+   ]
+  },
+  {
+   "trip_id": "R_main_fwd_t12",
+   "route": "R_main",
+   "direction": "+1",
+   "stops": [
+    {
+     "station": "S0",
+     "arr": null,
+     "dep": "09:40"
+    },
+    {
+     "station": "D_miaotou",
+     "arr": "10:24",
+     "dep": "10:27"
+    },
+    {
+     "station": "D_xinhe",
+     "arr": "10:40",
+     "dep": "10:43"
+    },
+    {
+     "station": "D_tongyang",
+     "arr": "11:10",
+     "dep": "11:13"
+    },
+    {
+     "station": "D_longmiao",
+     "arr": "11:21",
+     "dep": "11:24"
+    },
+    {
+     "station": "D_yanji",
+     "arr": "12:04",
+     "dep": "12:07"
+    },
+    {
+     "station": "D_gaoxu",
+     "arr": "12:41",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "S0->D_miaotou",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_miaotou->D_xinhe",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_xinhe->D_tongyang",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_tongyang->D_longmiao",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_longmiao->D_yanji",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_yanji->D_gaoxu",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    }
+   ]
+  },
+  {
+   "trip_id": "R_main_fwd_t13",
+   "route": "R_main",
+   "direction": "+1",
+   "stops": [
+    {
+     "station": "S0",
+     "arr": null,
+     "dep": "10:00"
+    },
+    {
+     "station": "D_miaotou",
+     "arr": "10:44",
+     "dep": "10:47"
+    },
+    {
+     "station": "D_xinhe",
+     "arr": "11:00",
+     "dep": "11:03"
+    },
+    {
+     "station": "D_tongyang",
+     "arr": "11:30",
+     "dep": "11:33"
+    },
+    {
+     "station": "D_longmiao",
+     "arr": "11:41",
+     "dep": "11:44"
+    },
+    {
+     "station": "D_yanji",
+     "arr": "12:24",
+     "dep": "12:27"
+    },
+    {
+     "station": "D_gaoxu",
+     "arr": "13:01",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "S0->D_miaotou",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_miaotou->D_xinhe",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_xinhe->D_tongyang",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_tongyang->D_longmiao",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_longmiao->D_yanji",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_yanji->D_gaoxu",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    }
+   ]
+  },
+  {
+   "trip_id": "R_main_fwd_t14",
+   "route": "R_main",
+   "direction": "+1",
+   "stops": [
+    {
+     "station": "S0",
+     "arr": null,
+     "dep": "10:20"
+    },
+    {
+     "station": "D_miaotou",
+     "arr": "11:04",
+     "dep": "11:07"
+    },
+    {
+     "station": "D_xinhe",
+     "arr": "11:20",
+     "dep": "11:23"
+    },
+    {
+     "station": "D_tongyang",
+     "arr": "11:50",
+     "dep": "11:53"
+    },
+    {
+     "station": "D_longmiao",
+     "arr": "12:01",
+     "dep": "12:04"
+    },
+    {
+     "station": "D_yanji",
+     "arr": "12:44",
+     "dep": "12:47"
+    },
+    {
+     "station": "D_gaoxu",
+     "arr": "13:21",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "S0->D_miaotou",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_miaotou->D_xinhe",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_xinhe->D_tongyang",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_tongyang->D_longmiao",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_longmiao->D_yanji",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_yanji->D_gaoxu",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    }
+   ]
+  },
+  {
+   "trip_id": "R_main_fwd_t15",
+   "route": "R_main",
+   "direction": "+1",
+   "stops": [
+    {
+     "station": "S0",
+     "arr": null,
+     "dep": "10:40"
+    },
+    {
+     "station": "D_miaotou",
+     "arr": "11:24",
+     "dep": "11:27"
+    },
+    {
+     "station": "D_xinhe",
+     "arr": "11:40",
+     "dep": "11:43"
+    },
+    {
+     "station": "D_tongyang",
+     "arr": "12:10",
+     "dep": "12:13"
+    },
+    {
+     "station": "D_longmiao",
+     "arr": "12:21",
+     "dep": "12:24"
+    },
+    {
+     "station": "D_yanji",
+     "arr": "13:04",
+     "dep": "13:07"
+    },
+    {
+     "station": "D_gaoxu",
+     "arr": "13:41",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "S0->D_miaotou",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_miaotou->D_xinhe",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_xinhe->D_tongyang",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_tongyang->D_longmiao",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_longmiao->D_yanji",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_yanji->D_gaoxu",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    }
+   ]
+  },
+  {
+   "trip_id": "R_main_fwd_t16",
+   "route": "R_main",
+   "direction": "+1",
+   "stops": [
+    {
+     "station": "S0",
+     "arr": null,
+     "dep": "11:00"
+    },
+    {
+     "station": "D_miaotou",
+     "arr": "11:44",
+     "dep": "11:47"
+    },
+    {
+     "station": "D_xinhe",
+     "arr": "12:00",
+     "dep": "12:03"
+    },
+    {
+     "station": "D_tongyang",
+     "arr": "12:30",
+     "dep": "12:33"
+    },
+    {
+     "station": "D_longmiao",
+     "arr": "12:41",
+     "dep": "12:44"
+    },
+    {
+     "station": "D_yanji",
+     "arr": "13:24",
+     "dep": "13:27"
+    },
+    {
+     "station": "D_gaoxu",
+     "arr": "14:01",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "S0->D_miaotou",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_miaotou->D_xinhe",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_xinhe->D_tongyang",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_tongyang->D_longmiao",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_longmiao->D_yanji",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_yanji->D_gaoxu",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    }
+   ]
+  },
+  {
+   "trip_id": "R_main_fwd_t17",
+   "route": "R_main",
+   "direction": "+1",
+   "stops": [
+    {
+     "station": "S0",
+     "arr": null,
+     "dep": "11:20"
+    },
+    {
+     "station": "D_miaotou",
+     "arr": "12:04",
+     "dep": "12:07"
+    },
+    {
+     "station": "D_xinhe",
+     "arr": "12:20",
+     "dep": "12:23"
+    },
+    {
+     "station": "D_tongyang",
+     "arr": "12:50",
+     "dep": "12:53"
+    },
+    {
+     "station": "D_longmiao",
+     "arr": "13:01",
+     "dep": "13:04"
+    },
+    {
+     "station": "D_yanji",
+     "arr": "13:44",
+     "dep": "13:47"
+    },
+    {
+     "station": "D_gaoxu",
+     "arr": "14:21",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "S0->D_miaotou",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_miaotou->D_xinhe",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_xinhe->D_tongyang",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_tongyang->D_longmiao",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_longmiao->D_yanji",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_yanji->D_gaoxu",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    }
+   ]
+  },
+  {
+   "trip_id": "R_main_fwd_t18",
+   "route": "R_main",
+   "direction": "+1",
+   "stops": [
+    {
+     "station": "S0",
+     "arr": null,
+     "dep": "11:40"
+    },
+    {
+     "station": "D_miaotou",
+     "arr": "12:24",
+     "dep": "12:27"
+    },
+    {
+     "station": "D_xinhe",
+     "arr": "12:40",
+     "dep": "12:43"
+    },
+    {
+     "station": "D_tongyang",
+     "arr": "13:10",
+     "dep": "13:13"
+    },
+    {
+     "station": "D_longmiao",
+     "arr": "13:21",
+     "dep": "13:24"
+    },
+    {
+     "station": "D_yanji",
+     "arr": "14:04",
+     "dep": "14:07"
+    },
+    {
+     "station": "D_gaoxu",
+     "arr": "14:41",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "S0->D_miaotou",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_miaotou->D_xinhe",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_xinhe->D_tongyang",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_tongyang->D_longmiao",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_longmiao->D_yanji",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_yanji->D_gaoxu",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    }
+   ]
+  },
+  {
+   "trip_id": "R_main_fwd_t19",
+   "route": "R_main",
+   "direction": "+1",
+   "stops": [
+    {
+     "station": "S0",
+     "arr": null,
+     "dep": "12:00"
+    },
+    {
+     "station": "D_miaotou",
+     "arr": "12:44",
+     "dep": "12:47"
+    },
+    {
+     "station": "D_xinhe",
+     "arr": "13:00",
+     "dep": "13:03"
+    },
+    {
+     "station": "D_tongyang",
+     "arr": "13:30",
+     "dep": "13:33"
+    },
+    {
+     "station": "D_longmiao",
+     "arr": "13:41",
+     "dep": "13:44"
+    },
+    {
+     "station": "D_yanji",
+     "arr": "14:24",
+     "dep": "14:27"
+    },
+    {
+     "station": "D_gaoxu",
+     "arr": "15:01",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "S0->D_miaotou",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_miaotou->D_xinhe",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_xinhe->D_tongyang",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_tongyang->D_longmiao",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_longmiao->D_yanji",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_yanji->D_gaoxu",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    }
+   ]
+  },
+  {
+   "trip_id": "R_main_fwd_t20",
+   "route": "R_main",
+   "direction": "+1",
+   "stops": [
+    {
+     "station": "S0",
+     "arr": null,
+     "dep": "12:20"
+    },
+    {
+     "station": "D_miaotou",
+     "arr": "13:04",
+     "dep": "13:07"
+    },
+    {
+     "station": "D_xinhe",
+     "arr": "13:20",
+     "dep": "13:23"
+    },
+    {
+     "station": "D_tongyang",
+     "arr": "13:50",
+     "dep": "13:53"
+    },
+    {
+     "station": "D_longmiao",
+     "arr": "14:01",
+     "dep": "14:04"
+    },
+    {
+     "station": "D_yanji",
+     "arr": "14:44",
+     "dep": "14:47"
+    },
+    {
+     "station": "D_gaoxu",
+     "arr": "15:21",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "S0->D_miaotou",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_miaotou->D_xinhe",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_xinhe->D_tongyang",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_tongyang->D_longmiao",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_longmiao->D_yanji",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_yanji->D_gaoxu",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    }
+   ]
+  },
+  {
+   "trip_id": "R_main_fwd_t21",
+   "route": "R_main",
+   "direction": "+1",
+   "stops": [
+    {
+     "station": "S0",
+     "arr": null,
+     "dep": "12:40"
+    },
+    {
+     "station": "D_miaotou",
+     "arr": "13:24",
+     "dep": "13:27"
+    },
+    {
+     "station": "D_xinhe",
+     "arr": "13:40",
+     "dep": "13:43"
+    },
+    {
+     "station": "D_tongyang",
+     "arr": "14:10",
+     "dep": "14:13"
+    },
+    {
+     "station": "D_longmiao",
+     "arr": "14:21",
+     "dep": "14:24"
+    },
+    {
+     "station": "D_yanji",
+     "arr": "15:04",
+     "dep": "15:07"
+    },
+    {
+     "station": "D_gaoxu",
+     "arr": "15:41",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "S0->D_miaotou",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_miaotou->D_xinhe",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_xinhe->D_tongyang",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_tongyang->D_longmiao",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_longmiao->D_yanji",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_yanji->D_gaoxu",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    }
+   ]
+  },
+  {
+   "trip_id": "R_main_fwd_t22",
+   "route": "R_main",
+   "direction": "+1",
+   "stops": [
+    {
+     "station": "S0",
+     "arr": null,
+     "dep": "13:00"
+    },
+    {
+     "station": "D_miaotou",
+     "arr": "13:44",
+     "dep": "13:47"
+    },
+    {
+     "station": "D_xinhe",
+     "arr": "14:00",
+     "dep": "14:03"
+    },
+    {
+     "station": "D_tongyang",
+     "arr": "14:30",
+     "dep": "14:33"
+    },
+    {
+     "station": "D_longmiao",
+     "arr": "14:41",
+     "dep": "14:44"
+    },
+    {
+     "station": "D_yanji",
+     "arr": "15:24",
+     "dep": "15:27"
+    },
+    {
+     "station": "D_gaoxu",
+     "arr": "16:01",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "S0->D_miaotou",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_miaotou->D_xinhe",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_xinhe->D_tongyang",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_tongyang->D_longmiao",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_longmiao->D_yanji",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_yanji->D_gaoxu",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    }
+   ]
+  },
+  {
+   "trip_id": "R_main_fwd_t23",
+   "route": "R_main",
+   "direction": "+1",
+   "stops": [
+    {
+     "station": "S0",
+     "arr": null,
+     "dep": "13:20"
+    },
+    {
+     "station": "D_miaotou",
+     "arr": "14:04",
+     "dep": "14:07"
+    },
+    {
+     "station": "D_xinhe",
+     "arr": "14:20",
+     "dep": "14:23"
+    },
+    {
+     "station": "D_tongyang",
+     "arr": "14:50",
+     "dep": "14:53"
+    },
+    {
+     "station": "D_longmiao",
+     "arr": "15:01",
+     "dep": "15:04"
+    },
+    {
+     "station": "D_yanji",
+     "arr": "15:44",
+     "dep": "15:47"
+    },
+    {
+     "station": "D_gaoxu",
+     "arr": "16:21",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "S0->D_miaotou",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_miaotou->D_xinhe",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_xinhe->D_tongyang",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_tongyang->D_longmiao",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_longmiao->D_yanji",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_yanji->D_gaoxu",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    }
+   ]
+  },
+  {
+   "trip_id": "R_main_fwd_t24",
+   "route": "R_main",
+   "direction": "+1",
+   "stops": [
+    {
+     "station": "S0",
+     "arr": null,
+     "dep": "13:40"
+    },
+    {
+     "station": "D_miaotou",
+     "arr": "14:24",
+     "dep": "14:27"
+    },
+    {
+     "station": "D_xinhe",
+     "arr": "14:40",
+     "dep": "14:43"
+    },
+    {
+     "station": "D_tongyang",
+     "arr": "15:10",
+     "dep": "15:13"
+    },
+    {
+     "station": "D_longmiao",
+     "arr": "15:21",
+     "dep": "15:24"
+    },
+    {
+     "station": "D_yanji",
+     "arr": "16:04",
+     "dep": "16:07"
+    },
+    {
+     "station": "D_gaoxu",
+     "arr": "16:41",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "S0->D_miaotou",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_miaotou->D_xinhe",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_xinhe->D_tongyang",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_tongyang->D_longmiao",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_longmiao->D_yanji",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_yanji->D_gaoxu",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    }
+   ]
+  },
+  {
+   "trip_id": "R_main_fwd_t25",
+   "route": "R_main",
+   "direction": "+1",
+   "stops": [
+    {
+     "station": "S0",
+     "arr": null,
+     "dep": "14:00"
+    },
+    {
+     "station": "D_miaotou",
+     "arr": "14:44",
+     "dep": "14:47"
+    },
+    {
+     "station": "D_xinhe",
+     "arr": "15:00",
+     "dep": "15:03"
+    },
+    {
+     "station": "D_tongyang",
+     "arr": "15:30",
+     "dep": "15:33"
+    },
+    {
+     "station": "D_longmiao",
+     "arr": "15:41",
+     "dep": "15:44"
+    },
+    {
+     "station": "D_yanji",
+     "arr": "16:24",
+     "dep": "16:27"
+    },
+    {
+     "station": "D_gaoxu",
+     "arr": "17:01",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "S0->D_miaotou",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_miaotou->D_xinhe",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_xinhe->D_tongyang",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_tongyang->D_longmiao",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_longmiao->D_yanji",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_yanji->D_gaoxu",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    }
+   ]
+  },
+  {
+   "trip_id": "R_main_fwd_t26",
+   "route": "R_main",
+   "direction": "+1",
+   "stops": [
+    {
+     "station": "S0",
+     "arr": null,
+     "dep": "14:20"
+    },
+    {
+     "station": "D_miaotou",
+     "arr": "15:04",
+     "dep": "15:07"
+    },
+    {
+     "station": "D_xinhe",
+     "arr": "15:20",
+     "dep": "15:23"
+    },
+    {
+     "station": "D_tongyang",
+     "arr": "15:50",
+     "dep": "15:53"
+    },
+    {
+     "station": "D_longmiao",
+     "arr": "16:01",
+     "dep": "16:04"
+    },
+    {
+     "station": "D_yanji",
+     "arr": "16:44",
+     "dep": "16:47"
+    },
+    {
+     "station": "D_gaoxu",
+     "arr": "17:21",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "S0->D_miaotou",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_miaotou->D_xinhe",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_xinhe->D_tongyang",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_tongyang->D_longmiao",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_longmiao->D_yanji",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_yanji->D_gaoxu",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    }
+   ]
+  },
+  {
+   "trip_id": "R_main_fwd_t27",
+   "route": "R_main",
+   "direction": "+1",
+   "stops": [
+    {
+     "station": "S0",
+     "arr": null,
+     "dep": "14:40"
+    },
+    {
+     "station": "D_miaotou",
+     "arr": "15:24",
+     "dep": "15:27"
+    },
+    {
+     "station": "D_xinhe",
+     "arr": "15:40",
+     "dep": "15:43"
+    },
+    {
+     "station": "D_tongyang",
+     "arr": "16:10",
+     "dep": "16:13"
+    },
+    {
+     "station": "D_longmiao",
+     "arr": "16:21",
+     "dep": "16:24"
+    },
+    {
+     "station": "D_yanji",
+     "arr": "17:04",
+     "dep": "17:07"
+    },
+    {
+     "station": "D_gaoxu",
+     "arr": "17:41",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "S0->D_miaotou",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_miaotou->D_xinhe",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_xinhe->D_tongyang",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_tongyang->D_longmiao",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_longmiao->D_yanji",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_yanji->D_gaoxu",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    }
+   ]
+  },
+  {
+   "trip_id": "R_main_fwd_t28",
+   "route": "R_main",
+   "direction": "+1",
+   "stops": [
+    {
+     "station": "S0",
+     "arr": null,
+     "dep": "15:00"
+    },
+    {
+     "station": "D_miaotou",
+     "arr": "15:44",
+     "dep": "15:47"
+    },
+    {
+     "station": "D_xinhe",
+     "arr": "16:00",
+     "dep": "16:03"
+    },
+    {
+     "station": "D_tongyang",
+     "arr": "16:30",
+     "dep": "16:33"
+    },
+    {
+     "station": "D_longmiao",
+     "arr": "16:41",
+     "dep": "16:44"
+    },
+    {
+     "station": "D_yanji",
+     "arr": "17:24",
+     "dep": "17:27"
+    },
+    {
+     "station": "D_gaoxu",
+     "arr": "18:01",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "S0->D_miaotou",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_miaotou->D_xinhe",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_xinhe->D_tongyang",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_tongyang->D_longmiao",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_longmiao->D_yanji",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_yanji->D_gaoxu",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    }
+   ]
+  },
+  {
+   "trip_id": "R_main_fwd_t29",
+   "route": "R_main",
+   "direction": "+1",
+   "stops": [
+    {
+     "station": "S0",
+     "arr": null,
+     "dep": "15:20"
+    },
+    {
+     "station": "D_miaotou",
+     "arr": "16:04",
+     "dep": "16:07"
+    },
+    {
+     "station": "D_xinhe",
+     "arr": "16:20",
+     "dep": "16:23"
+    },
+    {
+     "station": "D_tongyang",
+     "arr": "16:50",
+     "dep": "16:53"
+    },
+    {
+     "station": "D_longmiao",
+     "arr": "17:01",
+     "dep": "17:04"
+    },
+    {
+     "station": "D_yanji",
+     "arr": "17:44",
+     "dep": "17:47"
+    },
+    {
+     "station": "D_gaoxu",
+     "arr": "18:21",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "S0->D_miaotou",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_miaotou->D_xinhe",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_xinhe->D_tongyang",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_tongyang->D_longmiao",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_longmiao->D_yanji",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_yanji->D_gaoxu",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    }
+   ]
+  },
+  {
+   "trip_id": "R_main_fwd_t30",
+   "route": "R_main",
+   "direction": "+1",
+   "stops": [
+    {
+     "station": "S0",
+     "arr": null,
+     "dep": "15:40"
+    },
+    {
+     "station": "D_miaotou",
+     "arr": "16:24",
+     "dep": "16:27"
+    },
+    {
+     "station": "D_xinhe",
+     "arr": "16:40",
+     "dep": "16:43"
+    },
+    {
+     "station": "D_tongyang",
+     "arr": "17:10",
+     "dep": "17:13"
+    },
+    {
+     "station": "D_longmiao",
+     "arr": "17:21",
+     "dep": "17:24"
+    },
+    {
+     "station": "D_yanji",
+     "arr": "18:04",
+     "dep": "18:07"
+    },
+    {
+     "station": "D_gaoxu",
+     "arr": "18:41",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "S0->D_miaotou",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_miaotou->D_xinhe",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_xinhe->D_tongyang",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_tongyang->D_longmiao",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_longmiao->D_yanji",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_yanji->D_gaoxu",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    }
+   ]
+  },
+  {
+   "trip_id": "R_main_fwd_t31",
+   "route": "R_main",
+   "direction": "+1",
+   "stops": [
+    {
+     "station": "S0",
+     "arr": null,
+     "dep": "16:00"
+    },
+    {
+     "station": "D_miaotou",
+     "arr": "16:44",
+     "dep": "16:47"
+    },
+    {
+     "station": "D_xinhe",
+     "arr": "17:00",
+     "dep": "17:03"
+    },
+    {
+     "station": "D_tongyang",
+     "arr": "17:30",
+     "dep": "17:33"
+    },
+    {
+     "station": "D_longmiao",
+     "arr": "17:41",
+     "dep": "17:44"
+    },
+    {
+     "station": "D_yanji",
+     "arr": "18:24",
+     "dep": "18:27"
+    },
+    {
+     "station": "D_gaoxu",
+     "arr": "19:01",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "S0->D_miaotou",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_miaotou->D_xinhe",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_xinhe->D_tongyang",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_tongyang->D_longmiao",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_longmiao->D_yanji",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_yanji->D_gaoxu",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    }
+   ]
+  },
+  {
+   "trip_id": "R_main_fwd_t32",
+   "route": "R_main",
+   "direction": "+1",
+   "stops": [
+    {
+     "station": "S0",
+     "arr": null,
+     "dep": "16:20"
+    },
+    {
+     "station": "D_miaotou",
+     "arr": "17:04",
+     "dep": "17:07"
+    },
+    {
+     "station": "D_xinhe",
+     "arr": "17:20",
+     "dep": "17:23"
+    },
+    {
+     "station": "D_tongyang",
+     "arr": "17:50",
+     "dep": "17:53"
+    },
+    {
+     "station": "D_longmiao",
+     "arr": "18:01",
+     "dep": "18:04"
+    },
+    {
+     "station": "D_yanji",
+     "arr": "18:44",
+     "dep": "18:47"
+    },
+    {
+     "station": "D_gaoxu",
+     "arr": "19:21",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "S0->D_miaotou",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_miaotou->D_xinhe",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_xinhe->D_tongyang",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_tongyang->D_longmiao",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_longmiao->D_yanji",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_yanji->D_gaoxu",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    }
+   ]
+  },
+  {
+   "trip_id": "R_main_fwd_t33",
+   "route": "R_main",
+   "direction": "+1",
+   "stops": [
+    {
+     "station": "S0",
+     "arr": null,
+     "dep": "16:40"
+    },
+    {
+     "station": "D_miaotou",
+     "arr": "17:24",
+     "dep": "17:27"
+    },
+    {
+     "station": "D_xinhe",
+     "arr": "17:40",
+     "dep": "17:43"
+    },
+    {
+     "station": "D_tongyang",
+     "arr": "18:10",
+     "dep": "18:13"
+    },
+    {
+     "station": "D_longmiao",
+     "arr": "18:21",
+     "dep": "18:24"
+    },
+    {
+     "station": "D_yanji",
+     "arr": "19:04",
+     "dep": "19:07"
+    },
+    {
+     "station": "D_gaoxu",
+     "arr": "19:41",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "S0->D_miaotou",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_miaotou->D_xinhe",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_xinhe->D_tongyang",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_tongyang->D_longmiao",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_longmiao->D_yanji",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_yanji->D_gaoxu",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    }
+   ]
+  },
+  {
+   "trip_id": "R_main_fwd_t34",
+   "route": "R_main",
+   "direction": "+1",
+   "stops": [
+    {
+     "station": "S0",
+     "arr": null,
+     "dep": "17:00"
+    },
+    {
+     "station": "D_miaotou",
+     "arr": "17:44",
+     "dep": "17:47"
+    },
+    {
+     "station": "D_xinhe",
+     "arr": "18:00",
+     "dep": "18:03"
+    },
+    {
+     "station": "D_tongyang",
+     "arr": "18:30",
+     "dep": "18:33"
+    },
+    {
+     "station": "D_longmiao",
+     "arr": "18:41",
+     "dep": "18:44"
+    },
+    {
+     "station": "D_yanji",
+     "arr": "19:24",
+     "dep": "19:27"
+    },
+    {
+     "station": "D_gaoxu",
+     "arr": "20:01",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "S0->D_miaotou",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_miaotou->D_xinhe",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_xinhe->D_tongyang",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_tongyang->D_longmiao",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_longmiao->D_yanji",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_yanji->D_gaoxu",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    }
+   ]
+  },
+  {
+   "trip_id": "R_main_fwd_t35",
+   "route": "R_main",
+   "direction": "+1",
+   "stops": [
+    {
+     "station": "S0",
+     "arr": null,
+     "dep": "17:20"
+    },
+    {
+     "station": "D_miaotou",
+     "arr": "18:04",
+     "dep": "18:07"
+    },
+    {
+     "station": "D_xinhe",
+     "arr": "18:20",
+     "dep": "18:23"
+    },
+    {
+     "station": "D_tongyang",
+     "arr": "18:50",
+     "dep": "18:53"
+    },
+    {
+     "station": "D_longmiao",
+     "arr": "19:01",
+     "dep": "19:04"
+    },
+    {
+     "station": "D_yanji",
+     "arr": "19:44",
+     "dep": "19:47"
+    },
+    {
+     "station": "D_gaoxu",
+     "arr": "20:21",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "S0->D_miaotou",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_miaotou->D_xinhe",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_xinhe->D_tongyang",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_tongyang->D_longmiao",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_longmiao->D_yanji",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_yanji->D_gaoxu",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    }
+   ]
+  },
+  {
+   "trip_id": "R_main_fwd_t36",
+   "route": "R_main",
+   "direction": "+1",
+   "stops": [
+    {
+     "station": "S0",
+     "arr": null,
+     "dep": "17:40"
+    },
+    {
+     "station": "D_miaotou",
+     "arr": "18:24",
+     "dep": "18:27"
+    },
+    {
+     "station": "D_xinhe",
+     "arr": "18:40",
+     "dep": "18:43"
+    },
+    {
+     "station": "D_tongyang",
+     "arr": "19:10",
+     "dep": "19:13"
+    },
+    {
+     "station": "D_longmiao",
+     "arr": "19:21",
+     "dep": "19:24"
+    },
+    {
+     "station": "D_yanji",
+     "arr": "20:04",
+     "dep": "20:07"
+    },
+    {
+     "station": "D_gaoxu",
+     "arr": "20:41",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "S0->D_miaotou",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_miaotou->D_xinhe",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_xinhe->D_tongyang",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_tongyang->D_longmiao",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_longmiao->D_yanji",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_yanji->D_gaoxu",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    }
+   ]
+  },
+  {
+   "trip_id": "R_main_fwd_t37",
+   "route": "R_main",
+   "direction": "+1",
+   "stops": [
+    {
+     "station": "S0",
+     "arr": null,
+     "dep": "18:00"
+    },
+    {
+     "station": "D_miaotou",
+     "arr": "18:44",
+     "dep": "18:47"
+    },
+    {
+     "station": "D_xinhe",
+     "arr": "19:00",
+     "dep": "19:03"
+    },
+    {
+     "station": "D_tongyang",
+     "arr": "19:30",
+     "dep": "19:33"
+    },
+    {
+     "station": "D_longmiao",
+     "arr": "19:41",
+     "dep": "19:44"
+    },
+    {
+     "station": "D_yanji",
+     "arr": "20:24",
+     "dep": "20:27"
+    },
+    {
+     "station": "D_gaoxu",
+     "arr": "21:01",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "S0->D_miaotou",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_miaotou->D_xinhe",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_xinhe->D_tongyang",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_tongyang->D_longmiao",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_longmiao->D_yanji",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_yanji->D_gaoxu",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    }
+   ]
+  },
+  {
+   "trip_id": "R_main_fwd_t38",
+   "route": "R_main",
+   "direction": "+1",
+   "stops": [
+    {
+     "station": "S0",
+     "arr": null,
+     "dep": "18:20"
+    },
+    {
+     "station": "D_miaotou",
+     "arr": "19:04",
+     "dep": "19:07"
+    },
+    {
+     "station": "D_xinhe",
+     "arr": "19:20",
+     "dep": "19:23"
+    },
+    {
+     "station": "D_tongyang",
+     "arr": "19:50",
+     "dep": "19:53"
+    },
+    {
+     "station": "D_longmiao",
+     "arr": "20:01",
+     "dep": "20:04"
+    },
+    {
+     "station": "D_yanji",
+     "arr": "20:44",
+     "dep": "20:47"
+    },
+    {
+     "station": "D_gaoxu",
+     "arr": "21:21",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "S0->D_miaotou",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_miaotou->D_xinhe",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_xinhe->D_tongyang",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_tongyang->D_longmiao",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_longmiao->D_yanji",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_yanji->D_gaoxu",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    }
+   ]
+  },
+  {
+   "trip_id": "R_main_bwd_t1",
+   "route": "R_main",
+   "direction": "-1",
+   "stops": [
+    {
+     "station": "D_gaoxu",
+     "arr": null,
+     "dep": "06:00"
+    },
+    {
+     "station": "D_yanji",
+     "arr": "06:34",
+     "dep": "06:37"
+    },
+    {
+     "station": "D_longmiao",
+     "arr": "07:17",
+     "dep": "07:20"
+    },
+    {
+     "station": "D_tongyang",
+     "arr": "07:29",
+     "dep": "07:32"
+    },
+    {
+     "station": "D_xinhe",
+     "arr": "07:58",
+     "dep": "08:01"
+    },
+    {
+     "station": "D_miaotou",
+     "arr": "08:14",
+     "dep": "08:17"
+    },
+    {
+     "station": "S0",
+     "arr": "09:01",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "D_gaoxu->D_yanji",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_yanji->D_longmiao",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_longmiao->D_tongyang",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_tongyang->D_xinhe",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_xinhe->D_miaotou",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_miaotou->S0",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    }
+   ]
+  },
+  {
+   "trip_id": "R_main_bwd_t2",
+   "route": "R_main",
+   "direction": "-1",
+   "stops": [
+    {
+     "station": "D_gaoxu",
+     "arr": null,
+     "dep": "06:20"
+    },
+    {
+     "station": "D_yanji",
+     "arr": "06:54",
+     "dep": "06:57"
+    },
+    {
+     "station": "D_longmiao",
+     "arr": "07:37",
+     "dep": "07:40"
+    },
+    {
+     "station": "D_tongyang",
+     "arr": "07:49",
+     "dep": "07:52"
+    },
+    {
+     "station": "D_xinhe",
+     "arr": "08:18",
+     "dep": "08:21"
+    },
+    {
+     "station": "D_miaotou",
+     "arr": "08:34",
+     "dep": "08:37"
+    },
+    {
+     "station": "S0",
+     "arr": "09:21",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "D_gaoxu->D_yanji",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_yanji->D_longmiao",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_longmiao->D_tongyang",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_tongyang->D_xinhe",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_xinhe->D_miaotou",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_miaotou->S0",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    }
+   ]
+  },
+  {
+   "trip_id": "R_main_bwd_t3",
+   "route": "R_main",
+   "direction": "-1",
+   "stops": [
+    {
+     "station": "D_gaoxu",
+     "arr": null,
+     "dep": "06:40"
+    },
+    {
+     "station": "D_yanji",
+     "arr": "07:14",
+     "dep": "07:17"
+    },
+    {
+     "station": "D_longmiao",
+     "arr": "07:57",
+     "dep": "08:00"
+    },
+    {
+     "station": "D_tongyang",
+     "arr": "08:09",
+     "dep": "08:12"
+    },
+    {
+     "station": "D_xinhe",
+     "arr": "08:38",
+     "dep": "08:41"
+    },
+    {
+     "station": "D_miaotou",
+     "arr": "08:54",
+     "dep": "08:57"
+    },
+    {
+     "station": "S0",
+     "arr": "09:41",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "D_gaoxu->D_yanji",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_yanji->D_longmiao",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_longmiao->D_tongyang",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_tongyang->D_xinhe",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_xinhe->D_miaotou",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_miaotou->S0",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    }
+   ]
+  },
+  {
+   "trip_id": "R_main_bwd_t4",
+   "route": "R_main",
+   "direction": "-1",
+   "stops": [
+    {
+     "station": "D_gaoxu",
+     "arr": null,
+     "dep": "07:00"
+    },
+    {
+     "station": "D_yanji",
+     "arr": "07:34",
+     "dep": "07:37"
+    },
+    {
+     "station": "D_longmiao",
+     "arr": "08:17",
+     "dep": "08:20"
+    },
+    {
+     "station": "D_tongyang",
+     "arr": "08:29",
+     "dep": "08:32"
+    },
+    {
+     "station": "D_xinhe",
+     "arr": "08:58",
+     "dep": "09:01"
+    },
+    {
+     "station": "D_miaotou",
+     "arr": "09:14",
+     "dep": "09:17"
+    },
+    {
+     "station": "S0",
+     "arr": "10:01",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "D_gaoxu->D_yanji",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_yanji->D_longmiao",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_longmiao->D_tongyang",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_tongyang->D_xinhe",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_xinhe->D_miaotou",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_miaotou->S0",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    }
+   ]
+  },
+  {
+   "trip_id": "R_main_bwd_t5",
+   "route": "R_main",
+   "direction": "-1",
+   "stops": [
+    {
+     "station": "D_gaoxu",
+     "arr": null,
+     "dep": "07:20"
+    },
+    {
+     "station": "D_yanji",
+     "arr": "07:54",
+     "dep": "07:57"
+    },
+    {
+     "station": "D_longmiao",
+     "arr": "08:37",
+     "dep": "08:40"
+    },
+    {
+     "station": "D_tongyang",
+     "arr": "08:49",
+     "dep": "08:52"
+    },
+    {
+     "station": "D_xinhe",
+     "arr": "09:18",
+     "dep": "09:21"
+    },
+    {
+     "station": "D_miaotou",
+     "arr": "09:34",
+     "dep": "09:37"
+    },
+    {
+     "station": "S0",
+     "arr": "10:21",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "D_gaoxu->D_yanji",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_yanji->D_longmiao",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_longmiao->D_tongyang",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_tongyang->D_xinhe",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_xinhe->D_miaotou",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_miaotou->S0",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    }
+   ]
+  },
+  {
+   "trip_id": "R_main_bwd_t6",
+   "route": "R_main",
+   "direction": "-1",
+   "stops": [
+    {
+     "station": "D_gaoxu",
+     "arr": null,
+     "dep": "07:40"
+    },
+    {
+     "station": "D_yanji",
+     "arr": "08:14",
+     "dep": "08:17"
+    },
+    {
+     "station": "D_longmiao",
+     "arr": "08:57",
+     "dep": "09:00"
+    },
+    {
+     "station": "D_tongyang",
+     "arr": "09:09",
+     "dep": "09:12"
+    },
+    {
+     "station": "D_xinhe",
+     "arr": "09:38",
+     "dep": "09:41"
+    },
+    {
+     "station": "D_miaotou",
+     "arr": "09:54",
+     "dep": "09:57"
+    },
+    {
+     "station": "S0",
+     "arr": "10:41",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "D_gaoxu->D_yanji",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_yanji->D_longmiao",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_longmiao->D_tongyang",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_tongyang->D_xinhe",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_xinhe->D_miaotou",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_miaotou->S0",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    }
+   ]
+  },
+  {
+   "trip_id": "R_main_bwd_t7",
+   "route": "R_main",
+   "direction": "-1",
+   "stops": [
+    {
+     "station": "D_gaoxu",
+     "arr": null,
+     "dep": "08:00"
+    },
+    {
+     "station": "D_yanji",
+     "arr": "08:34",
+     "dep": "08:37"
+    },
+    {
+     "station": "D_longmiao",
+     "arr": "09:17",
+     "dep": "09:20"
+    },
+    {
+     "station": "D_tongyang",
+     "arr": "09:29",
+     "dep": "09:32"
+    },
+    {
+     "station": "D_xinhe",
+     "arr": "09:58",
+     "dep": "10:01"
+    },
+    {
+     "station": "D_miaotou",
+     "arr": "10:14",
+     "dep": "10:17"
+    },
+    {
+     "station": "S0",
+     "arr": "11:01",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "D_gaoxu->D_yanji",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_yanji->D_longmiao",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_longmiao->D_tongyang",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_tongyang->D_xinhe",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_xinhe->D_miaotou",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_miaotou->S0",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    }
+   ]
+  },
+  {
+   "trip_id": "R_main_bwd_t8",
+   "route": "R_main",
+   "direction": "-1",
+   "stops": [
+    {
+     "station": "D_gaoxu",
+     "arr": null,
+     "dep": "08:20"
+    },
+    {
+     "station": "D_yanji",
+     "arr": "08:54",
+     "dep": "08:57"
+    },
+    {
+     "station": "D_longmiao",
+     "arr": "09:37",
+     "dep": "09:40"
+    },
+    {
+     "station": "D_tongyang",
+     "arr": "09:49",
+     "dep": "09:52"
+    },
+    {
+     "station": "D_xinhe",
+     "arr": "10:18",
+     "dep": "10:21"
+    },
+    {
+     "station": "D_miaotou",
+     "arr": "10:34",
+     "dep": "10:37"
+    },
+    {
+     "station": "S0",
+     "arr": "11:21",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "D_gaoxu->D_yanji",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_yanji->D_longmiao",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_longmiao->D_tongyang",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_tongyang->D_xinhe",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_xinhe->D_miaotou",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_miaotou->S0",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    }
+   ]
+  },
+  {
+   "trip_id": "R_main_bwd_t9",
+   "route": "R_main",
+   "direction": "-1",
+   "stops": [
+    {
+     "station": "D_gaoxu",
+     "arr": null,
+     "dep": "08:40"
+    },
+    {
+     "station": "D_yanji",
+     "arr": "09:14",
+     "dep": "09:17"
+    },
+    {
+     "station": "D_longmiao",
+     "arr": "09:57",
+     "dep": "10:00"
+    },
+    {
+     "station": "D_tongyang",
+     "arr": "10:09",
+     "dep": "10:12"
+    },
+    {
+     "station": "D_xinhe",
+     "arr": "10:38",
+     "dep": "10:41"
+    },
+    {
+     "station": "D_miaotou",
+     "arr": "10:54",
+     "dep": "10:57"
+    },
+    {
+     "station": "S0",
+     "arr": "11:41",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "D_gaoxu->D_yanji",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_yanji->D_longmiao",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_longmiao->D_tongyang",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_tongyang->D_xinhe",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_xinhe->D_miaotou",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_miaotou->S0",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    }
+   ]
+  },
+  {
+   "trip_id": "R_main_bwd_t10",
+   "route": "R_main",
+   "direction": "-1",
+   "stops": [
+    {
+     "station": "D_gaoxu",
+     "arr": null,
+     "dep": "09:00"
+    },
+    {
+     "station": "D_yanji",
+     "arr": "09:34",
+     "dep": "09:37"
+    },
+    {
+     "station": "D_longmiao",
+     "arr": "10:17",
+     "dep": "10:20"
+    },
+    {
+     "station": "D_tongyang",
+     "arr": "10:29",
+     "dep": "10:32"
+    },
+    {
+     "station": "D_xinhe",
+     "arr": "10:58",
+     "dep": "11:01"
+    },
+    {
+     "station": "D_miaotou",
+     "arr": "11:14",
+     "dep": "11:17"
+    },
+    {
+     "station": "S0",
+     "arr": "12:01",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "D_gaoxu->D_yanji",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_yanji->D_longmiao",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_longmiao->D_tongyang",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_tongyang->D_xinhe",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_xinhe->D_miaotou",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_miaotou->S0",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    }
+   ]
+  },
+  {
+   "trip_id": "R_main_bwd_t11",
+   "route": "R_main",
+   "direction": "-1",
+   "stops": [
+    {
+     "station": "D_gaoxu",
+     "arr": null,
+     "dep": "09:20"
+    },
+    {
+     "station": "D_yanji",
+     "arr": "09:54",
+     "dep": "09:57"
+    },
+    {
+     "station": "D_longmiao",
+     "arr": "10:37",
+     "dep": "10:40"
+    },
+    {
+     "station": "D_tongyang",
+     "arr": "10:49",
+     "dep": "10:52"
+    },
+    {
+     "station": "D_xinhe",
+     "arr": "11:18",
+     "dep": "11:21"
+    },
+    {
+     "station": "D_miaotou",
+     "arr": "11:34",
+     "dep": "11:37"
+    },
+    {
+     "station": "S0",
+     "arr": "12:21",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "D_gaoxu->D_yanji",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_yanji->D_longmiao",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_longmiao->D_tongyang",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_tongyang->D_xinhe",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_xinhe->D_miaotou",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_miaotou->S0",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    }
+   ]
+  },
+  {
+   "trip_id": "R_main_bwd_t12",
+   "route": "R_main",
+   "direction": "-1",
+   "stops": [
+    {
+     "station": "D_gaoxu",
+     "arr": null,
+     "dep": "09:40"
+    },
+    {
+     "station": "D_yanji",
+     "arr": "10:14",
+     "dep": "10:17"
+    },
+    {
+     "station": "D_longmiao",
+     "arr": "10:57",
+     "dep": "11:00"
+    },
+    {
+     "station": "D_tongyang",
+     "arr": "11:09",
+     "dep": "11:12"
+    },
+    {
+     "station": "D_xinhe",
+     "arr": "11:38",
+     "dep": "11:41"
+    },
+    {
+     "station": "D_miaotou",
+     "arr": "11:54",
+     "dep": "11:57"
+    },
+    {
+     "station": "S0",
+     "arr": "12:41",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "D_gaoxu->D_yanji",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_yanji->D_longmiao",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_longmiao->D_tongyang",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_tongyang->D_xinhe",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_xinhe->D_miaotou",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_miaotou->S0",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    }
+   ]
+  },
+  {
+   "trip_id": "R_main_bwd_t13",
+   "route": "R_main",
+   "direction": "-1",
+   "stops": [
+    {
+     "station": "D_gaoxu",
+     "arr": null,
+     "dep": "10:00"
+    },
+    {
+     "station": "D_yanji",
+     "arr": "10:34",
+     "dep": "10:37"
+    },
+    {
+     "station": "D_longmiao",
+     "arr": "11:17",
+     "dep": "11:20"
+    },
+    {
+     "station": "D_tongyang",
+     "arr": "11:29",
+     "dep": "11:32"
+    },
+    {
+     "station": "D_xinhe",
+     "arr": "11:58",
+     "dep": "12:01"
+    },
+    {
+     "station": "D_miaotou",
+     "arr": "12:14",
+     "dep": "12:17"
+    },
+    {
+     "station": "S0",
+     "arr": "13:01",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "D_gaoxu->D_yanji",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_yanji->D_longmiao",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_longmiao->D_tongyang",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_tongyang->D_xinhe",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_xinhe->D_miaotou",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_miaotou->S0",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    }
+   ]
+  },
+  {
+   "trip_id": "R_main_bwd_t14",
+   "route": "R_main",
+   "direction": "-1",
+   "stops": [
+    {
+     "station": "D_gaoxu",
+     "arr": null,
+     "dep": "10:20"
+    },
+    {
+     "station": "D_yanji",
+     "arr": "10:54",
+     "dep": "10:57"
+    },
+    {
+     "station": "D_longmiao",
+     "arr": "11:37",
+     "dep": "11:40"
+    },
+    {
+     "station": "D_tongyang",
+     "arr": "11:49",
+     "dep": "11:52"
+    },
+    {
+     "station": "D_xinhe",
+     "arr": "12:18",
+     "dep": "12:21"
+    },
+    {
+     "station": "D_miaotou",
+     "arr": "12:34",
+     "dep": "12:37"
+    },
+    {
+     "station": "S0",
+     "arr": "13:21",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "D_gaoxu->D_yanji",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_yanji->D_longmiao",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_longmiao->D_tongyang",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_tongyang->D_xinhe",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_xinhe->D_miaotou",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_miaotou->S0",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    }
+   ]
+  },
+  {
+   "trip_id": "R_main_bwd_t15",
+   "route": "R_main",
+   "direction": "-1",
+   "stops": [
+    {
+     "station": "D_gaoxu",
+     "arr": null,
+     "dep": "10:40"
+    },
+    {
+     "station": "D_yanji",
+     "arr": "11:14",
+     "dep": "11:17"
+    },
+    {
+     "station": "D_longmiao",
+     "arr": "11:57",
+     "dep": "12:00"
+    },
+    {
+     "station": "D_tongyang",
+     "arr": "12:09",
+     "dep": "12:12"
+    },
+    {
+     "station": "D_xinhe",
+     "arr": "12:38",
+     "dep": "12:41"
+    },
+    {
+     "station": "D_miaotou",
+     "arr": "12:54",
+     "dep": "12:57"
+    },
+    {
+     "station": "S0",
+     "arr": "13:41",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "D_gaoxu->D_yanji",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_yanji->D_longmiao",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_longmiao->D_tongyang",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_tongyang->D_xinhe",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_xinhe->D_miaotou",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_miaotou->S0",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    }
+   ]
+  },
+  {
+   "trip_id": "R_main_bwd_t16",
+   "route": "R_main",
+   "direction": "-1",
+   "stops": [
+    {
+     "station": "D_gaoxu",
+     "arr": null,
+     "dep": "11:00"
+    },
+    {
+     "station": "D_yanji",
+     "arr": "11:34",
+     "dep": "11:37"
+    },
+    {
+     "station": "D_longmiao",
+     "arr": "12:17",
+     "dep": "12:20"
+    },
+    {
+     "station": "D_tongyang",
+     "arr": "12:29",
+     "dep": "12:32"
+    },
+    {
+     "station": "D_xinhe",
+     "arr": "12:58",
+     "dep": "13:01"
+    },
+    {
+     "station": "D_miaotou",
+     "arr": "13:14",
+     "dep": "13:17"
+    },
+    {
+     "station": "S0",
+     "arr": "14:01",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "D_gaoxu->D_yanji",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_yanji->D_longmiao",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_longmiao->D_tongyang",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_tongyang->D_xinhe",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_xinhe->D_miaotou",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_miaotou->S0",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    }
+   ]
+  },
+  {
+   "trip_id": "R_main_bwd_t17",
+   "route": "R_main",
+   "direction": "-1",
+   "stops": [
+    {
+     "station": "D_gaoxu",
+     "arr": null,
+     "dep": "11:20"
+    },
+    {
+     "station": "D_yanji",
+     "arr": "11:54",
+     "dep": "11:57"
+    },
+    {
+     "station": "D_longmiao",
+     "arr": "12:37",
+     "dep": "12:40"
+    },
+    {
+     "station": "D_tongyang",
+     "arr": "12:49",
+     "dep": "12:52"
+    },
+    {
+     "station": "D_xinhe",
+     "arr": "13:18",
+     "dep": "13:21"
+    },
+    {
+     "station": "D_miaotou",
+     "arr": "13:34",
+     "dep": "13:37"
+    },
+    {
+     "station": "S0",
+     "arr": "14:21",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "D_gaoxu->D_yanji",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_yanji->D_longmiao",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_longmiao->D_tongyang",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_tongyang->D_xinhe",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_xinhe->D_miaotou",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_miaotou->S0",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    }
+   ]
+  },
+  {
+   "trip_id": "R_main_bwd_t18",
+   "route": "R_main",
+   "direction": "-1",
+   "stops": [
+    {
+     "station": "D_gaoxu",
+     "arr": null,
+     "dep": "11:40"
+    },
+    {
+     "station": "D_yanji",
+     "arr": "12:14",
+     "dep": "12:17"
+    },
+    {
+     "station": "D_longmiao",
+     "arr": "12:57",
+     "dep": "13:00"
+    },
+    {
+     "station": "D_tongyang",
+     "arr": "13:09",
+     "dep": "13:12"
+    },
+    {
+     "station": "D_xinhe",
+     "arr": "13:38",
+     "dep": "13:41"
+    },
+    {
+     "station": "D_miaotou",
+     "arr": "13:54",
+     "dep": "13:57"
+    },
+    {
+     "station": "S0",
+     "arr": "14:41",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "D_gaoxu->D_yanji",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_yanji->D_longmiao",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_longmiao->D_tongyang",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_tongyang->D_xinhe",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_xinhe->D_miaotou",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_miaotou->S0",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    }
+   ]
+  },
+  {
+   "trip_id": "R_main_bwd_t19",
+   "route": "R_main",
+   "direction": "-1",
+   "stops": [
+    {
+     "station": "D_gaoxu",
+     "arr": null,
+     "dep": "12:00"
+    },
+    {
+     "station": "D_yanji",
+     "arr": "12:34",
+     "dep": "12:37"
+    },
+    {
+     "station": "D_longmiao",
+     "arr": "13:17",
+     "dep": "13:20"
+    },
+    {
+     "station": "D_tongyang",
+     "arr": "13:29",
+     "dep": "13:32"
+    },
+    {
+     "station": "D_xinhe",
+     "arr": "13:58",
+     "dep": "14:01"
+    },
+    {
+     "station": "D_miaotou",
+     "arr": "14:14",
+     "dep": "14:17"
+    },
+    {
+     "station": "S0",
+     "arr": "15:01",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "D_gaoxu->D_yanji",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_yanji->D_longmiao",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_longmiao->D_tongyang",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_tongyang->D_xinhe",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_xinhe->D_miaotou",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_miaotou->S0",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    }
+   ]
+  },
+  {
+   "trip_id": "R_main_bwd_t20",
+   "route": "R_main",
+   "direction": "-1",
+   "stops": [
+    {
+     "station": "D_gaoxu",
+     "arr": null,
+     "dep": "12:20"
+    },
+    {
+     "station": "D_yanji",
+     "arr": "12:54",
+     "dep": "12:57"
+    },
+    {
+     "station": "D_longmiao",
+     "arr": "13:37",
+     "dep": "13:40"
+    },
+    {
+     "station": "D_tongyang",
+     "arr": "13:49",
+     "dep": "13:52"
+    },
+    {
+     "station": "D_xinhe",
+     "arr": "14:18",
+     "dep": "14:21"
+    },
+    {
+     "station": "D_miaotou",
+     "arr": "14:34",
+     "dep": "14:37"
+    },
+    {
+     "station": "S0",
+     "arr": "15:21",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "D_gaoxu->D_yanji",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_yanji->D_longmiao",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_longmiao->D_tongyang",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_tongyang->D_xinhe",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_xinhe->D_miaotou",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_miaotou->S0",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    }
+   ]
+  },
+  {
+   "trip_id": "R_main_bwd_t21",
+   "route": "R_main",
+   "direction": "-1",
+   "stops": [
+    {
+     "station": "D_gaoxu",
+     "arr": null,
+     "dep": "12:40"
+    },
+    {
+     "station": "D_yanji",
+     "arr": "13:14",
+     "dep": "13:17"
+    },
+    {
+     "station": "D_longmiao",
+     "arr": "13:57",
+     "dep": "14:00"
+    },
+    {
+     "station": "D_tongyang",
+     "arr": "14:09",
+     "dep": "14:12"
+    },
+    {
+     "station": "D_xinhe",
+     "arr": "14:38",
+     "dep": "14:41"
+    },
+    {
+     "station": "D_miaotou",
+     "arr": "14:54",
+     "dep": "14:57"
+    },
+    {
+     "station": "S0",
+     "arr": "15:41",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "D_gaoxu->D_yanji",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_yanji->D_longmiao",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_longmiao->D_tongyang",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_tongyang->D_xinhe",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_xinhe->D_miaotou",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_miaotou->S0",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    }
+   ]
+  },
+  {
+   "trip_id": "R_main_bwd_t22",
+   "route": "R_main",
+   "direction": "-1",
+   "stops": [
+    {
+     "station": "D_gaoxu",
+     "arr": null,
+     "dep": "13:00"
+    },
+    {
+     "station": "D_yanji",
+     "arr": "13:34",
+     "dep": "13:37"
+    },
+    {
+     "station": "D_longmiao",
+     "arr": "14:17",
+     "dep": "14:20"
+    },
+    {
+     "station": "D_tongyang",
+     "arr": "14:29",
+     "dep": "14:32"
+    },
+    {
+     "station": "D_xinhe",
+     "arr": "14:58",
+     "dep": "15:01"
+    },
+    {
+     "station": "D_miaotou",
+     "arr": "15:14",
+     "dep": "15:17"
+    },
+    {
+     "station": "S0",
+     "arr": "16:01",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "D_gaoxu->D_yanji",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_yanji->D_longmiao",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_longmiao->D_tongyang",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_tongyang->D_xinhe",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_xinhe->D_miaotou",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_miaotou->S0",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    }
+   ]
+  },
+  {
+   "trip_id": "R_main_bwd_t23",
+   "route": "R_main",
+   "direction": "-1",
+   "stops": [
+    {
+     "station": "D_gaoxu",
+     "arr": null,
+     "dep": "13:20"
+    },
+    {
+     "station": "D_yanji",
+     "arr": "13:54",
+     "dep": "13:57"
+    },
+    {
+     "station": "D_longmiao",
+     "arr": "14:37",
+     "dep": "14:40"
+    },
+    {
+     "station": "D_tongyang",
+     "arr": "14:49",
+     "dep": "14:52"
+    },
+    {
+     "station": "D_xinhe",
+     "arr": "15:18",
+     "dep": "15:21"
+    },
+    {
+     "station": "D_miaotou",
+     "arr": "15:34",
+     "dep": "15:37"
+    },
+    {
+     "station": "S0",
+     "arr": "16:21",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "D_gaoxu->D_yanji",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_yanji->D_longmiao",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_longmiao->D_tongyang",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_tongyang->D_xinhe",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_xinhe->D_miaotou",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_miaotou->S0",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    }
+   ]
+  },
+  {
+   "trip_id": "R_main_bwd_t24",
+   "route": "R_main",
+   "direction": "-1",
+   "stops": [
+    {
+     "station": "D_gaoxu",
+     "arr": null,
+     "dep": "13:40"
+    },
+    {
+     "station": "D_yanji",
+     "arr": "14:14",
+     "dep": "14:17"
+    },
+    {
+     "station": "D_longmiao",
+     "arr": "14:57",
+     "dep": "15:00"
+    },
+    {
+     "station": "D_tongyang",
+     "arr": "15:09",
+     "dep": "15:12"
+    },
+    {
+     "station": "D_xinhe",
+     "arr": "15:38",
+     "dep": "15:41"
+    },
+    {
+     "station": "D_miaotou",
+     "arr": "15:54",
+     "dep": "15:57"
+    },
+    {
+     "station": "S0",
+     "arr": "16:41",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "D_gaoxu->D_yanji",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_yanji->D_longmiao",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_longmiao->D_tongyang",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_tongyang->D_xinhe",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_xinhe->D_miaotou",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_miaotou->S0",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    }
+   ]
+  },
+  {
+   "trip_id": "R_main_bwd_t25",
+   "route": "R_main",
+   "direction": "-1",
+   "stops": [
+    {
+     "station": "D_gaoxu",
+     "arr": null,
+     "dep": "14:00"
+    },
+    {
+     "station": "D_yanji",
+     "arr": "14:34",
+     "dep": "14:37"
+    },
+    {
+     "station": "D_longmiao",
+     "arr": "15:17",
+     "dep": "15:20"
+    },
+    {
+     "station": "D_tongyang",
+     "arr": "15:29",
+     "dep": "15:32"
+    },
+    {
+     "station": "D_xinhe",
+     "arr": "15:58",
+     "dep": "16:01"
+    },
+    {
+     "station": "D_miaotou",
+     "arr": "16:14",
+     "dep": "16:17"
+    },
+    {
+     "station": "S0",
+     "arr": "17:01",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "D_gaoxu->D_yanji",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_yanji->D_longmiao",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_longmiao->D_tongyang",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_tongyang->D_xinhe",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_xinhe->D_miaotou",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_miaotou->S0",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    }
+   ]
+  },
+  {
+   "trip_id": "R_main_bwd_t26",
+   "route": "R_main",
+   "direction": "-1",
+   "stops": [
+    {
+     "station": "D_gaoxu",
+     "arr": null,
+     "dep": "14:20"
+    },
+    {
+     "station": "D_yanji",
+     "arr": "14:54",
+     "dep": "14:57"
+    },
+    {
+     "station": "D_longmiao",
+     "arr": "15:37",
+     "dep": "15:40"
+    },
+    {
+     "station": "D_tongyang",
+     "arr": "15:49",
+     "dep": "15:52"
+    },
+    {
+     "station": "D_xinhe",
+     "arr": "16:18",
+     "dep": "16:21"
+    },
+    {
+     "station": "D_miaotou",
+     "arr": "16:34",
+     "dep": "16:37"
+    },
+    {
+     "station": "S0",
+     "arr": "17:21",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "D_gaoxu->D_yanji",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_yanji->D_longmiao",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_longmiao->D_tongyang",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_tongyang->D_xinhe",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_xinhe->D_miaotou",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_miaotou->S0",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    }
+   ]
+  },
+  {
+   "trip_id": "R_main_bwd_t27",
+   "route": "R_main",
+   "direction": "-1",
+   "stops": [
+    {
+     "station": "D_gaoxu",
+     "arr": null,
+     "dep": "14:40"
+    },
+    {
+     "station": "D_yanji",
+     "arr": "15:14",
+     "dep": "15:17"
+    },
+    {
+     "station": "D_longmiao",
+     "arr": "15:57",
+     "dep": "16:00"
+    },
+    {
+     "station": "D_tongyang",
+     "arr": "16:09",
+     "dep": "16:12"
+    },
+    {
+     "station": "D_xinhe",
+     "arr": "16:38",
+     "dep": "16:41"
+    },
+    {
+     "station": "D_miaotou",
+     "arr": "16:54",
+     "dep": "16:57"
+    },
+    {
+     "station": "S0",
+     "arr": "17:41",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "D_gaoxu->D_yanji",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_yanji->D_longmiao",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_longmiao->D_tongyang",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_tongyang->D_xinhe",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_xinhe->D_miaotou",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_miaotou->S0",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    }
+   ]
+  },
+  {
+   "trip_id": "R_main_bwd_t28",
+   "route": "R_main",
+   "direction": "-1",
+   "stops": [
+    {
+     "station": "D_gaoxu",
+     "arr": null,
+     "dep": "15:00"
+    },
+    {
+     "station": "D_yanji",
+     "arr": "15:34",
+     "dep": "15:37"
+    },
+    {
+     "station": "D_longmiao",
+     "arr": "16:17",
+     "dep": "16:20"
+    },
+    {
+     "station": "D_tongyang",
+     "arr": "16:29",
+     "dep": "16:32"
+    },
+    {
+     "station": "D_xinhe",
+     "arr": "16:58",
+     "dep": "17:01"
+    },
+    {
+     "station": "D_miaotou",
+     "arr": "17:14",
+     "dep": "17:17"
+    },
+    {
+     "station": "S0",
+     "arr": "18:01",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "D_gaoxu->D_yanji",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_yanji->D_longmiao",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_longmiao->D_tongyang",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_tongyang->D_xinhe",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_xinhe->D_miaotou",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_miaotou->S0",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    }
+   ]
+  },
+  {
+   "trip_id": "R_main_bwd_t29",
+   "route": "R_main",
+   "direction": "-1",
+   "stops": [
+    {
+     "station": "D_gaoxu",
+     "arr": null,
+     "dep": "15:20"
+    },
+    {
+     "station": "D_yanji",
+     "arr": "15:54",
+     "dep": "15:57"
+    },
+    {
+     "station": "D_longmiao",
+     "arr": "16:37",
+     "dep": "16:40"
+    },
+    {
+     "station": "D_tongyang",
+     "arr": "16:49",
+     "dep": "16:52"
+    },
+    {
+     "station": "D_xinhe",
+     "arr": "17:18",
+     "dep": "17:21"
+    },
+    {
+     "station": "D_miaotou",
+     "arr": "17:34",
+     "dep": "17:37"
+    },
+    {
+     "station": "S0",
+     "arr": "18:21",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "D_gaoxu->D_yanji",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_yanji->D_longmiao",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_longmiao->D_tongyang",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_tongyang->D_xinhe",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_xinhe->D_miaotou",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_miaotou->S0",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    }
+   ]
+  },
+  {
+   "trip_id": "R_main_bwd_t30",
+   "route": "R_main",
+   "direction": "-1",
+   "stops": [
+    {
+     "station": "D_gaoxu",
+     "arr": null,
+     "dep": "15:40"
+    },
+    {
+     "station": "D_yanji",
+     "arr": "16:14",
+     "dep": "16:17"
+    },
+    {
+     "station": "D_longmiao",
+     "arr": "16:57",
+     "dep": "17:00"
+    },
+    {
+     "station": "D_tongyang",
+     "arr": "17:09",
+     "dep": "17:12"
+    },
+    {
+     "station": "D_xinhe",
+     "arr": "17:38",
+     "dep": "17:41"
+    },
+    {
+     "station": "D_miaotou",
+     "arr": "17:54",
+     "dep": "17:57"
+    },
+    {
+     "station": "S0",
+     "arr": "18:41",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "D_gaoxu->D_yanji",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_yanji->D_longmiao",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_longmiao->D_tongyang",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_tongyang->D_xinhe",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_xinhe->D_miaotou",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_miaotou->S0",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    }
+   ]
+  },
+  {
+   "trip_id": "R_main_bwd_t31",
+   "route": "R_main",
+   "direction": "-1",
+   "stops": [
+    {
+     "station": "D_gaoxu",
+     "arr": null,
+     "dep": "16:00"
+    },
+    {
+     "station": "D_yanji",
+     "arr": "16:34",
+     "dep": "16:37"
+    },
+    {
+     "station": "D_longmiao",
+     "arr": "17:17",
+     "dep": "17:20"
+    },
+    {
+     "station": "D_tongyang",
+     "arr": "17:29",
+     "dep": "17:32"
+    },
+    {
+     "station": "D_xinhe",
+     "arr": "17:58",
+     "dep": "18:01"
+    },
+    {
+     "station": "D_miaotou",
+     "arr": "18:14",
+     "dep": "18:17"
+    },
+    {
+     "station": "S0",
+     "arr": "19:01",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "D_gaoxu->D_yanji",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_yanji->D_longmiao",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_longmiao->D_tongyang",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_tongyang->D_xinhe",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_xinhe->D_miaotou",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_miaotou->S0",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    }
+   ]
+  },
+  {
+   "trip_id": "R_main_bwd_t32",
+   "route": "R_main",
+   "direction": "-1",
+   "stops": [
+    {
+     "station": "D_gaoxu",
+     "arr": null,
+     "dep": "16:20"
+    },
+    {
+     "station": "D_yanji",
+     "arr": "16:54",
+     "dep": "16:57"
+    },
+    {
+     "station": "D_longmiao",
+     "arr": "17:37",
+     "dep": "17:40"
+    },
+    {
+     "station": "D_tongyang",
+     "arr": "17:49",
+     "dep": "17:52"
+    },
+    {
+     "station": "D_xinhe",
+     "arr": "18:18",
+     "dep": "18:21"
+    },
+    {
+     "station": "D_miaotou",
+     "arr": "18:34",
+     "dep": "18:37"
+    },
+    {
+     "station": "S0",
+     "arr": "19:21",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "D_gaoxu->D_yanji",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_yanji->D_longmiao",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_longmiao->D_tongyang",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_tongyang->D_xinhe",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_xinhe->D_miaotou",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_miaotou->S0",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    }
+   ]
+  },
+  {
+   "trip_id": "R_main_bwd_t33",
+   "route": "R_main",
+   "direction": "-1",
+   "stops": [
+    {
+     "station": "D_gaoxu",
+     "arr": null,
+     "dep": "16:40"
+    },
+    {
+     "station": "D_yanji",
+     "arr": "17:14",
+     "dep": "17:17"
+    },
+    {
+     "station": "D_longmiao",
+     "arr": "17:57",
+     "dep": "18:00"
+    },
+    {
+     "station": "D_tongyang",
+     "arr": "18:09",
+     "dep": "18:12"
+    },
+    {
+     "station": "D_xinhe",
+     "arr": "18:38",
+     "dep": "18:41"
+    },
+    {
+     "station": "D_miaotou",
+     "arr": "18:54",
+     "dep": "18:57"
+    },
+    {
+     "station": "S0",
+     "arr": "19:41",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "D_gaoxu->D_yanji",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_yanji->D_longmiao",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_longmiao->D_tongyang",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_tongyang->D_xinhe",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_xinhe->D_miaotou",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_miaotou->S0",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    }
+   ]
+  },
+  {
+   "trip_id": "R_main_bwd_t34",
+   "route": "R_main",
+   "direction": "-1",
+   "stops": [
+    {
+     "station": "D_gaoxu",
+     "arr": null,
+     "dep": "17:00"
+    },
+    {
+     "station": "D_yanji",
+     "arr": "17:34",
+     "dep": "17:37"
+    },
+    {
+     "station": "D_longmiao",
+     "arr": "18:17",
+     "dep": "18:20"
+    },
+    {
+     "station": "D_tongyang",
+     "arr": "18:29",
+     "dep": "18:32"
+    },
+    {
+     "station": "D_xinhe",
+     "arr": "18:58",
+     "dep": "19:01"
+    },
+    {
+     "station": "D_miaotou",
+     "arr": "19:14",
+     "dep": "19:17"
+    },
+    {
+     "station": "S0",
+     "arr": "20:01",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "D_gaoxu->D_yanji",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_yanji->D_longmiao",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_longmiao->D_tongyang",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_tongyang->D_xinhe",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_xinhe->D_miaotou",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_miaotou->S0",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    }
+   ]
+  },
+  {
+   "trip_id": "R_main_bwd_t35",
+   "route": "R_main",
+   "direction": "-1",
+   "stops": [
+    {
+     "station": "D_gaoxu",
+     "arr": null,
+     "dep": "17:20"
+    },
+    {
+     "station": "D_yanji",
+     "arr": "17:54",
+     "dep": "17:57"
+    },
+    {
+     "station": "D_longmiao",
+     "arr": "18:37",
+     "dep": "18:40"
+    },
+    {
+     "station": "D_tongyang",
+     "arr": "18:49",
+     "dep": "18:52"
+    },
+    {
+     "station": "D_xinhe",
+     "arr": "19:18",
+     "dep": "19:21"
+    },
+    {
+     "station": "D_miaotou",
+     "arr": "19:34",
+     "dep": "19:37"
+    },
+    {
+     "station": "S0",
+     "arr": "20:21",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "D_gaoxu->D_yanji",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_yanji->D_longmiao",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_longmiao->D_tongyang",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_tongyang->D_xinhe",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_xinhe->D_miaotou",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_miaotou->S0",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    }
+   ]
+  },
+  {
+   "trip_id": "R_main_bwd_t36",
+   "route": "R_main",
+   "direction": "-1",
+   "stops": [
+    {
+     "station": "D_gaoxu",
+     "arr": null,
+     "dep": "17:40"
+    },
+    {
+     "station": "D_yanji",
+     "arr": "18:14",
+     "dep": "18:17"
+    },
+    {
+     "station": "D_longmiao",
+     "arr": "18:57",
+     "dep": "19:00"
+    },
+    {
+     "station": "D_tongyang",
+     "arr": "19:09",
+     "dep": "19:12"
+    },
+    {
+     "station": "D_xinhe",
+     "arr": "19:38",
+     "dep": "19:41"
+    },
+    {
+     "station": "D_miaotou",
+     "arr": "19:54",
+     "dep": "19:57"
+    },
+    {
+     "station": "S0",
+     "arr": "20:41",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "D_gaoxu->D_yanji",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_yanji->D_longmiao",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_longmiao->D_tongyang",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_tongyang->D_xinhe",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_xinhe->D_miaotou",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_miaotou->S0",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    }
+   ]
+  },
+  {
+   "trip_id": "R_main_bwd_t37",
+   "route": "R_main",
+   "direction": "-1",
+   "stops": [
+    {
+     "station": "D_gaoxu",
+     "arr": null,
+     "dep": "18:00"
+    },
+    {
+     "station": "D_yanji",
+     "arr": "18:34",
+     "dep": "18:37"
+    },
+    {
+     "station": "D_longmiao",
+     "arr": "19:17",
+     "dep": "19:20"
+    },
+    {
+     "station": "D_tongyang",
+     "arr": "19:29",
+     "dep": "19:32"
+    },
+    {
+     "station": "D_xinhe",
+     "arr": "19:58",
+     "dep": "20:01"
+    },
+    {
+     "station": "D_miaotou",
+     "arr": "20:14",
+     "dep": "20:17"
+    },
+    {
+     "station": "S0",
+     "arr": "21:01",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "D_gaoxu->D_yanji",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_yanji->D_longmiao",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_longmiao->D_tongyang",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_tongyang->D_xinhe",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_xinhe->D_miaotou",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_miaotou->S0",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    }
+   ]
+  },
+  {
+   "trip_id": "R_main_bwd_t38",
+   "route": "R_main",
+   "direction": "-1",
+   "stops": [
+    {
+     "station": "D_gaoxu",
+     "arr": null,
+     "dep": "18:20"
+    },
+    {
+     "station": "D_yanji",
+     "arr": "18:54",
+     "dep": "18:57"
+    },
+    {
+     "station": "D_longmiao",
+     "arr": "19:37",
+     "dep": "19:40"
+    },
+    {
+     "station": "D_tongyang",
+     "arr": "19:49",
+     "dep": "19:52"
+    },
+    {
+     "station": "D_xinhe",
+     "arr": "20:18",
+     "dep": "20:21"
+    },
+    {
+     "station": "D_miaotou",
+     "arr": "20:34",
+     "dep": "20:37"
+    },
+    {
+     "station": "S0",
+     "arr": "21:21",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "D_gaoxu->D_yanji",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_yanji->D_longmiao",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_longmiao->D_tongyang",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_tongyang->D_xinhe",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_xinhe->D_miaotou",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    },
+    {
+     "l": "D_miaotou->S0",
+     "residual_cargo_kg": 187.5,
+     "drone_slots": 3
+    }
+   ]
+  }
+ ]
+}

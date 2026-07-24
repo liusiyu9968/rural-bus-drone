@@ -1,0 +1,103 @@
+{
+ "meta": {
+  "instance": "sparse",
+  "coord_system": "WGS84",
+  "desc": "稀疏远距轻小件(潼阳/庙头片区),让K1长续航轻载有用武之地",
+  "note": "变体:真实锚点+片区插值坐标,coord_src标注"
+ },
+ "stations": [
+  {
+   "id": "S0",
+   "name": "汽车东站CDC",
+   "lon": 118.792,
+   "lat": 34.108,
+   "is_drone_station": true,
+   "is_hub": true,
+   "confidence": "C"
+  },
+  {
+   "id": "F001",
+   "name": "花木大世界",
+   "lon": 118.75257,
+   "lat": 34.15947,
+   "is_drone_station": true,
+   "is_hub": false,
+   "confidence": "A"
+  },
+  {
+   "id": "V005",
+   "name": "潼西社区站",
+   "lon": 118.61157,
+   "lat": 34.27587,
+   "is_drone_station": true,
+   "is_hub": false,
+   "confidence": "A"
+  }
+ ],
+ "customers": [
+  {
+   "id": "C_s1",
+   "name": "庙头南",
+   "lon": 118.705,
+   "lat": 34.2,
+   "coord_src": "interp",
+   "is_agri_hub": false
+  },
+  {
+   "id": "C_s2",
+   "name": "庙头北",
+   "lon": 118.698,
+   "lat": 34.212,
+   "coord_src": "interp",
+   "is_agri_hub": false
+  },
+  {
+   "id": "C_s3",
+   "name": "东柳",
+   "lon": 118.72,
+   "lat": 34.19,
+   "coord_src": "interp",
+   "is_agri_hub": false
+  },
+  {
+   "id": "C_s4",
+   "name": "罗祖庙",
+   "lon": 118.727,
+   "lat": 34.184,
+   "coord_src": "interp",
+   "is_agri_hub": false
+  },
+  {
+   "id": "C_s5",
+   "name": "潼阳东",
+   "lon": 118.635,
+   "lat": 34.258,
+   "coord_src": "interp",
+   "is_agri_hub": false
+  },
+  {
+   "id": "C_s6",
+   "name": "潼阳镇",
+   "lon": 118.62053,
+   "lat": 34.27094,
+   "coord_src": "interp",
+   "is_agri_hub": false
+  },
+  {
+   "id": "C_s7",
+   "name": "叶圩",
+   "lon": 118.64,
+   "lat": 34.25,
+   "coord_src": "interp",
+   "is_agri_hub": false
+  },
+  {
+   "id": "C_s8",
+   "name": "阴平社区",
+   "lon": 118.63,
+   "lat": 34.263,
+   "coord_src": "interp",
+   "is_agri_hub": false
+  }
+ ]
+}

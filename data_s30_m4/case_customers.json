@@ -1,0 +1,261 @@
+{
+ "meta": {
+  "instance": "s30_m4",
+  "coord_system": "WGS84",
+  "desc": "30客户4起降站,真实坐标骨架,实例4"
+ },
+ "stations": [
+  {
+   "id": "S0",
+   "name": "汽车东站CDC",
+   "lon": 118.792,
+   "lat": 34.108,
+   "is_drone_station": true,
+   "is_hub": true
+  },
+  {
+   "id": "D_gaoxu",
+   "name": "高墟",
+   "lon": 118.55,
+   "lat": 34.05,
+   "is_drone_station": true,
+   "is_hub": false
+  },
+  {
+   "id": "D_yanji",
+   "name": "颜集",
+   "lon": 118.5873,
+   "lat": 34.1627,
+   "is_drone_station": true,
+   "is_hub": false
+  },
+  {
+   "id": "D_longmiao",
+   "name": "龙庙",
+   "lon": 118.62,
+   "lat": 34.3,
+   "is_drone_station": true,
+   "is_hub": false
+  },
+  {
+   "id": "D_tongyang",
+   "name": "潼阳",
+   "lon": 118.6205,
+   "lat": 34.2709,
+   "is_drone_station": true,
+   "is_hub": false
+  }
+ ],
+ "customers": [
+  {
+   "id": "c1",
+   "name": "董王村",
+   "lon": 118.5856,
+   "lat": 34.1789,
+   "coord_src": "real"
+  },
+  {
+   "id": "c2",
+   "name": "薛口",
+   "lon": 118.6044,
+   "lat": 34.1528,
+   "coord_src": "real"
+  },
+  {
+   "id": "c3",
+   "name": "汤圩",
+   "lon": 118.5242,
+   "lat": 34.0526,
+   "coord_src": "real"
+  },
+  {
+   "id": "c4",
+   "name": "戴岗",
+   "lon": 118.6109,
+   "lat": 34.1732,
+   "coord_src": "real"
+  },
+  {
+   "id": "c5",
+   "name": "谭口",
+   "lon": 118.5918,
+   "lat": 34.2803,
+   "coord_src": "real"
+  },
+  {
+   "id": "c6",
+   "name": "苏沟",
+   "lon": 118.5804,
+   "lat": 34.2928,
+   "coord_src": "real"
+  },
+  {
+   "id": "c7",
+   "name": "汪营",
+   "lon": 118.5779,
+   "lat": 34.283,
+   "coord_src": "real"
+  },
+  {
+   "id": "c8",
+   "name": "冯营",
+   "lon": 118.588,
+   "lat": 34.0259,
+   "coord_src": "real"
+  },
+  {
+   "id": "c9",
+   "name": "周村",
+   "lon": 118.5712,
+   "lat": 34.3034,
+   "coord_src": "real"
+  },
+  {
+   "id": "c10",
+   "name": "沂兴村",
+   "lon": 118.6134,
+   "lat": 34.2278,
+   "coord_src": "real"
+  },
+  {
+   "id": "c11",
+   "name": "曹荡口",
+   "lon": 118.6456,
+   "lat": 34.1789,
+   "coord_src": "real"
+  },
+  {
+   "id": "c12",
+   "name": "龙庙口",
+   "lon": 118.6345,
+   "lat": 34.2212,
+   "coord_src": "real"
+  },
+  {
+   "id": "c13",
+   "name": "魏墩",
+   "lon": 118.6452,
+   "lat": 34.144,
+   "coord_src": "real"
+  },
+  {
+   "id": "c14",
+   "name": "马岭村",
+   "lon": 118.5567,
+   "lat": 34.2812,
+   "coord_src": "real"
+  },
+  {
+   "id": "c15",
+   "name": "姜村",
+   "lon": 118.4932,
+   "lat": 34.076,
+   "coord_src": "real"
+  },
+  {
+   "id": "c16",
+   "name": "曹口",
+   "lon": 118.5851,
+   "lat": 34.0045,
+   "coord_src": "real"
+  },
+  {
+   "id": "c17",
+   "name": "大庄村",
+   "lon": 118.6523,
+   "lat": 34.1678,
+   "coord_src": "real"
+  },
+  {
+   "id": "c18",
+   "name": "朱墩",
+   "lon": 118.647,
+   "lat": 34.1395,
+   "coord_src": "real"
+  },
+  {
+   "id": "c19",
+   "name": "曹东荡",
+   "lon": 118.6523,
+   "lat": 34.1812,
+   "coord_src": "real"
+  },
+  {
+   "id": "c20",
+   "name": "方圩村",
+   "lon": 118.6412,
+   "lat": 34.1234,
+   "coord_src": "real"
+  },
+  {
+   "id": "c21",
+   "name": "钱口",
+   "lon": 118.5511,
+   "lat": 34.3183,
+   "coord_src": "real"
+  },
+  {
+   "id": "c22",
+   "name": "常墩",
+   "lon": 118.5133,
+   "lat": 34.102,
+   "coord_src": "real"
+  },
+  {
+   "id": "c23",
+   "name": "苏圩",
+   "lon": 118.6444,
+   "lat": 34.2003,
+   "coord_src": "real"
+  },
+  {
+   "id": "c24",
+   "name": "韩山村",
+   "lon": 118.6543,
+   "lat": 34.1876,
+   "coord_src": "real"
+  },
+  {
+   "id": "c25",
+   "name": "贺湾",
+   "lon": 118.5462,
+   "lat": 34.3059,
+   "coord_src": "real"
+  },
+  {
+   "id": "c26",
+   "name": "萧湾",
+   "lon": 118.5569,
+   "lat": 34.2375,
+   "coord_src": "real"
+  },
+  {
+   "id": "c27",
+   "name": "康岗",
+   "lon": 118.6514,
+   "lat": 34.2006,
+   "coord_src": "real"
+  },
+  {
+   "id": "c28",
+   "name": "沙湾村",
+   "lon": 118.6589,
+   "lat": 34.1345,
+   "coord_src": "real"
+  },
+  {
+   "id": "c29",
+   "name": "汪湾",
+   "lon": 118.5116,
+   "lat": 34.1417,
+   "coord_src": "real"
+  },
+  {
+   "id": "c30",
+   "name": "戴桥",
+   "lon": 118.5256,
+   "lat": 34.1139,
+   "coord_src": "real"
+  }
+ ]
+}

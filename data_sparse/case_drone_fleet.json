@@ -1,0 +1,118 @@
+{
+ "meta": {
+  "instance": "sparse",
+  "types": [
+   "K1",
+   "K2",
+   "K3"
+  ]
+ },
+ "types": {
+  "K1": {
+   "name": "长续航轻载",
+   "cruise_speed_km_min": 1.5,
+   "payload_max_kg": 5,
+   "battery_wh": 900,
+   "reserve_ratio": 0.2,
+   "power_curve": [
+    [
+     0,
+     8
+    ],
+    [
+     5,
+     12
+    ]
+   ],
+   "power_hover_wh_min": 10,
+   "slots_occupied": 1,
+   "fleet_max": 3,
+   "op_times_min": {
+    "off": 0.5,
+    "load": 1,
+    "prep": 1,
+    "land": 0.5,
+    "unload": 1,
+    "swap": 1.5,
+    "board": 0.5
+   },
+   "cost_fix": 80,
+   "cost_fly_km": 0.3,
+   "cost_energy_wh": 0.0008,
+   "cost_op": 2,
+   "cost_wait_min": 0.05
+  },
+  "K2": {
+   "name": "中程综合",
+   "cruise_speed_km_min": 1.0,
+   "payload_max_kg": 20,
+   "battery_wh": 1500,
+   "reserve_ratio": 0.2,
+   "power_curve": [
+    [
+     0,
+     15
+    ],
+    [
+     20,
+     28
+    ]
+   ],
+   "power_hover_wh_min": 20,
+   "slots_occupied": 2,
+   "fleet_max": 3,
+   "op_times_min": {
+    "off": 1,
+    "load": 2,
+    "prep": 1,
+    "land": 1,
+    "unload": 2,
+    "swap": 2,
+    "board": 1
+   },
+   "cost_fix": 150,
+   "cost_fly_km": 0.5,
+   "cost_energy_wh": 0.0008,
+   "cost_op": 3,
+   "cost_wait_min": 0.08
+  },
+  "K3": {
+   "name": "短续航高载",
+   "cruise_speed_km_min": 0.83,
+   "payload_max_kg": 30,
+   "battery_wh": 1200,
+   "reserve_ratio": 0.25,
+   "power_curve": [
+    [
+     0,
+     20
+    ],
+    [
+     30,
+     40
+    ]
+   ],
+   "power_hover_wh_min": 30,
+   "slots_occupied": 3,
+   "fleet_max": 3,
+   "op_times_min": {
+    "off": 1,
+    "load": 2,
+    "prep": 1.5,
+    "land": 1,
+    "unload": 2,
+    "swap": 2.5,
+    "board": 1
+   },
+   "cost_fix": 200,
+   "cost_fly_km": 0.7,
+   "cost_energy_wh": 0.0008,
+   "cost_op": 4,
+   "cost_wait_min": 0.1
+  }
+ },
+ "global_op": {
+  "delta_cug_min": 3,
+  "delta_tf_min": 5
+ }
+}

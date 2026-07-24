@@ -1,0 +1,53 @@
+{
+ "meta": {
+  "instance": "xs8",
+  "note": "G0全覆盖保证可行;备用车低成本高服务损失(校准使Pareto非退化);cost=45/村+30,loss=3.2/村",
+  "N_aux_max": 3
+ },
+ "routes": [
+  {
+   "route_id": "g1",
+   "villages": [
+    "V1",
+    "V7",
+    "V5"
+   ],
+   "cost_aux": 165.0,
+   "loss_aux": 9.6
+  },
+  {
+   "route_id": "g2",
+   "villages": [
+    "V2",
+    "V3",
+    "V4"
+   ],
+   "cost_aux": 165.0,
+   "loss_aux": 9.6
+  },
+  {
+   "route_id": "g3",
+   "villages": [
+    "V6",
+    "V8"
+   ],
+   "cost_aux": 120.0,
+   "loss_aux": 6.4
+  },
+  {
+   "route_id": "g_all",
+   "villages": [
+    "V1",
+    "V2",
+    "V3",
+    "V4",
+    "V5",
+    "V6",
+    "V7",
+    "V8"
+   ],
+   "cost_aux": 390.0,
+   "loss_aux": 25.6
+  }
+ ]
+}

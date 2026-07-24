@@ -1,0 +1,791 @@
+{
+ "meta": {
+  "instance": "l100_m3",
+  "coord_system": "WGS84",
+  "desc": "100客户9起降站,真实坐标骨架,实例3"
+ },
+ "stations": [
+  {
+   "id": "S0",
+   "name": "汽车东站CDC",
+   "lon": 118.792,
+   "lat": 34.108,
+   "is_drone_station": true,
+   "is_hub": true
+  },
+  {
+   "id": "D_gaoxu",
+   "name": "高墟",
+   "lon": 118.55,
+   "lat": 34.05,
+   "is_drone_station": true,
+   "is_hub": false
+  },
+  {
+   "id": "D_yanji",
+   "name": "颜集",
+   "lon": 118.5873,
+   "lat": 34.1627,
+   "is_drone_station": true,
+   "is_hub": false
+  },
+  {
+   "id": "D_longmiao",
+   "name": "龙庙",
+   "lon": 118.62,
+   "lat": 34.3,
+   "is_drone_station": true,
+   "is_hub": false
+  },
+  {
+   "id": "D_tongyang",
+   "name": "潼阳",
+   "lon": 118.6205,
+   "lat": 34.2709,
+   "is_drone_station": true,
+   "is_hub": false
+  },
+  {
+   "id": "D_xinhe",
+   "name": "新河",
+   "lon": 118.6546,
+   "lat": 34.1835,
+   "is_drone_station": true,
+   "is_hub": false
+  },
+  {
+   "id": "D_miaotou",
+   "name": "庙头",
+   "lon": 118.6988,
+   "lat": 34.209,
+   "is_drone_station": true,
+   "is_hub": false
+  },
+  {
+   "id": "D_nietou",
+   "name": "埝头",
+   "lon": 118.7023,
+   "lat": 34.1754,
+   "is_drone_station": true,
+   "is_hub": false
+  },
+  {
+   "id": "D_zhaxia",
+   "name": "扎下花木",
+   "lon": 118.7433,
+   "lat": 34.1675,
+   "is_drone_station": true,
+   "is_hub": false
+  },
+  {
+   "id": "D_fenshui",
+   "name": "分水",
+   "lon": 118.7455,
+   "lat": 34.1617,
+   "is_drone_station": true,
+   "is_hub": false
+  }
+ ],
+ "customers": [
+  {
+   "id": "c1",
+   "name": "郝集",
+   "lon": 118.6965,
+   "lat": 34.2085,
+   "coord_src": "real"
+  },
+  {
+   "id": "c2",
+   "name": "曹东荡",
+   "lon": 118.6523,
+   "lat": 34.1812,
+   "coord_src": "real"
+  },
+  {
+   "id": "c3",
+   "name": "韩山村",
+   "lon": 118.6543,
+   "lat": 34.1876,
+   "coord_src": "real"
+  },
+  {
+   "id": "c4",
+   "name": "曾口",
+   "lon": 118.6531,
+   "lat": 34.1792,
+   "coord_src": "real"
+  },
+  {
+   "id": "c5",
+   "name": "顺河村",
+   "lon": 118.7456,
+   "lat": 34.1567,
+   "coord_src": "real"
+  },
+  {
+   "id": "c6",
+   "name": "赶埠村",
+   "lon": 118.7045,
+   "lat": 34.2123,
+   "coord_src": "real"
+  },
+  {
+   "id": "c7",
+   "name": "邵东湖",
+   "lon": 118.5767,
+   "lat": 34.1612,
+   "coord_src": "real"
+  },
+  {
+   "id": "c8",
+   "name": "孙庄",
+   "lon": 118.6904,
+   "lat": 34.1801,
+   "coord_src": "real"
+  },
+  {
+   "id": "c9",
+   "name": "大营村",
+   "lon": 118.7356,
+   "lat": 34.1789,
+   "coord_src": "real"
+  },
+  {
+   "id": "c10",
+   "name": "何桥村",
+   "lon": 118.7112,
+   "lat": 34.1989,
+   "coord_src": "real"
+  },
+  {
+   "id": "c11",
+   "name": "解桥村",
+   "lon": 118.7412,
+   "lat": 34.1821,
+   "coord_src": "real"
+  },
+  {
+   "id": "c12",
+   "name": "孙营",
+   "lon": 118.6851,
+   "lat": 34.1712,
+   "coord_src": "real"
+  },
+  {
+   "id": "c13",
+   "name": "沙河村",
+   "lon": 118.7245,
+   "lat": 34.1678,
+   "coord_src": "real"
+  },
+  {
+   "id": "c14",
+   "name": "大庄村",
+   "lon": 118.6523,
+   "lat": 34.1678,
+   "coord_src": "real"
+  },
+  {
+   "id": "c15",
+   "name": "明庄村",
+   "lon": 118.7612,
+   "lat": 34.1523,
+   "coord_src": "real"
+  },
+  {
+   "id": "c16",
+   "name": "罗营",
+   "lon": 118.6721,
+   "lat": 34.1919,
+   "coord_src": "real"
+  },
+  {
+   "id": "c17",
+   "name": "薛口",
+   "lon": 118.6044,
+   "lat": 34.1528,
+   "coord_src": "real"
+  },
+  {
+   "id": "c18",
+   "name": "康岗",
+   "lon": 118.6514,
+   "lat": 34.2006,
+   "coord_src": "real"
+  },
+  {
+   "id": "c19",
+   "name": "扎下居",
+   "lon": 118.7567,
+   "lat": 34.1456,
+   "coord_src": "real"
+  },
+  {
+   "id": "c20",
+   "name": "余湾",
+   "lon": 118.653,
+   "lat": 34.2022,
+   "coord_src": "real"
+  },
+  {
+   "id": "c21",
+   "name": "苏圩",
+   "lon": 118.6444,
+   "lat": 34.2003,
+   "coord_src": "real"
+  },
+  {
+   "id": "c22",
+   "name": "胡道口村",
+   "lon": 118.7678,
+   "lat": 34.1567,
+   "coord_src": "real"
+  },
+  {
+   "id": "c23",
+   "name": "新沂村",
+   "lon": 118.7345,
+   "lat": 34.1876,
+   "coord_src": "real"
+  },
+  {
+   "id": "c24",
+   "name": "汤圩",
+   "lon": 118.5242,
+   "lat": 34.0526,
+   "coord_src": "real"
+  },
+  {
+   "id": "c25",
+   "name": "戴岗",
+   "lon": 118.6109,
+   "lat": 34.1732,
+   "coord_src": "real"
+  },
+  {
+   "id": "c26",
+   "name": "周圈新",
+   "lon": 118.7095,
+   "lat": 34.153,
+   "coord_src": "real"
+  },
+  {
+   "id": "c27",
+   "name": "孙圩",
+   "lon": 118.7287,
+   "lat": 34.1876,
+   "coord_src": "real"
+  },
+  {
+   "id": "c28",
+   "name": "方坊",
+   "lon": 118.6578,
+   "lat": 34.2072,
+   "coord_src": "real"
+  },
+  {
+   "id": "c29",
+   "name": "沿河村",
+   "lon": 118.7482,
+   "lat": 34.1921,
+   "coord_src": "real"
+  },
+  {
+   "id": "c30",
+   "name": "胡坊",
+   "lon": 118.7149,
+   "lat": 34.1524,
+   "coord_src": "real"
+  },
+  {
+   "id": "c31",
+   "name": "谭口",
+   "lon": 118.5918,
+   "lat": 34.2803,
+   "coord_src": "real"
+  },
+  {
+   "id": "c32",
+   "name": "龙圩村",
+   "lon": 118.7288,
+   "lat": 34.2156,
+   "coord_src": "real"
+  },
+  {
+   "id": "c33",
+   "name": "吴坎村",
+   "lon": 118.5945,
+   "lat": 34.1878,
+   "coord_src": "real"
+  },
+  {
+   "id": "c34",
+   "name": "武塘",
+   "lon": 118.6644,
+   "lat": 34.1584,
+   "coord_src": "real"
+  },
+  {
+   "id": "c35",
+   "name": "姜岗",
+   "lon": 118.6192,
+   "lat": 34.1665,
+   "coord_src": "real"
+  },
+  {
+   "id": "c36",
+   "name": "何杨村",
+   "lon": 118.7301,
+   "lat": 34.1982,
+   "coord_src": "real"
+  },
+  {
+   "id": "c37",
+   "name": "赵荡",
+   "lon": 118.6633,
+   "lat": 34.2131,
+   "coord_src": "real"
+  },
+  {
+   "id": "c38",
+   "name": "仲大庄村",
+   "lon": 118.7412,
+   "lat": 34.1321,
+   "coord_src": "real"
+  },
+  {
+   "id": "c39",
+   "name": "阎湾",
+   "lon": 118.7387,
+   "lat": 34.1309,
+   "coord_src": "real"
+  },
+  {
+   "id": "c40",
+   "name": "巴房村",
+   "lon": 118.7023,
+   "lat": 34.1434,
+   "coord_src": "real"
+  },
+  {
+   "id": "c41",
+   "name": "官墩村",
+   "lon": 118.7842,
+   "lat": 34.1623,
+   "coord_src": "real"
+  },
+  {
+   "id": "c42",
+   "name": "贯勤村",
+   "lon": 118.6312,
+   "lat": 34.1567,
+   "coord_src": "real"
+  },
+  {
+   "id": "c43",
+   "name": "苏沟",
+   "lon": 118.5804,
+   "lat": 34.2928,
+   "coord_src": "real"
+  },
+  {
+   "id": "c44",
+   "name": "牛墩村",
+   "lon": 118.7356,
+   "lat": 34.2234,
+   "coord_src": "real"
+  },
+  {
+   "id": "c45",
+   "name": "熊庄",
+   "lon": 118.6335,
+   "lat": 34.1526,
+   "coord_src": "real"
+  },
+  {
+   "id": "c46",
+   "name": "苏岗",
+   "lon": 118.6434,
+   "lat": 34.2186,
+   "coord_src": "real"
+  },
+  {
+   "id": "c47",
+   "name": "项宅村",
+   "lon": 118.6034,
+   "lat": 34.1967,
+   "coord_src": "real"
+  },
+  {
+   "id": "c48",
+   "name": "汪营",
+   "lon": 118.5779,
+   "lat": 34.283,
+   "coord_src": "real"
+  },
+  {
+   "id": "c49",
+   "name": "司程圩村",
+   "lon": 118.6745,
+   "lat": 34.1456,
+   "coord_src": "real"
+  },
+  {
+   "id": "c50",
+   "name": "朱家庄村",
+   "lon": 118.7523,
+   "lat": 34.1234,
+   "coord_src": "real"
+  },
+  {
+   "id": "c51",
+   "name": "冯营",
+   "lon": 118.588,
+   "lat": 34.0259,
+   "coord_src": "real"
+  },
+  {
+   "id": "c52",
+   "name": "魏墩",
+   "lon": 118.6452,
+   "lat": 34.144,
+   "coord_src": "real"
+  },
+  {
+   "id": "c53",
+   "name": "周村",
+   "lon": 118.5712,
+   "lat": 34.3034,
+   "coord_src": "real"
+  },
+  {
+   "id": "c54",
+   "name": "卢桥",
+   "lon": 118.6999,
+   "lat": 34.1344,
+   "coord_src": "real"
+  },
+  {
+   "id": "c55",
+   "name": "龙庙口",
+   "lon": 118.6345,
+   "lat": 34.2212,
+   "coord_src": "real"
+  },
+  {
+   "id": "c56",
+   "name": "龙庙村",
+   "lon": 118.6212,
+   "lat": 34.2143,
+   "coord_src": "real"
+  },
+  {
+   "id": "c57",
+   "name": "解下村",
+   "lon": 118.6123,
+   "lat": 34.2056,
+   "coord_src": "real"
+  },
+  {
+   "id": "c58",
+   "name": "常营",
+   "lon": 118.5195,
+   "lat": 34.0172,
+   "coord_src": "real"
+  },
+  {
+   "id": "c59",
+   "name": "项岭村",
+   "lon": 118.6245,
+   "lat": 34.2167,
+   "coord_src": "real"
+  },
+  {
+   "id": "c60",
+   "name": "郝沟",
+   "lon": 118.6059,
+   "lat": 34.2024,
+   "coord_src": "real"
+  },
+  {
+   "id": "c61",
+   "name": "傅村",
+   "lon": 118.7874,
+   "lat": 34.19,
+   "coord_src": "real"
+  },
+  {
+   "id": "c62",
+   "name": "阴平村",
+   "lon": 118.5678,
+   "lat": 34.2923,
+   "coord_src": "real"
+  },
+  {
+   "id": "c63",
+   "name": "春生村",
+   "lon": 118.6912,
+   "lat": 34.1321,
+   "coord_src": "real"
+  },
+  {
+   "id": "c64",
+   "name": "余岗",
+   "lon": 118.5011,
+   "lat": 34.0302,
+   "coord_src": "real"
+  },
+  {
+   "id": "c65",
+   "name": "周沟村",
+   "lon": 118.7856,
+   "lat": 34.1301,
+   "coord_src": "real"
+  },
+  {
+   "id": "c66",
+   "name": "曾桥",
+   "lon": 118.7445,
+   "lat": 34.2355,
+   "coord_src": "real"
+  },
+  {
+   "id": "c67",
+   "name": "后圩村",
+   "lon": 118.7489,
+   "lat": 34.2345,
+   "coord_src": "real"
+  },
+  {
+   "id": "c68",
+   "name": "沙湾村",
+   "lon": 118.6589,
+   "lat": 34.1345,
+   "coord_src": "real"
+  },
+  {
+   "id": "c69",
+   "name": "曾坊",
+   "lon": 118.4923,
+   "lat": 34.0699,
+   "coord_src": "real"
+  },
+  {
+   "id": "c70",
+   "name": "虞溪村",
+   "lon": 118.6989,
+   "lat": 34.1234,
+   "coord_src": "real"
+  },
+  {
+   "id": "c71",
+   "name": "杜坊",
+   "lon": 118.6491,
+   "lat": 34.1312,
+   "coord_src": "real"
+  },
+  {
+   "id": "c72",
+   "name": "邓口",
+   "lon": 118.7544,
+   "lat": 34.1097,
+   "coord_src": "real"
+  },
+  {
+   "id": "c73",
+   "name": "堰下村",
+   "lon": 118.6823,
+   "lat": 34.1245,
+   "coord_src": "real"
+  },
+  {
+   "id": "c74",
+   "name": "马岭村",
+   "lon": 118.5567,
+   "lat": 34.2812,
+   "coord_src": "real"
+  },
+  {
+   "id": "c75",
+   "name": "姜村",
+   "lon": 118.4932,
+   "lat": 34.076,
+   "coord_src": "real"
+  },
+  {
+   "id": "c76",
+   "name": "张庄",
+   "lon": 118.8064,
+   "lat": 34.1814,
+   "coord_src": "real"
+  },
+  {
+   "id": "c77",
+   "name": "马坊",
+   "lon": 118.5716,
+   "lat": 34.235,
+   "coord_src": "real"
+  },
+  {
+   "id": "c78",
+   "name": "杨店村",
+   "lon": 118.6732,
+   "lat": 34.1256,
+   "coord_src": "real"
+  },
+  {
+   "id": "c79",
+   "name": "邓营",
+   "lon": 118.6592,
+   "lat": 34.1269,
+   "coord_src": "real"
+  },
+  {
+   "id": "c80",
+   "name": "王墩",
+   "lon": 118.7826,
+   "lat": 34.2155,
+   "coord_src": "real"
+  },
+  {
+   "id": "c81",
+   "name": "方圩村",
+   "lon": 118.6412,
+   "lat": 34.1234,
+   "coord_src": "real"
+  },
+  {
+   "id": "c82",
+   "name": "钱口",
+   "lon": 118.5511,
+   "lat": 34.3183,
+   "coord_src": "real"
+  },
+  {
+   "id": "c83",
+   "name": "常墩",
+   "lon": 118.5133,
+   "lat": 34.102,
+   "coord_src": "real"
+  },
+  {
+   "id": "c84",
+   "name": "萧湾",
+   "lon": 118.5569,
+   "lat": 34.2375,
+   "coord_src": "real"
+  },
+  {
+   "id": "c85",
+   "name": "郑湾",
+   "lon": 118.7671,
+   "lat": 34.2361,
+   "coord_src": "real"
+  },
+  {
+   "id": "c86",
+   "name": "汪湾",
+   "lon": 118.5116,
+   "lat": 34.1417,
+   "coord_src": "real"
+  },
+  {
+   "id": "c87",
+   "name": "谭桥",
+   "lon": 118.5072,
+   "lat": 34.1725,
+   "coord_src": "real"
+  },
+  {
+   "id": "c88",
+   "name": "戴桥",
+   "lon": 118.5256,
+   "lat": 34.1139,
+   "coord_src": "real"
+  },
+  {
+   "id": "c89",
+   "name": "马湾村",
+   "lon": 118.8023,
+   "lat": 34.2156,
+   "coord_src": "real"
+  },
+  {
+   "id": "c90",
+   "name": "乔集",
+   "lon": 118.6715,
+   "lat": 34.1115,
+   "coord_src": "real"
+  },
+  {
+   "id": "c91",
+   "name": "李圩",
+   "lon": 118.5476,
+   "lat": 34.2236,
+   "coord_src": "real"
+  },
+  {
+   "id": "c92",
+   "name": "张荡",
+   "lon": 118.4749,
+   "lat": 34.0164,
+   "coord_src": "real"
+  },
+  {
+   "id": "c93",
+   "name": "朝阳村",
+   "lon": 118.5345,
+   "lat": 34.2678,
+   "coord_src": "real"
+  },
+  {
+   "id": "c94",
+   "name": "杜湾",
+   "lon": 118.5125,
+   "lat": 34.127,
+   "coord_src": "real"
+  },
+  {
+   "id": "c95",
+   "name": "贺坊",
+   "lon": 118.48,
+   "lat": 34.0951,
+   "coord_src": "real"
+  },
+  {
+   "id": "c96",
+   "name": "谢荡",
+   "lon": 118.4904,
+   "lat": 33.9955,
+   "coord_src": "real"
+  },
+  {
+   "id": "c97",
+   "name": "钱墩",
+   "lon": 118.5266,
+   "lat": 34.2909,
+   "coord_src": "real"
+  },
+  {
+   "id": "c98",
+   "name": "李墩",
+   "lon": 118.8075,
+   "lat": 34.2247,
+   "coord_src": "real"
+  },
+  {
+   "id": "c99",
+   "name": "许圩",
+   "lon": 118.5209,
+   "lat": 34.2193,
+   "coord_src": "real"
+  },
+  {
+   "id": "c100",
+   "name": "周项村",
+   "lon": 118.6634,
+   "lat": 34.1021,
+   "coord_src": "real"
+  }
+ ]
+}

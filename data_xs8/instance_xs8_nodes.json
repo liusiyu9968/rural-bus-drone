@@ -1,0 +1,97 @@
+{
+ "meta": {
+  "instance": "xs8",
+  "desc": "309路尾段·颜集花木核心村点·8客户最小实例",
+  "seed": 20260701,
+  "coord_note": "乡镇/村点经纬度取自上一篇真实数据；汽车东站按城区东侧定位"
+ },
+ "cdc": [
+  {
+   "id": "S0",
+   "name": "汽车东站(县级配送中心/管理节点)",
+   "type": "cdc_hub",
+   "lon": 118.798,
+   "lat": 34.108,
+   "is_drone_station": true,
+   "is_hub": true
+  }
+ ],
+ "town_nodes": [
+  {
+   "id": "D1",
+   "name": "颜集客运站",
+   "lon": 118.591,
+   "lat": 34.16,
+   "is_drone_station": true,
+   "is_hub": false,
+   "route_stop": "颜集客运站"
+  },
+  {
+   "id": "D2",
+   "name": "颜集镇政府",
+   "lon": 118.5873,
+   "lat": 34.1627,
+   "is_drone_station": true,
+   "is_hub": false,
+   "route_stop": "颜集镇政府"
+  }
+ ],
+ "village_nodes": [
+  {
+   "id": "V1",
+   "name": "周庙村",
+   "lon": 118.6321,
+   "lat": 34.2045,
+   "coord_src": "real"
+  },
+  {
+   "id": "V2",
+   "name": "堰下村",
+   "lon": 118.6823,
+   "lat": 34.1245,
+   "coord_src": "real"
+  },
+  {
+   "id": "V3",
+   "name": "沙湾村",
+   "lon": 118.6589,
+   "lat": 34.1345,
+   "coord_src": "real"
+  },
+  {
+   "id": "V4",
+   "name": "司程圩村",
+   "lon": 118.6745,
+   "lat": 34.1456,
+   "coord_src": "real"
+  },
+  {
+   "id": "V5",
+   "name": "贯勤村",
+   "lon": 118.6312,
+   "lat": 34.1567,
+   "coord_src": "real"
+  },
+  {
+   "id": "V6",
+   "name": "山荡村",
+   "lon": 118.61,
+   "lat": 34.152,
+   "coord_src": "anchored"
+  },
+  {
+   "id": "V7",
+   "name": "朱湾",
+   "lon": 118.625,
+   "lat": 34.17,
+   "coord_src": "anchored"
+  },
+  {
+   "id": "V8",
+   "name": "虞姬路",
+   "lon": 118.6,
+   "lat": 34.145,
+   "coord_src": "anchored"
+  }
+ ]
+}

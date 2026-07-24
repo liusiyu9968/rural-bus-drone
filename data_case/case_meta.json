@@ -1,0 +1,58 @@
+{
+ "instance": "case_shuyang",
+ "seed": 20260701,
+ "coord_system": "WGS84",
+ "sets": {
+  "V": [
+   "F002",
+   "F003",
+   "F004",
+   "F005",
+   "F006",
+   "F007",
+   "C_dying",
+   "C_shahe",
+   "C_gaozh",
+   "C_yisen",
+   "C_huaxi",
+   "C_jinxin",
+   "C_zhaxia",
+   "C_miaotou",
+   "C_dongliu",
+   "C_tongyang",
+   "C_yeyu",
+   "V003"
+  ],
+  "SU": [
+   "S0",
+   "F001",
+   "V001",
+   "V002",
+   "V005"
+  ],
+  "H": [
+   "S0"
+  ],
+  "K": [
+   "K1",
+   "K2",
+   "K3"
+  ],
+  "s0": "S0"
+ },
+ "planning_horizon": [
+  "06:00",
+  "18:32"
+ ],
+ "norm_scales": {
+  "T_d": 240,
+  "T_u": 240,
+  "T_L": 60,
+  "Q_d": 5.06,
+  "Q_u": 2.14,
+  "Q_a": 9.91,
+  "Q_tot": 17.12,
+  "Lambda": 163.67
+ },
+ "transfer_hub": "F001"
+}

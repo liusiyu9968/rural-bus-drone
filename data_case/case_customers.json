@@ -1,0 +1,200 @@
+{
+ "meta": {
+  "instance": "case_shuyang",
+  "coord_system": "WGS84",
+  "note": "起降站/花木源见case_nodes.json;客户含真实+沿线插值,插值口径见coord_src"
+ },
+ "stations": [
+  {
+   "id": "S0",
+   "name": "沭阳汽车东站(县级配送中心/管理节点)",
+   "lon": 118.792,
+   "lat": 34.108,
+   "is_drone_station": true,
+   "is_hub": true,
+   "confidence": "C"
+  },
+  {
+   "id": "F001",
+   "name": "沭阳花木大世界",
+   "lon": 118.752567,
+   "lat": 34.159469,
+   "is_drone_station": true,
+   "is_hub": false,
+   "confidence": "A"
+  },
+  {
+   "id": "V001",
+   "name": "埝头村公交站",
+   "lon": 118.702318,
+   "lat": 34.175414,
+   "is_drone_station": true,
+   "is_hub": false,
+   "confidence": "A"
+  },
+  {
+   "id": "V002",
+   "name": "分水村公交站",
+   "lon": 118.745517,
+   "lat": 34.161663,
+   "is_drone_station": true,
+   "is_hub": false,
+   "confidence": "A"
+  },
+  {
+   "id": "V005",
+   "name": "潼西社区公交站",
+   "lon": 118.611571,
+   "lat": 34.27587,
+   "is_drone_station": true,
+   "is_hub": false,
+   "confidence": "A"
+  }
+ ],
+ "customers": [
+  {
+   "id": "F002",
+   "name": "中国沭阳国际花木城_北五大道内部",
+   "lon": 118.727883,
+   "lat": 34.168578,
+   "coord_src": "real_B+",
+   "is_agri_hub": true
+  },
+  {
+   "id": "F003",
+   "name": "中国沭阳国际花木城_南二大道代理",
+   "lon": 118.726737,
+   "lat": 34.166213,
+   "coord_src": "real_B",
+   "is_agri_hub": true
+  },
+  {
+   "id": "F004",
+   "name": "国际花木城盆景区代理点",
+   "lon": 118.733393,
+   "lat": 34.166021,
+   "coord_src": "real_B",
+   "is_agri_hub": true
+  },
+  {
+   "id": "F005",
+   "name": "循环经济产业园_循环纬二路代理点",
+   "lon": 118.750418,
+   "lat": 34.160807,
+   "coord_src": "real_B",
+   "is_agri_hub": true
+  },
+  {
+   "id": "F006",
+   "name": "苏北花卉_庙头扎新路花木片区代理",
+   "lon": 118.695006,
+   "lat": 34.178039,
+   "coord_src": "real_C",
+   "is_agri_hub": true
+  },
+  {
+   "id": "F007",
+   "name": "春晓月季园公交站",
+   "lon": 118.733199,
+   "lat": 34.174692,
+   "coord_src": "real_B",
+   "is_agri_hub": true
+  },
+  {
+   "id": "C_dying",
+   "name": "大营村",
+   "lon": 118.699759,
+   "lat": 34.176333,
+   "coord_src": "interp_102belt",
+   "is_agri_hub": true
+  },
+  {
+   "id": "C_shahe",
+   "name": "沙河村",
+   "lon": 118.697565,
+   "lat": 34.17712,
+   "coord_src": "interp_102belt",
+   "is_agri_hub": true
+  },
+  {
+   "id": "C_gaozh",
+   "name": "高庄桥",
+   "lon": 118.715278,
+   "lat": 34.171289,
+   "coord_src": "interp_102belt",
+   "is_agri_hub": true
+  },
+  {
+   "id": "C_yisen",
+   "name": "艺森园",
+   "lon": 118.734055,
+   "lat": 34.166158,
+   "coord_src": "interp_102belt",
+   "is_agri_hub": true
+  },
+  {
+   "id": "C_huaxi",
+   "name": "花香名门",
+   "lon": 118.737582,
+   "lat": 34.164775,
+   "coord_src": "interp_102belt",
+   "is_agri_hub": true
+  },
+  {
+   "id": "C_jinxin",
+   "name": "金鑫嘉苑",
+   "lon": 118.748337,
+   "lat": 34.160785,
+   "coord_src": "interp_102belt",
+   "is_agri_hub": true
+  },
+  {
+   "id": "C_zhaxia",
+   "name": "扎下中学片区",
+   "lon": 118.735647,
+   "lat": 34.173437,
+   "coord_src": "interp_310tail",
+   "is_agri_hub": false
+  },
+  {
+   "id": "C_miaotou",
+   "name": "庙头镇",
+   "lon": 118.70684,
+   "lat": 34.201528,
+   "coord_src": "interp_310tail",
+   "is_agri_hub": false
+  },
+  {
+   "id": "C_dongliu",
+   "name": "东柳村",
+   "lon": 118.712766,
+   "lat": 34.196325,
+   "coord_src": "interp_310tail",
+   "is_agri_hub": false
+  },
+  {
+   "id": "C_tongyang",
+   "name": "潼阳镇",
+   "lon": 118.63695,
+   "lat": 34.254918,
+   "coord_src": "interp_310tail",
+   "is_agri_hub": false
+  },
+  {
+   "id": "C_yeyu",
+   "name": "叶圩",
+   "lon": 118.615603,
+   "lat": 34.273651,
+   "coord_src": "interp_310tail",
+   "is_agri_hub": false
+  },
+  {
+   "id": "V003",
+   "name": "山荡村",
+   "lon": 118.680453,
+   "lat": 34.158775,
+   "coord_src": "real_C",
+   "is_agri_hub": false
+  }
+ ]
+}

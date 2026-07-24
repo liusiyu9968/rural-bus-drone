@@ -1,0 +1,57 @@
+{
+ "meta": {
+  "instance": "cargo_ms",
+  "note": "G0全覆盖;低成本高服务损失",
+  "N_aux_max": 4
+ },
+ "routes": [
+  {
+   "route_id": "g1",
+   "villages": [
+    "C_m1",
+    "C_m2",
+    "C_m3",
+    "C_m4"
+   ],
+   "cost_aux": 210.0,
+   "loss_aux": 12.8
+  },
+  {
+   "route_id": "g2",
+   "villages": [
+    "C_m5",
+    "C_m6",
+    "C_m7",
+    "C_m8"
+   ],
+   "cost_aux": 210.0,
+   "loss_aux": 12.8
+  },
+  {
+   "route_id": "g3",
+   "villages": [
+    "C_m9",
+    "C_m10"
+   ],
+   "cost_aux": 120.0,
+   "loss_aux": 6.4
+  },
+  {
+   "route_id": "g_all",
+   "villages": [
+    "C_m1",
+    "C_m2",
+    "C_m3",
+    "C_m4",
+    "C_m5",
+    "C_m6",
+    "C_m7",
+    "C_m8",
+    "C_m9",
+    "C_m10"
+   ],
+   "cost_aux": 510.0,
+   "loss_aux": 32.0
+  }
+ ]
+}

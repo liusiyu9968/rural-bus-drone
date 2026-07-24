@@ -1,0 +1,119 @@
+{
+ "meta": {
+  "instance": "cargo_ms",
+  "coord_system": "WGS84",
+  "desc": "多区段走廊(R310:S0->F001->V005),下行货集中S0->F001;Q̄=18逐区段紧但日总(2×18=36)松→证M-1日总掩盖区段峰值",
+  "note": "变体:真实锚点+片区插值坐标,coord_src标注"
+ },
+ "stations": [
+  {
+   "id": "S0",
+   "name": "汽车东站CDC",
+   "lon": 118.792,
+   "lat": 34.108,
+   "is_drone_station": true,
+   "is_hub": true,
+   "confidence": "C"
+  },
+  {
+   "id": "F001",
+   "name": "花木大世界",
+   "lon": 118.75257,
+   "lat": 34.15947,
+   "is_drone_station": true,
+   "is_hub": false,
+   "confidence": "A"
+  },
+  {
+   "id": "V005",
+   "name": "潼西社区站",
+   "lon": 118.61157,
+   "lat": 34.27587,
+   "is_drone_station": true,
+   "is_hub": false,
+   "confidence": "A"
+  }
+ ],
+ "customers": [
+  {
+   "id": "C_m1",
+   "name": "花木大世界",
+   "lon": 118.75257,
+   "lat": 34.15947,
+   "coord_src": "interp",
+   "is_agri_hub": true
+  },
+  {
+   "id": "C_m2",
+   "name": "循环园",
+   "lon": 118.75042,
+   "lat": 34.16081,
+   "coord_src": "interp",
+   "is_agri_hub": true
+  },
+  {
+   "id": "C_m3",
+   "name": "国际花木城",
+   "lon": 118.72788,
+   "lat": 34.16858,
+   "coord_src": "interp",
+   "is_agri_hub": true
+  },
+  {
+   "id": "C_m4",
+   "name": "盆景区",
+   "lon": 118.73339,
+   "lat": 34.16602,
+   "coord_src": "interp",
+   "is_agri_hub": true
+  },
+  {
+   "id": "C_m5",
+   "name": "春晓园",
+   "lon": 118.7332,
+   "lat": 34.17469,
+   "coord_src": "interp",
+   "is_agri_hub": true
+  },
+  {
+   "id": "C_m6",
+   "name": "艺森园",
+   "lon": 118.735,
+   "lat": 34.17,
+   "coord_src": "interp",
+   "is_agri_hub": true
+  },
+  {
+   "id": "C_m7",
+   "name": "苏北花卉",
+   "lon": 118.69501,
+   "lat": 34.17804,
+   "coord_src": "interp",
+   "is_agri_hub": true
+  },
+  {
+   "id": "C_m8",
+   "name": "高庄桥",
+   "lon": 118.72,
+   "lat": 34.168,
+   "coord_src": "interp",
+   "is_agri_hub": true
+  },
+  {
+   "id": "C_m9",
+   "name": "潼西邻",
+   "lon": 118.615,
+   "lat": 34.278,
+   "coord_src": "interp",
+   "is_agri_hub": false
+  },
+  {
+   "id": "C_m10",
+   "name": "叶圩",
+   "lon": 118.64,
+   "lat": 34.25,
+   "coord_src": "interp",
+   "is_agri_hub": false
+  }
+ ]
+}

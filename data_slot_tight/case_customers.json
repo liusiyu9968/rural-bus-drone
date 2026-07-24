@@ -1,0 +1,144 @@
+{
+ "meta": {
+  "instance": "slot_tight",
+  "coord_system": "WGS84",
+  "desc": "搭载位紧(H̄=1,Q̄=200松):验M-3去搭载位的plan-then-validate",
+  "note": "变体:真实锚点+片区插值坐标,coord_src标注"
+ },
+ "stations": [
+  {
+   "id": "S0",
+   "name": "汽车东站CDC",
+   "lon": 118.792,
+   "lat": 34.108,
+   "is_drone_station": true,
+   "is_hub": true,
+   "confidence": "C"
+  },
+  {
+   "id": "F001",
+   "name": "花木大世界",
+   "lon": 118.75257,
+   "lat": 34.15947,
+   "is_drone_station": true,
+   "is_hub": false,
+   "confidence": "A"
+  },
+  {
+   "id": "V001",
+   "name": "埝头村站",
+   "lon": 118.70232,
+   "lat": 34.17541,
+   "is_drone_station": true,
+   "is_hub": false,
+   "confidence": "A"
+  },
+  {
+   "id": "V002",
+   "name": "分水村站",
+   "lon": 118.74552,
+   "lat": 34.16166,
+   "is_drone_station": true,
+   "is_hub": false,
+   "confidence": "A"
+  }
+ ],
+ "customers": [
+  {
+   "id": "C_h1",
+   "name": "苏北花卉",
+   "lon": 118.69501,
+   "lat": 34.17804,
+   "coord_src": "interp",
+   "is_agri_hub": true
+  },
+  {
+   "id": "C_h2",
+   "name": "埝头邻",
+   "lon": 118.705,
+   "lat": 34.174,
+   "coord_src": "interp",
+   "is_agri_hub": true
+  },
+  {
+   "id": "C_h3",
+   "name": "高庄桥",
+   "lon": 118.72,
+   "lat": 34.168,
+   "coord_src": "interp",
+   "is_agri_hub": true
+  },
+  {
+   "id": "C_h4",
+   "name": "国际花木城",
+   "lon": 118.72788,
+   "lat": 34.16858,
+   "coord_src": "interp",
+   "is_agri_hub": true
+  },
+  {
+   "id": "C_h5",
+   "name": "盆景区",
+   "lon": 118.73339,
+   "lat": 34.16602,
+   "coord_src": "interp",
+   "is_agri_hub": true
+  },
+  {
+   "id": "C_h6",
+   "name": "分水邻",
+   "lon": 118.748,
+   "lat": 34.162,
+   "coord_src": "interp",
+   "is_agri_hub": true
+  },
+  {
+   "id": "C_h7",
+   "name": "花木大世界",
+   "lon": 118.75257,
+   "lat": 34.15947,
+   "coord_src": "interp",
+   "is_agri_hub": true
+  },
+  {
+   "id": "C_h8",
+   "name": "循环园",
+   "lon": 118.75042,
+   "lat": 34.16081,
+   "coord_src": "interp",
+   "is_agri_hub": true
+  },
+  {
+   "id": "C_h9",
+   "name": "春晓园",
+   "lon": 118.7332,
+   "lat": 34.17469,
+   "coord_src": "interp",
+   "is_agri_hub": true
+  },
+  {
+   "id": "C_h10",
+   "name": "分水南",
+   "lon": 118.746,
+   "lat": 34.159,
+   "coord_src": "interp",
+   "is_agri_hub": true
+  },
+  {
+   "id": "C_h11",
+   "name": "艺森园",
+   "lon": 118.735,
+   "lat": 34.17,
+   "coord_src": "interp",
+   "is_agri_hub": true
+  },
+  {
+   "id": "C_h12",
+   "name": "金鑫嘉苑",
+   "lon": 118.742,
+   "lat": 34.164,
+   "coord_src": "interp",
+   "is_agri_hub": true
+  }
+ ]
+}

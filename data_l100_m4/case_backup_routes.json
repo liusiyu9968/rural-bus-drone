@@ -1,0 +1,809 @@
+{
+ "meta": {
+  "instance": "l100_m4",
+  "note": "单客户兜底,每客户一条备用路线;C-COV可精确覆盖任意子集",
+  "N_aux_max": 100
+ },
+ "routes": [
+  {
+   "route_id": "g_c1",
+   "villages": [
+    "c1"
+   ],
+   "cost_aux": 75.0,
+   "loss_aux": 3.2
+  },
+  {
+   "route_id": "g_c2",
+   "villages": [
+    "c2"
+   ],
+   "cost_aux": 75.0,
+   "loss_aux": 3.2
+  },
+  {
+   "route_id": "g_c3",
+   "villages": [
+    "c3"
+   ],
+   "cost_aux": 75.0,
+   "loss_aux": 3.2
+  },
+  {
+   "route_id": "g_c4",
+   "villages": [
+    "c4"
+   ],
+   "cost_aux": 75.0,
+   "loss_aux": 3.2
+  },
+  {
+   "route_id": "g_c5",
+   "villages": [
+    "c5"
+   ],
+   "cost_aux": 75.0,
+   "loss_aux": 3.2
+  },
+  {
+   "route_id": "g_c6",
+   "villages": [
+    "c6"
+   ],
+   "cost_aux": 75.0,
+   "loss_aux": 3.2
+  },
+  {
+   "route_id": "g_c7",
+   "villages": [
+    "c7"
+   ],
+   "cost_aux": 75.0,
+   "loss_aux": 3.2
+  },
+  {
+   "route_id": "g_c8",
+   "villages": [
+    "c8"
+   ],
+   "cost_aux": 75.0,
+   "loss_aux": 3.2
+  },
+  {
+   "route_id": "g_c9",
+   "villages": [
+    "c9"
+   ],
+   "cost_aux": 75.0,
+   "loss_aux": 3.2
+  },
+  {
+   "route_id": "g_c10",
+   "villages": [
+    "c10"
+   ],
+   "cost_aux": 75.0,
+   "loss_aux": 3.2
+  },
+  {
+   "route_id": "g_c11",
+   "villages": [
+    "c11"
+   ],
+   "cost_aux": 75.0,
+   "loss_aux": 3.2
+  },
+  {
+   "route_id": "g_c12",
+   "villages": [
+    "c12"
+   ],
+   "cost_aux": 75.0,
+   "loss_aux": 3.2
+  },
+  {
+   "route_id": "g_c13",
+   "villages": [
+    "c13"
+   ],
+   "cost_aux": 75.0,
+   "loss_aux": 3.2
+  },
+  {
+   "route_id": "g_c14",
+   "villages": [
+    "c14"
+   ],
+   "cost_aux": 75.0,
+   "loss_aux": 3.2
+  },
+  {
+   "route_id": "g_c15",
+   "villages": [
+    "c15"
+   ],
+   "cost_aux": 75.0,
+   "loss_aux": 3.2
+  },
+  {
+   "route_id": "g_c16",
+   "villages": [
+    "c16"
+   ],
+   "cost_aux": 75.0,
+   "loss_aux": 3.2
+  },
+  {
+   "route_id": "g_c17",
+   "villages": [
+    "c17"
+   ],
+   "cost_aux": 75.0,
+   "loss_aux": 3.2
+  },
+  {
+   "route_id": "g_c18",
+   "villages": [
+    "c18"
+   ],
+   "cost_aux": 75.0,
+   "loss_aux": 3.2
+  },
+  {
+   "route_id": "g_c19",
+   "villages": [
+    "c19"
+   ],
+   "cost_aux": 75.0,
+   "loss_aux": 3.2
+  },
+  {
+   "route_id": "g_c20",
+   "villages": [
+    "c20"
+   ],
+   "cost_aux": 75.0,
+   "loss_aux": 3.2
+  },
+  {
+   "route_id": "g_c21",
+   "villages": [
+    "c21"
+   ],
+   "cost_aux": 75.0,
+   "loss_aux": 3.2
+  },
+  {
+   "route_id": "g_c22",
+   "villages": [
+    "c22"
+   ],
+   "cost_aux": 75.0,
+   "loss_aux": 3.2
+  },
+  {
+   "route_id": "g_c23",
+   "villages": [
+    "c23"
+   ],
+   "cost_aux": 75.0,
+   "loss_aux": 3.2
+  },
+  {
+   "route_id": "g_c24",
+   "villages": [
+    "c24"
+   ],
+   "cost_aux": 75.0,
+   "loss_aux": 3.2
+  },
+  {
+   "route_id": "g_c25",
+   "villages": [
+    "c25"
+   ],
+   "cost_aux": 75.0,
+   "loss_aux": 3.2
+  },
+  {
+   "route_id": "g_c26",
+   "villages": [
+    "c26"
+   ],
+   "cost_aux": 75.0,
+   "loss_aux": 3.2
+  },
+  {
+   "route_id": "g_c27",
+   "villages": [
+    "c27"
+   ],
+   "cost_aux": 75.0,
+   "loss_aux": 3.2
+  },
+  {
+   "route_id": "g_c28",
+   "villages": [
+    "c28"
+   ],
+   "cost_aux": 75.0,
+   "loss_aux": 3.2
+  },
+  {
+   "route_id": "g_c29",
+   "villages": [
+    "c29"
+   ],
+   "cost_aux": 75.0,
+   "loss_aux": 3.2
+  },
+  {
+   "route_id": "g_c30",
+   "villages": [
+    "c30"
+   ],
+   "cost_aux": 75.0,
+   "loss_aux": 3.2
+  },
+  {
+   "route_id": "g_c31",
+   "villages": [
+    "c31"
+   ],
+   "cost_aux": 75.0,
+   "loss_aux": 3.2
+  },
+  {
+   "route_id": "g_c32",
+   "villages": [
+    "c32"
+   ],
+   "cost_aux": 75.0,
+   "loss_aux": 3.2
+  },
+  {
+   "route_id": "g_c33",
+   "villages": [
+    "c33"
+   ],
+   "cost_aux": 75.0,
+   "loss_aux": 3.2
+  },
+  {
+   "route_id": "g_c34",
+   "villages": [
+    "c34"
+   ],
+   "cost_aux": 75.0,
+   "loss_aux": 3.2
+  },
+  {
+   "route_id": "g_c35",
+   "villages": [
+    "c35"
+   ],
+   "cost_aux": 75.0,
+   "loss_aux": 3.2
+  },
+  {
+   "route_id": "g_c36",
+   "villages": [
+    "c36"
+   ],
+   "cost_aux": 75.0,
+   "loss_aux": 3.2
+  },
+  {
+   "route_id": "g_c37",
+   "villages": [
+    "c37"
+   ],
+   "cost_aux": 75.0,
+   "loss_aux": 3.2
+  },
+  {
+   "route_id": "g_c38",
+   "villages": [
+    "c38"
+   ],
+   "cost_aux": 75.0,
+   "loss_aux": 3.2
+  },
+  {
+   "route_id": "g_c39",
+   "villages": [
+    "c39"
+   ],
+   "cost_aux": 75.0,
+   "loss_aux": 3.2
+  },
+  {
+   "route_id": "g_c40",
+   "villages": [
+    "c40"
+   ],
+   "cost_aux": 75.0,
+   "loss_aux": 3.2
+  },
+  {
+   "route_id": "g_c41",
+   "villages": [
+    "c41"
+   ],
+   "cost_aux": 75.0,
+   "loss_aux": 3.2
+  },
+  {
+   "route_id": "g_c42",
+   "villages": [
+    "c42"
+   ],
+   "cost_aux": 75.0,
+   "loss_aux": 3.2
+  },
+  {
+   "route_id": "g_c43",
+   "villages": [
+    "c43"
+   ],
+   "cost_aux": 75.0,
+   "loss_aux": 3.2
+  },
+  {
+   "route_id": "g_c44",
+   "villages": [
+    "c44"
+   ],
+   "cost_aux": 75.0,
+   "loss_aux": 3.2
+  },
+  {
+   "route_id": "g_c45",
+   "villages": [
+    "c45"
+   ],
+   "cost_aux": 75.0,
+   "loss_aux": 3.2
+  },
+  {
+   "route_id": "g_c46",
+   "villages": [
+    "c46"
+   ],
+   "cost_aux": 75.0,
+   "loss_aux": 3.2
+  },
+  {
+   "route_id": "g_c47",
+   "villages": [
+    "c47"
+   ],
+   "cost_aux": 75.0,
+   "loss_aux": 3.2
+  },
+  {
+   "route_id": "g_c48",
+   "villages": [
+    "c48"
+   ],
+   "cost_aux": 75.0,
+   "loss_aux": 3.2
+  },
+  {
+   "route_id": "g_c49",
+   "villages": [
+    "c49"
+   ],
+   "cost_aux": 75.0,
+   "loss_aux": 3.2
+  },
+  {
+   "route_id": "g_c50",
+   "villages": [
+    "c50"
+   ],
+   "cost_aux": 75.0,
+   "loss_aux": 3.2
+  },
+  {
+   "route_id": "g_c51",
+   "villages": [
+    "c51"
+   ],
+   "cost_aux": 75.0,
+   "loss_aux": 3.2
+  },
+  {
+   "route_id": "g_c52",
+   "villages": [
+    "c52"
+   ],
+   "cost_aux": 75.0,
+   "loss_aux": 3.2
+  },
+  {
+   "route_id": "g_c53",
+   "villages": [
+    "c53"
+   ],
+   "cost_aux": 75.0,
+   "loss_aux": 3.2
+  },
+  {
+   "route_id": "g_c54",
+   "villages": [
+    "c54"
+   ],
+   "cost_aux": 75.0,
+   "loss_aux": 3.2
+  },
+  {
+   "route_id": "g_c55",
+   "villages": [
+    "c55"
+   ],
+   "cost_aux": 75.0,
+   "loss_aux": 3.2
+  },
+  {
+   "route_id": "g_c56",
+   "villages": [
+    "c56"
+   ],
+   "cost_aux": 75.0,
+   "loss_aux": 3.2
+  },
+  {
+   "route_id": "g_c57",
+   "villages": [
+    "c57"
+   ],
+   "cost_aux": 75.0,
+   "loss_aux": 3.2
+  },
+  {
+   "route_id": "g_c58",
+   "villages": [
+    "c58"
+   ],
+   "cost_aux": 75.0,
+   "loss_aux": 3.2
+  },
+  {
+   "route_id": "g_c59",
+   "villages": [
+    "c59"
+   ],
+   "cost_aux": 75.0,
+   "loss_aux": 3.2
+  },
+  {
+   "route_id": "g_c60",
+   "villages": [
+    "c60"
+   ],
+   "cost_aux": 75.0,
+   "loss_aux": 3.2
+  },
+  {
+   "route_id": "g_c61",
+   "villages": [
+    "c61"
+   ],
+   "cost_aux": 75.0,
+   "loss_aux": 3.2
+  },
+  {
+   "route_id": "g_c62",
+   "villages": [
+    "c62"
+   ],
+   "cost_aux": 75.0,
+   "loss_aux": 3.2
+  },
+  {
+   "route_id": "g_c63",
+   "villages": [
+    "c63"
+   ],
+   "cost_aux": 75.0,
+   "loss_aux": 3.2
+  },
+  {
+   "route_id": "g_c64",
+   "villages": [
+    "c64"
+   ],
+   "cost_aux": 75.0,
+   "loss_aux": 3.2
+  },
+  {
+   "route_id": "g_c65",
+   "villages": [
+    "c65"
+   ],
+   "cost_aux": 75.0,
+   "loss_aux": 3.2
+  },
+  {
+   "route_id": "g_c66",
+   "villages": [
+    "c66"
+   ],
+   "cost_aux": 75.0,
+   "loss_aux": 3.2
+  },
+  {
+   "route_id": "g_c67",
+   "villages": [
+    "c67"
+   ],
+   "cost_aux": 75.0,
+   "loss_aux": 3.2
+  },
+  {
+   "route_id": "g_c68",
+   "villages": [
+    "c68"
+   ],
+   "cost_aux": 75.0,
+   "loss_aux": 3.2
+  },
+  {
+   "route_id": "g_c69",
+   "villages": [
+    "c69"
+   ],
+   "cost_aux": 75.0,
+   "loss_aux": 3.2
+  },
+  {
+   "route_id": "g_c70",
+   "villages": [
+    "c70"
+   ],
+   "cost_aux": 75.0,
+   "loss_aux": 3.2
+  },
+  {
+   "route_id": "g_c71",
+   "villages": [
+    "c71"
+   ],
+   "cost_aux": 75.0,
+   "loss_aux": 3.2
+  },
+  {
+   "route_id": "g_c72",
+   "villages": [
+    "c72"
+   ],
+   "cost_aux": 75.0,
+   "loss_aux": 3.2
+  },
+  {
+   "route_id": "g_c73",
+   "villages": [
+    "c73"
+   ],
+   "cost_aux": 75.0,
+   "loss_aux": 3.2
+  },
+  {
+   "route_id": "g_c74",
+   "villages": [
+    "c74"
+   ],
+   "cost_aux": 75.0,
+   "loss_aux": 3.2
+  },
+  {
+   "route_id": "g_c75",
+   "villages": [
+    "c75"
+   ],
+   "cost_aux": 75.0,
+   "loss_aux": 3.2
+  },
+  {
+   "route_id": "g_c76",
+   "villages": [
+    "c76"
+   ],
+   "cost_aux": 75.0,
+   "loss_aux": 3.2
+  },
+  {
+   "route_id": "g_c77",
+   "villages": [
+    "c77"
+   ],
+   "cost_aux": 75.0,
+   "loss_aux": 3.2
+  },
+  {
+   "route_id": "g_c78",
+   "villages": [
+    "c78"
+   ],
+   "cost_aux": 75.0,
+   "loss_aux": 3.2
+  },
+  {
+   "route_id": "g_c79",
+   "villages": [
+    "c79"
+   ],
+   "cost_aux": 75.0,
+   "loss_aux": 3.2
+  },
+  {
+   "route_id": "g_c80",
+   "villages": [
+    "c80"
+   ],
+   "cost_aux": 75.0,
+   "loss_aux": 3.2
+  },
+  {
+   "route_id": "g_c81",
+   "villages": [
+    "c81"
+   ],
+   "cost_aux": 75.0,
+   "loss_aux": 3.2
+  },
+  {
+   "route_id": "g_c82",
+   "villages": [
+    "c82"
+   ],
+   "cost_aux": 75.0,
+   "loss_aux": 3.2
+  },
+  {
+   "route_id": "g_c83",
+   "villages": [
+    "c83"
+   ],
+   "cost_aux": 75.0,
+   "loss_aux": 3.2
+  },
+  {
+   "route_id": "g_c84",
+   "villages": [
+    "c84"
+   ],
+   "cost_aux": 75.0,
+   "loss_aux": 3.2
+  },
+  {
+   "route_id": "g_c85",
+   "villages": [
+    "c85"
+   ],
+   "cost_aux": 75.0,
+   "loss_aux": 3.2
+  },
+  {
+   "route_id": "g_c86",
+   "villages": [
+    "c86"
+   ],
+   "cost_aux": 75.0,
+   "loss_aux": 3.2
+  },
+  {
+   "route_id": "g_c87",
+   "villages": [
+    "c87"
+   ],
+   "cost_aux": 75.0,
+   "loss_aux": 3.2
+  },
+  {
+   "route_id": "g_c88",
+   "villages": [
+    "c88"
+   ],
+   "cost_aux": 75.0,
+   "loss_aux": 3.2
+  },
+  {
+   "route_id": "g_c89",
+   "villages": [
+    "c89"
+   ],
+   "cost_aux": 75.0,
+   "loss_aux": 3.2
+  },
+  {
+   "route_id": "g_c90",
+   "villages": [
+    "c90"
+   ],
+   "cost_aux": 75.0,
+   "loss_aux": 3.2
+  },
+  {
+   "route_id": "g_c91",
+   "villages": [
+    "c91"
+   ],
+   "cost_aux": 75.0,
+   "loss_aux": 3.2
+  },
+  {
+   "route_id": "g_c92",
+   "villages": [
+    "c92"
+   ],
+   "cost_aux": 75.0,
+   "loss_aux": 3.2
+  },
+  {
+   "route_id": "g_c93",
+   "villages": [
+    "c93"
+   ],
+   "cost_aux": 75.0,
+   "loss_aux": 3.2
+  },
+  {
+   "route_id": "g_c94",
+   "villages": [
+    "c94"
+   ],
+   "cost_aux": 75.0,
+   "loss_aux": 3.2
+  },
+  {
+   "route_id": "g_c95",
+   "villages": [
+    "c95"
+   ],
+   "cost_aux": 75.0,
+   "loss_aux": 3.2
+  },
+  {
+   "route_id": "g_c96",
+   "villages": [
+    "c96"
+   ],
+   "cost_aux": 75.0,
+   "loss_aux": 3.2
+  },
+  {
+   "route_id": "g_c97",
+   "villages": [
+    "c97"
+   ],
+   "cost_aux": 75.0,
+   "loss_aux": 3.2
+  },
+  {
+   "route_id": "g_c98",
+   "villages": [
+    "c98"
+   ],
+   "cost_aux": 75.0,
+   "loss_aux": 3.2
+  },
+  {
+   "route_id": "g_c99",
+   "villages": [
+    "c99"
+   ],
+   "cost_aux": 75.0,
+   "loss_aux": 3.2
+  },
+  {
+   "route_id": "g_c100",
+   "villages": [
+    "c100"
+   ],
+   "cost_aux": 75.0,
+   "loss_aux": 3.2
+  }
+ ]
+}

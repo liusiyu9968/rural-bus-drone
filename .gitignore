@@ -1,0 +1,63 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Editor / OS
+.vscode/
+.idea/
+*.swp
+*~
+Thumbs.db
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Gurobi logs
+*.log
+gurobi.log
+
+# Raw source data (large xlsx, not redistributed)
+*.xlsx
+_xlsx_dump.json
+_flower_dump.json
+
+# Intermediate / scratch files
+_snap_before.py
+_snap_after.py
+snap_before.py
+snap_after.py
+_paper_text.txt
+code_diff.patch
+before_after.json
+*.OLD.json
+*_OLD.json
+search_out.txt
+*.audit.*
+*.audit
+timing_test.txt
+timing_audit.txt
+plot_check.log
+*.rerun*.log
+
+# Claude settings (not part of the paper package)
+.claude/
+
+# Chinese-language internal planning docs (not part of the paper package)
+固定班次.md
+绘图准则.md
+通用绘图.md
+文章整体安排.md
+__pycache__/论文初稿0719/

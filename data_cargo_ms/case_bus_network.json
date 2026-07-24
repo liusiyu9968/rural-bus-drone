@@ -1,0 +1,2912 @@
+{
+ "meta": {
+  "instance": "cargo_ms",
+  "coord_system": "WGS84",
+  "cruise_kmh": {
+   "urban": 25.0,
+   "rural": 30.0
+  },
+  "dwell_min": {
+   "S0": 5,
+   "F001": 3,
+   "V001": 2,
+   "V002": 2,
+   "V005": 2
+  },
+  "timing_note": "站序+间隔真实值;站间时刻WGS84 haversine×1.3÷巡航反推",
+  "Qbar": 18.0,
+  "Hbar": 4
+ },
+ "routes": {
+  "R310": {
+   "name": "310路 汽车东站—花木大世界—潼西(多区段)",
+   "stations_fwd": [
+    "S0",
+    "F001",
+    "V005"
+   ],
+   "stations_bwd": [
+    "V005",
+    "F001",
+    "S0"
+   ],
+   "headway_min": 18,
+   "service_window": [
+    "06:00",
+    "18:00"
+   ]
+  }
+ },
+ "trips": [
+  {
+   "trip_id": "R310_fwd_t1",
+   "route": "R310",
+   "direction": "+1",
+   "stops": [
+    {
+     "station": "S0",
+     "arr": null,
+     "dep": "06:00"
+    },
+    {
+     "station": "F001",
+     "arr": "06:21",
+     "dep": "06:24"
+    },
+    {
+     "station": "V005",
+     "arr": "07:12",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "S0->F001",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    },
+    {
+     "l": "F001->V005",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    }
+   ]
+  },
+  {
+   "trip_id": "R310_fwd_t2",
+   "route": "R310",
+   "direction": "+1",
+   "stops": [
+    {
+     "station": "S0",
+     "arr": null,
+     "dep": "06:18"
+    },
+    {
+     "station": "F001",
+     "arr": "06:39",
+     "dep": "06:42"
+    },
+    {
+     "station": "V005",
+     "arr": "07:30",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "S0->F001",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    },
+    {
+     "l": "F001->V005",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    }
+   ]
+  },
+  {
+   "trip_id": "R310_fwd_t3",
+   "route": "R310",
+   "direction": "+1",
+   "stops": [
+    {
+     "station": "S0",
+     "arr": null,
+     "dep": "06:36"
+    },
+    {
+     "station": "F001",
+     "arr": "06:57",
+     "dep": "07:00"
+    },
+    {
+     "station": "V005",
+     "arr": "07:48",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "S0->F001",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    },
+    {
+     "l": "F001->V005",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    }
+   ]
+  },
+  {
+   "trip_id": "R310_fwd_t4",
+   "route": "R310",
+   "direction": "+1",
+   "stops": [
+    {
+     "station": "S0",
+     "arr": null,
+     "dep": "06:54"
+    },
+    {
+     "station": "F001",
+     "arr": "07:15",
+     "dep": "07:18"
+    },
+    {
+     "station": "V005",
+     "arr": "08:06",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "S0->F001",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    },
+    {
+     "l": "F001->V005",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    }
+   ]
+  },
+  {
+   "trip_id": "R310_fwd_t5",
+   "route": "R310",
+   "direction": "+1",
+   "stops": [
+    {
+     "station": "S0",
+     "arr": null,
+     "dep": "07:12"
+    },
+    {
+     "station": "F001",
+     "arr": "07:33",
+     "dep": "07:36"
+    },
+    {
+     "station": "V005",
+     "arr": "08:24",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "S0->F001",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    },
+    {
+     "l": "F001->V005",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    }
+   ]
+  },
+  {
+   "trip_id": "R310_fwd_t6",
+   "route": "R310",
+   "direction": "+1",
+   "stops": [
+    {
+     "station": "S0",
+     "arr": null,
+     "dep": "07:30"
+    },
+    {
+     "station": "F001",
+     "arr": "07:51",
+     "dep": "07:54"
+    },
+    {
+     "station": "V005",
+     "arr": "08:42",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "S0->F001",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    },
+    {
+     "l": "F001->V005",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    }
+   ]
+  },
+  {
+   "trip_id": "R310_fwd_t7",
+   "route": "R310",
+   "direction": "+1",
+   "stops": [
+    {
+     "station": "S0",
+     "arr": null,
+     "dep": "07:48"
+    },
+    {
+     "station": "F001",
+     "arr": "08:09",
+     "dep": "08:12"
+    },
+    {
+     "station": "V005",
+     "arr": "09:00",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "S0->F001",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    },
+    {
+     "l": "F001->V005",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    }
+   ]
+  },
+  {
+   "trip_id": "R310_fwd_t8",
+   "route": "R310",
+   "direction": "+1",
+   "stops": [
+    {
+     "station": "S0",
+     "arr": null,
+     "dep": "08:06"
+    },
+    {
+     "station": "F001",
+     "arr": "08:27",
+     "dep": "08:30"
+    },
+    {
+     "station": "V005",
+     "arr": "09:18",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "S0->F001",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    },
+    {
+     "l": "F001->V005",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    }
+   ]
+  },
+  {
+   "trip_id": "R310_fwd_t9",
+   "route": "R310",
+   "direction": "+1",
+   "stops": [
+    {
+     "station": "S0",
+     "arr": null,
+     "dep": "08:24"
+    },
+    {
+     "station": "F001",
+     "arr": "08:45",
+     "dep": "08:48"
+    },
+    {
+     "station": "V005",
+     "arr": "09:36",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "S0->F001",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    },
+    {
+     "l": "F001->V005",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    }
+   ]
+  },
+  {
+   "trip_id": "R310_fwd_t10",
+   "route": "R310",
+   "direction": "+1",
+   "stops": [
+    {
+     "station": "S0",
+     "arr": null,
+     "dep": "08:42"
+    },
+    {
+     "station": "F001",
+     "arr": "09:03",
+     "dep": "09:06"
+    },
+    {
+     "station": "V005",
+     "arr": "09:54",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "S0->F001",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    },
+    {
+     "l": "F001->V005",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    }
+   ]
+  },
+  {
+   "trip_id": "R310_fwd_t11",
+   "route": "R310",
+   "direction": "+1",
+   "stops": [
+    {
+     "station": "S0",
+     "arr": null,
+     "dep": "09:00"
+    },
+    {
+     "station": "F001",
+     "arr": "09:21",
+     "dep": "09:24"
+    },
+    {
+     "station": "V005",
+     "arr": "10:12",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "S0->F001",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    },
+    {
+     "l": "F001->V005",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    }
+   ]
+  },
+  {
+   "trip_id": "R310_fwd_t12",
+   "route": "R310",
+   "direction": "+1",
+   "stops": [
+    {
+     "station": "S0",
+     "arr": null,
+     "dep": "09:18"
+    },
+    {
+     "station": "F001",
+     "arr": "09:39",
+     "dep": "09:42"
+    },
+    {
+     "station": "V005",
+     "arr": "10:30",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "S0->F001",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    },
+    {
+     "l": "F001->V005",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    }
+   ]
+  },
+  {
+   "trip_id": "R310_fwd_t13",
+   "route": "R310",
+   "direction": "+1",
+   "stops": [
+    {
+     "station": "S0",
+     "arr": null,
+     "dep": "09:36"
+    },
+    {
+     "station": "F001",
+     "arr": "09:57",
+     "dep": "10:00"
+    },
+    {
+     "station": "V005",
+     "arr": "10:48",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "S0->F001",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    },
+    {
+     "l": "F001->V005",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    }
+   ]
+  },
+  {
+   "trip_id": "R310_fwd_t14",
+   "route": "R310",
+   "direction": "+1",
+   "stops": [
+    {
+     "station": "S0",
+     "arr": null,
+     "dep": "09:54"
+    },
+    {
+     "station": "F001",
+     "arr": "10:15",
+     "dep": "10:18"
+    },
+    {
+     "station": "V005",
+     "arr": "11:06",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "S0->F001",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    },
+    {
+     "l": "F001->V005",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    }
+   ]
+  },
+  {
+   "trip_id": "R310_fwd_t15",
+   "route": "R310",
+   "direction": "+1",
+   "stops": [
+    {
+     "station": "S0",
+     "arr": null,
+     "dep": "10:12"
+    },
+    {
+     "station": "F001",
+     "arr": "10:33",
+     "dep": "10:36"
+    },
+    {
+     "station": "V005",
+     "arr": "11:24",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "S0->F001",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    },
+    {
+     "l": "F001->V005",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    }
+   ]
+  },
+  {
+   "trip_id": "R310_fwd_t16",
+   "route": "R310",
+   "direction": "+1",
+   "stops": [
+    {
+     "station": "S0",
+     "arr": null,
+     "dep": "10:30"
+    },
+    {
+     "station": "F001",
+     "arr": "10:51",
+     "dep": "10:54"
+    },
+    {
+     "station": "V005",
+     "arr": "11:42",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "S0->F001",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    },
+    {
+     "l": "F001->V005",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    }
+   ]
+  },
+  {
+   "trip_id": "R310_fwd_t17",
+   "route": "R310",
+   "direction": "+1",
+   "stops": [
+    {
+     "station": "S0",
+     "arr": null,
+     "dep": "10:48"
+    },
+    {
+     "station": "F001",
+     "arr": "11:09",
+     "dep": "11:12"
+    },
+    {
+     "station": "V005",
+     "arr": "12:00",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "S0->F001",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    },
+    {
+     "l": "F001->V005",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    }
+   ]
+  },
+  {
+   "trip_id": "R310_fwd_t18",
+   "route": "R310",
+   "direction": "+1",
+   "stops": [
+    {
+     "station": "S0",
+     "arr": null,
+     "dep": "11:06"
+    },
+    {
+     "station": "F001",
+     "arr": "11:27",
+     "dep": "11:30"
+    },
+    {
+     "station": "V005",
+     "arr": "12:18",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "S0->F001",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    },
+    {
+     "l": "F001->V005",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    }
+   ]
+  },
+  {
+   "trip_id": "R310_fwd_t19",
+   "route": "R310",
+   "direction": "+1",
+   "stops": [
+    {
+     "station": "S0",
+     "arr": null,
+     "dep": "11:24"
+    },
+    {
+     "station": "F001",
+     "arr": "11:45",
+     "dep": "11:48"
+    },
+    {
+     "station": "V005",
+     "arr": "12:36",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "S0->F001",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    },
+    {
+     "l": "F001->V005",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    }
+   ]
+  },
+  {
+   "trip_id": "R310_fwd_t20",
+   "route": "R310",
+   "direction": "+1",
+   "stops": [
+    {
+     "station": "S0",
+     "arr": null,
+     "dep": "11:42"
+    },
+    {
+     "station": "F001",
+     "arr": "12:03",
+     "dep": "12:06"
+    },
+    {
+     "station": "V005",
+     "arr": "12:54",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "S0->F001",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    },
+    {
+     "l": "F001->V005",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    }
+   ]
+  },
+  {
+   "trip_id": "R310_fwd_t21",
+   "route": "R310",
+   "direction": "+1",
+   "stops": [
+    {
+     "station": "S0",
+     "arr": null,
+     "dep": "12:00"
+    },
+    {
+     "station": "F001",
+     "arr": "12:21",
+     "dep": "12:24"
+    },
+    {
+     "station": "V005",
+     "arr": "13:12",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "S0->F001",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    },
+    {
+     "l": "F001->V005",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    }
+   ]
+  },
+  {
+   "trip_id": "R310_fwd_t22",
+   "route": "R310",
+   "direction": "+1",
+   "stops": [
+    {
+     "station": "S0",
+     "arr": null,
+     "dep": "12:18"
+    },
+    {
+     "station": "F001",
+     "arr": "12:39",
+     "dep": "12:42"
+    },
+    {
+     "station": "V005",
+     "arr": "13:30",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "S0->F001",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    },
+    {
+     "l": "F001->V005",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    }
+   ]
+  },
+  {
+   "trip_id": "R310_fwd_t23",
+   "route": "R310",
+   "direction": "+1",
+   "stops": [
+    {
+     "station": "S0",
+     "arr": null,
+     "dep": "12:36"
+    },
+    {
+     "station": "F001",
+     "arr": "12:57",
+     "dep": "13:00"
+    },
+    {
+     "station": "V005",
+     "arr": "13:48",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "S0->F001",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    },
+    {
+     "l": "F001->V005",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    }
+   ]
+  },
+  {
+   "trip_id": "R310_fwd_t24",
+   "route": "R310",
+   "direction": "+1",
+   "stops": [
+    {
+     "station": "S0",
+     "arr": null,
+     "dep": "12:54"
+    },
+    {
+     "station": "F001",
+     "arr": "13:15",
+     "dep": "13:18"
+    },
+    {
+     "station": "V005",
+     "arr": "14:06",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "S0->F001",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    },
+    {
+     "l": "F001->V005",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    }
+   ]
+  },
+  {
+   "trip_id": "R310_fwd_t25",
+   "route": "R310",
+   "direction": "+1",
+   "stops": [
+    {
+     "station": "S0",
+     "arr": null,
+     "dep": "13:12"
+    },
+    {
+     "station": "F001",
+     "arr": "13:33",
+     "dep": "13:36"
+    },
+    {
+     "station": "V005",
+     "arr": "14:24",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "S0->F001",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    },
+    {
+     "l": "F001->V005",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    }
+   ]
+  },
+  {
+   "trip_id": "R310_fwd_t26",
+   "route": "R310",
+   "direction": "+1",
+   "stops": [
+    {
+     "station": "S0",
+     "arr": null,
+     "dep": "13:30"
+    },
+    {
+     "station": "F001",
+     "arr": "13:51",
+     "dep": "13:54"
+    },
+    {
+     "station": "V005",
+     "arr": "14:42",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "S0->F001",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    },
+    {
+     "l": "F001->V005",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    }
+   ]
+  },
+  {
+   "trip_id": "R310_fwd_t27",
+   "route": "R310",
+   "direction": "+1",
+   "stops": [
+    {
+     "station": "S0",
+     "arr": null,
+     "dep": "13:48"
+    },
+    {
+     "station": "F001",
+     "arr": "14:09",
+     "dep": "14:12"
+    },
+    {
+     "station": "V005",
+     "arr": "15:00",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "S0->F001",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    },
+    {
+     "l": "F001->V005",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    }
+   ]
+  },
+  {
+   "trip_id": "R310_fwd_t28",
+   "route": "R310",
+   "direction": "+1",
+   "stops": [
+    {
+     "station": "S0",
+     "arr": null,
+     "dep": "14:06"
+    },
+    {
+     "station": "F001",
+     "arr": "14:27",
+     "dep": "14:30"
+    },
+    {
+     "station": "V005",
+     "arr": "15:18",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "S0->F001",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    },
+    {
+     "l": "F001->V005",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    }
+   ]
+  },
+  {
+   "trip_id": "R310_fwd_t29",
+   "route": "R310",
+   "direction": "+1",
+   "stops": [
+    {
+     "station": "S0",
+     "arr": null,
+     "dep": "14:24"
+    },
+    {
+     "station": "F001",
+     "arr": "14:45",
+     "dep": "14:48"
+    },
+    {
+     "station": "V005",
+     "arr": "15:36",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "S0->F001",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    },
+    {
+     "l": "F001->V005",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    }
+   ]
+  },
+  {
+   "trip_id": "R310_fwd_t30",
+   "route": "R310",
+   "direction": "+1",
+   "stops": [
+    {
+     "station": "S0",
+     "arr": null,
+     "dep": "14:42"
+    },
+    {
+     "station": "F001",
+     "arr": "15:03",
+     "dep": "15:06"
+    },
+    {
+     "station": "V005",
+     "arr": "15:54",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "S0->F001",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    },
+    {
+     "l": "F001->V005",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    }
+   ]
+  },
+  {
+   "trip_id": "R310_fwd_t31",
+   "route": "R310",
+   "direction": "+1",
+   "stops": [
+    {
+     "station": "S0",
+     "arr": null,
+     "dep": "15:00"
+    },
+    {
+     "station": "F001",
+     "arr": "15:21",
+     "dep": "15:24"
+    },
+    {
+     "station": "V005",
+     "arr": "16:12",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "S0->F001",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    },
+    {
+     "l": "F001->V005",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    }
+   ]
+  },
+  {
+   "trip_id": "R310_fwd_t32",
+   "route": "R310",
+   "direction": "+1",
+   "stops": [
+    {
+     "station": "S0",
+     "arr": null,
+     "dep": "15:18"
+    },
+    {
+     "station": "F001",
+     "arr": "15:39",
+     "dep": "15:42"
+    },
+    {
+     "station": "V005",
+     "arr": "16:30",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "S0->F001",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    },
+    {
+     "l": "F001->V005",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    }
+   ]
+  },
+  {
+   "trip_id": "R310_fwd_t33",
+   "route": "R310",
+   "direction": "+1",
+   "stops": [
+    {
+     "station": "S0",
+     "arr": null,
+     "dep": "15:36"
+    },
+    {
+     "station": "F001",
+     "arr": "15:57",
+     "dep": "16:00"
+    },
+    {
+     "station": "V005",
+     "arr": "16:48",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "S0->F001",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    },
+    {
+     "l": "F001->V005",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    }
+   ]
+  },
+  {
+   "trip_id": "R310_fwd_t34",
+   "route": "R310",
+   "direction": "+1",
+   "stops": [
+    {
+     "station": "S0",
+     "arr": null,
+     "dep": "15:54"
+    },
+    {
+     "station": "F001",
+     "arr": "16:15",
+     "dep": "16:18"
+    },
+    {
+     "station": "V005",
+     "arr": "17:06",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "S0->F001",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    },
+    {
+     "l": "F001->V005",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    }
+   ]
+  },
+  {
+   "trip_id": "R310_fwd_t35",
+   "route": "R310",
+   "direction": "+1",
+   "stops": [
+    {
+     "station": "S0",
+     "arr": null,
+     "dep": "16:12"
+    },
+    {
+     "station": "F001",
+     "arr": "16:33",
+     "dep": "16:36"
+    },
+    {
+     "station": "V005",
+     "arr": "17:24",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "S0->F001",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    },
+    {
+     "l": "F001->V005",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    }
+   ]
+  },
+  {
+   "trip_id": "R310_fwd_t36",
+   "route": "R310",
+   "direction": "+1",
+   "stops": [
+    {
+     "station": "S0",
+     "arr": null,
+     "dep": "16:30"
+    },
+    {
+     "station": "F001",
+     "arr": "16:51",
+     "dep": "16:54"
+    },
+    {
+     "station": "V005",
+     "arr": "17:42",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "S0->F001",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    },
+    {
+     "l": "F001->V005",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    }
+   ]
+  },
+  {
+   "trip_id": "R310_fwd_t37",
+   "route": "R310",
+   "direction": "+1",
+   "stops": [
+    {
+     "station": "S0",
+     "arr": null,
+     "dep": "16:48"
+    },
+    {
+     "station": "F001",
+     "arr": "17:09",
+     "dep": "17:12"
+    },
+    {
+     "station": "V005",
+     "arr": "18:00",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "S0->F001",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    },
+    {
+     "l": "F001->V005",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    }
+   ]
+  },
+  {
+   "trip_id": "R310_fwd_t38",
+   "route": "R310",
+   "direction": "+1",
+   "stops": [
+    {
+     "station": "S0",
+     "arr": null,
+     "dep": "17:06"
+    },
+    {
+     "station": "F001",
+     "arr": "17:27",
+     "dep": "17:30"
+    },
+    {
+     "station": "V005",
+     "arr": "18:18",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "S0->F001",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    },
+    {
+     "l": "F001->V005",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    }
+   ]
+  },
+  {
+   "trip_id": "R310_fwd_t39",
+   "route": "R310",
+   "direction": "+1",
+   "stops": [
+    {
+     "station": "S0",
+     "arr": null,
+     "dep": "17:24"
+    },
+    {
+     "station": "F001",
+     "arr": "17:45",
+     "dep": "17:48"
+    },
+    {
+     "station": "V005",
+     "arr": "18:36",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "S0->F001",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    },
+    {
+     "l": "F001->V005",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    }
+   ]
+  },
+  {
+   "trip_id": "R310_fwd_t40",
+   "route": "R310",
+   "direction": "+1",
+   "stops": [
+    {
+     "station": "S0",
+     "arr": null,
+     "dep": "17:42"
+    },
+    {
+     "station": "F001",
+     "arr": "18:03",
+     "dep": "18:06"
+    },
+    {
+     "station": "V005",
+     "arr": "18:54",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "S0->F001",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    },
+    {
+     "l": "F001->V005",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    }
+   ]
+  },
+  {
+   "trip_id": "R310_fwd_t41",
+   "route": "R310",
+   "direction": "+1",
+   "stops": [
+    {
+     "station": "S0",
+     "arr": null,
+     "dep": "18:00"
+    },
+    {
+     "station": "F001",
+     "arr": "18:21",
+     "dep": "18:24"
+    },
+    {
+     "station": "V005",
+     "arr": "19:12",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "S0->F001",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    },
+    {
+     "l": "F001->V005",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    }
+   ]
+  },
+  {
+   "trip_id": "R310_bwd_t1",
+   "route": "R310",
+   "direction": "-1",
+   "stops": [
+    {
+     "station": "V005",
+     "arr": null,
+     "dep": "06:00"
+    },
+    {
+     "station": "F001",
+     "arr": "06:48",
+     "dep": "06:51"
+    },
+    {
+     "station": "S0",
+     "arr": "07:12",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "V005->F001",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    },
+    {
+     "l": "F001->S0",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    }
+   ]
+  },
+  {
+   "trip_id": "R310_bwd_t2",
+   "route": "R310",
+   "direction": "-1",
+   "stops": [
+    {
+     "station": "V005",
+     "arr": null,
+     "dep": "06:18"
+    },
+    {
+     "station": "F001",
+     "arr": "07:06",
+     "dep": "07:09"
+    },
+    {
+     "station": "S0",
+     "arr": "07:30",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "V005->F001",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    },
+    {
+     "l": "F001->S0",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    }
+   ]
+  },
+  {
+   "trip_id": "R310_bwd_t3",
+   "route": "R310",
+   "direction": "-1",
+   "stops": [
+    {
+     "station": "V005",
+     "arr": null,
+     "dep": "06:36"
+    },
+    {
+     "station": "F001",
+     "arr": "07:24",
+     "dep": "07:27"
+    },
+    {
+     "station": "S0",
+     "arr": "07:48",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "V005->F001",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    },
+    {
+     "l": "F001->S0",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    }
+   ]
+  },
+  {
+   "trip_id": "R310_bwd_t4",
+   "route": "R310",
+   "direction": "-1",
+   "stops": [
+    {
+     "station": "V005",
+     "arr": null,
+     "dep": "06:54"
+    },
+    {
+     "station": "F001",
+     "arr": "07:42",
+     "dep": "07:45"
+    },
+    {
+     "station": "S0",
+     "arr": "08:06",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "V005->F001",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    },
+    {
+     "l": "F001->S0",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    }
+   ]
+  },
+  {
+   "trip_id": "R310_bwd_t5",
+   "route": "R310",
+   "direction": "-1",
+   "stops": [
+    {
+     "station": "V005",
+     "arr": null,
+     "dep": "07:12"
+    },
+    {
+     "station": "F001",
+     "arr": "08:00",
+     "dep": "08:03"
+    },
+    {
+     "station": "S0",
+     "arr": "08:24",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "V005->F001",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    },
+    {
+     "l": "F001->S0",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    }
+   ]
+  },
+  {
+   "trip_id": "R310_bwd_t6",
+   "route": "R310",
+   "direction": "-1",
+   "stops": [
+    {
+     "station": "V005",
+     "arr": null,
+     "dep": "07:30"
+    },
+    {
+     "station": "F001",
+     "arr": "08:18",
+     "dep": "08:21"
+    },
+    {
+     "station": "S0",
+     "arr": "08:42",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "V005->F001",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    },
+    {
+     "l": "F001->S0",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    }
+   ]
+  },
+  {
+   "trip_id": "R310_bwd_t7",
+   "route": "R310",
+   "direction": "-1",
+   "stops": [
+    {
+     "station": "V005",
+     "arr": null,
+     "dep": "07:48"
+    },
+    {
+     "station": "F001",
+     "arr": "08:36",
+     "dep": "08:39"
+    },
+    {
+     "station": "S0",
+     "arr": "09:00",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "V005->F001",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    },
+    {
+     "l": "F001->S0",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    }
+   ]
+  },
+  {
+   "trip_id": "R310_bwd_t8",
+   "route": "R310",
+   "direction": "-1",
+   "stops": [
+    {
+     "station": "V005",
+     "arr": null,
+     "dep": "08:06"
+    },
+    {
+     "station": "F001",
+     "arr": "08:54",
+     "dep": "08:57"
+    },
+    {
+     "station": "S0",
+     "arr": "09:18",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "V005->F001",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    },
+    {
+     "l": "F001->S0",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    }
+   ]
+  },
+  {
+   "trip_id": "R310_bwd_t9",
+   "route": "R310",
+   "direction": "-1",
+   "stops": [
+    {
+     "station": "V005",
+     "arr": null,
+     "dep": "08:24"
+    },
+    {
+     "station": "F001",
+     "arr": "09:12",
+     "dep": "09:15"
+    },
+    {
+     "station": "S0",
+     "arr": "09:36",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "V005->F001",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    },
+    {
+     "l": "F001->S0",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    }
+   ]
+  },
+  {
+   "trip_id": "R310_bwd_t10",
+   "route": "R310",
+   "direction": "-1",
+   "stops": [
+    {
+     "station": "V005",
+     "arr": null,
+     "dep": "08:42"
+    },
+    {
+     "station": "F001",
+     "arr": "09:30",
+     "dep": "09:33"
+    },
+    {
+     "station": "S0",
+     "arr": "09:54",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "V005->F001",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    },
+    {
+     "l": "F001->S0",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    }
+   ]
+  },
+  {
+   "trip_id": "R310_bwd_t11",
+   "route": "R310",
+   "direction": "-1",
+   "stops": [
+    {
+     "station": "V005",
+     "arr": null,
+     "dep": "09:00"
+    },
+    {
+     "station": "F001",
+     "arr": "09:48",
+     "dep": "09:51"
+    },
+    {
+     "station": "S0",
+     "arr": "10:12",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "V005->F001",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    },
+    {
+     "l": "F001->S0",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    }
+   ]
+  },
+  {
+   "trip_id": "R310_bwd_t12",
+   "route": "R310",
+   "direction": "-1",
+   "stops": [
+    {
+     "station": "V005",
+     "arr": null,
+     "dep": "09:18"
+    },
+    {
+     "station": "F001",
+     "arr": "10:06",
+     "dep": "10:09"
+    },
+    {
+     "station": "S0",
+     "arr": "10:30",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "V005->F001",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    },
+    {
+     "l": "F001->S0",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    }
+   ]
+  },
+  {
+   "trip_id": "R310_bwd_t13",
+   "route": "R310",
+   "direction": "-1",
+   "stops": [
+    {
+     "station": "V005",
+     "arr": null,
+     "dep": "09:36"
+    },
+    {
+     "station": "F001",
+     "arr": "10:24",
+     "dep": "10:27"
+    },
+    {
+     "station": "S0",
+     "arr": "10:48",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "V005->F001",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    },
+    {
+     "l": "F001->S0",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    }
+   ]
+  },
+  {
+   "trip_id": "R310_bwd_t14",
+   "route": "R310",
+   "direction": "-1",
+   "stops": [
+    {
+     "station": "V005",
+     "arr": null,
+     "dep": "09:54"
+    },
+    {
+     "station": "F001",
+     "arr": "10:42",
+     "dep": "10:45"
+    },
+    {
+     "station": "S0",
+     "arr": "11:06",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "V005->F001",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    },
+    {
+     "l": "F001->S0",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    }
+   ]
+  },
+  {
+   "trip_id": "R310_bwd_t15",
+   "route": "R310",
+   "direction": "-1",
+   "stops": [
+    {
+     "station": "V005",
+     "arr": null,
+     "dep": "10:12"
+    },
+    {
+     "station": "F001",
+     "arr": "11:00",
+     "dep": "11:03"
+    },
+    {
+     "station": "S0",
+     "arr": "11:24",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "V005->F001",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    },
+    {
+     "l": "F001->S0",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    }
+   ]
+  },
+  {
+   "trip_id": "R310_bwd_t16",
+   "route": "R310",
+   "direction": "-1",
+   "stops": [
+    {
+     "station": "V005",
+     "arr": null,
+     "dep": "10:30"
+    },
+    {
+     "station": "F001",
+     "arr": "11:18",
+     "dep": "11:21"
+    },
+    {
+     "station": "S0",
+     "arr": "11:42",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "V005->F001",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    },
+    {
+     "l": "F001->S0",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    }
+   ]
+  },
+  {
+   "trip_id": "R310_bwd_t17",
+   "route": "R310",
+   "direction": "-1",
+   "stops": [
+    {
+     "station": "V005",
+     "arr": null,
+     "dep": "10:48"
+    },
+    {
+     "station": "F001",
+     "arr": "11:36",
+     "dep": "11:39"
+    },
+    {
+     "station": "S0",
+     "arr": "12:00",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "V005->F001",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    },
+    {
+     "l": "F001->S0",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    }
+   ]
+  },
+  {
+   "trip_id": "R310_bwd_t18",
+   "route": "R310",
+   "direction": "-1",
+   "stops": [
+    {
+     "station": "V005",
+     "arr": null,
+     "dep": "11:06"
+    },
+    {
+     "station": "F001",
+     "arr": "11:54",
+     "dep": "11:57"
+    },
+    {
+     "station": "S0",
+     "arr": "12:18",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "V005->F001",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    },
+    {
+     "l": "F001->S0",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    }
+   ]
+  },
+  {
+   "trip_id": "R310_bwd_t19",
+   "route": "R310",
+   "direction": "-1",
+   "stops": [
+    {
+     "station": "V005",
+     "arr": null,
+     "dep": "11:24"
+    },
+    {
+     "station": "F001",
+     "arr": "12:12",
+     "dep": "12:15"
+    },
+    {
+     "station": "S0",
+     "arr": "12:36",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "V005->F001",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    },
+    {
+     "l": "F001->S0",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    }
+   ]
+  },
+  {
+   "trip_id": "R310_bwd_t20",
+   "route": "R310",
+   "direction": "-1",
+   "stops": [
+    {
+     "station": "V005",
+     "arr": null,
+     "dep": "11:42"
+    },
+    {
+     "station": "F001",
+     "arr": "12:30",
+     "dep": "12:33"
+    },
+    {
+     "station": "S0",
+     "arr": "12:54",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "V005->F001",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    },
+    {
+     "l": "F001->S0",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    }
+   ]
+  },
+  {
+   "trip_id": "R310_bwd_t21",
+   "route": "R310",
+   "direction": "-1",
+   "stops": [
+    {
+     "station": "V005",
+     "arr": null,
+     "dep": "12:00"
+    },
+    {
+     "station": "F001",
+     "arr": "12:48",
+     "dep": "12:51"
+    },
+    {
+     "station": "S0",
+     "arr": "13:12",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "V005->F001",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    },
+    {
+     "l": "F001->S0",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    }
+   ]
+  },
+  {
+   "trip_id": "R310_bwd_t22",
+   "route": "R310",
+   "direction": "-1",
+   "stops": [
+    {
+     "station": "V005",
+     "arr": null,
+     "dep": "12:18"
+    },
+    {
+     "station": "F001",
+     "arr": "13:06",
+     "dep": "13:09"
+    },
+    {
+     "station": "S0",
+     "arr": "13:30",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "V005->F001",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    },
+    {
+     "l": "F001->S0",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    }
+   ]
+  },
+  {
+   "trip_id": "R310_bwd_t23",
+   "route": "R310",
+   "direction": "-1",
+   "stops": [
+    {
+     "station": "V005",
+     "arr": null,
+     "dep": "12:36"
+    },
+    {
+     "station": "F001",
+     "arr": "13:24",
+     "dep": "13:27"
+    },
+    {
+     "station": "S0",
+     "arr": "13:48",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "V005->F001",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    },
+    {
+     "l": "F001->S0",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    }
+   ]
+  },
+  {
+   "trip_id": "R310_bwd_t24",
+   "route": "R310",
+   "direction": "-1",
+   "stops": [
+    {
+     "station": "V005",
+     "arr": null,
+     "dep": "12:54"
+    },
+    {
+     "station": "F001",
+     "arr": "13:42",
+     "dep": "13:45"
+    },
+    {
+     "station": "S0",
+     "arr": "14:06",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "V005->F001",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    },
+    {
+     "l": "F001->S0",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    }
+   ]
+  },
+  {
+   "trip_id": "R310_bwd_t25",
+   "route": "R310",
+   "direction": "-1",
+   "stops": [
+    {
+     "station": "V005",
+     "arr": null,
+     "dep": "13:12"
+    },
+    {
+     "station": "F001",
+     "arr": "14:00",
+     "dep": "14:03"
+    },
+    {
+     "station": "S0",
+     "arr": "14:24",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "V005->F001",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    },
+    {
+     "l": "F001->S0",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    }
+   ]
+  },
+  {
+   "trip_id": "R310_bwd_t26",
+   "route": "R310",
+   "direction": "-1",
+   "stops": [
+    {
+     "station": "V005",
+     "arr": null,
+     "dep": "13:30"
+    },
+    {
+     "station": "F001",
+     "arr": "14:18",
+     "dep": "14:21"
+    },
+    {
+     "station": "S0",
+     "arr": "14:42",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "V005->F001",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    },
+    {
+     "l": "F001->S0",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    }
+   ]
+  },
+  {
+   "trip_id": "R310_bwd_t27",
+   "route": "R310",
+   "direction": "-1",
+   "stops": [
+    {
+     "station": "V005",
+     "arr": null,
+     "dep": "13:48"
+    },
+    {
+     "station": "F001",
+     "arr": "14:36",
+     "dep": "14:39"
+    },
+    {
+     "station": "S0",
+     "arr": "15:00",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "V005->F001",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    },
+    {
+     "l": "F001->S0",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    }
+   ]
+  },
+  {
+   "trip_id": "R310_bwd_t28",
+   "route": "R310",
+   "direction": "-1",
+   "stops": [
+    {
+     "station": "V005",
+     "arr": null,
+     "dep": "14:06"
+    },
+    {
+     "station": "F001",
+     "arr": "14:54",
+     "dep": "14:57"
+    },
+    {
+     "station": "S0",
+     "arr": "15:18",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "V005->F001",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    },
+    {
+     "l": "F001->S0",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    }
+   ]
+  },
+  {
+   "trip_id": "R310_bwd_t29",
+   "route": "R310",
+   "direction": "-1",
+   "stops": [
+    {
+     "station": "V005",
+     "arr": null,
+     "dep": "14:24"
+    },
+    {
+     "station": "F001",
+     "arr": "15:12",
+     "dep": "15:15"
+    },
+    {
+     "station": "S0",
+     "arr": "15:36",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "V005->F001",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    },
+    {
+     "l": "F001->S0",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    }
+   ]
+  },
+  {
+   "trip_id": "R310_bwd_t30",
+   "route": "R310",
+   "direction": "-1",
+   "stops": [
+    {
+     "station": "V005",
+     "arr": null,
+     "dep": "14:42"
+    },
+    {
+     "station": "F001",
+     "arr": "15:30",
+     "dep": "15:33"
+    },
+    {
+     "station": "S0",
+     "arr": "15:54",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "V005->F001",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    },
+    {
+     "l": "F001->S0",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    }
+   ]
+  },
+  {
+   "trip_id": "R310_bwd_t31",
+   "route": "R310",
+   "direction": "-1",
+   "stops": [
+    {
+     "station": "V005",
+     "arr": null,
+     "dep": "15:00"
+    },
+    {
+     "station": "F001",
+     "arr": "15:48",
+     "dep": "15:51"
+    },
+    {
+     "station": "S0",
+     "arr": "16:12",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "V005->F001",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    },
+    {
+     "l": "F001->S0",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    }
+   ]
+  },
+  {
+   "trip_id": "R310_bwd_t32",
+   "route": "R310",
+   "direction": "-1",
+   "stops": [
+    {
+     "station": "V005",
+     "arr": null,
+     "dep": "15:18"
+    },
+    {
+     "station": "F001",
+     "arr": "16:06",
+     "dep": "16:09"
+    },
+    {
+     "station": "S0",
+     "arr": "16:30",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "V005->F001",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    },
+    {
+     "l": "F001->S0",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    }
+   ]
+  },
+  {
+   "trip_id": "R310_bwd_t33",
+   "route": "R310",
+   "direction": "-1",
+   "stops": [
+    {
+     "station": "V005",
+     "arr": null,
+     "dep": "15:36"
+    },
+    {
+     "station": "F001",
+     "arr": "16:24",
+     "dep": "16:27"
+    },
+    {
+     "station": "S0",
+     "arr": "16:48",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "V005->F001",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    },
+    {
+     "l": "F001->S0",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    }
+   ]
+  },
+  {
+   "trip_id": "R310_bwd_t34",
+   "route": "R310",
+   "direction": "-1",
+   "stops": [
+    {
+     "station": "V005",
+     "arr": null,
+     "dep": "15:54"
+    },
+    {
+     "station": "F001",
+     "arr": "16:42",
+     "dep": "16:45"
+    },
+    {
+     "station": "S0",
+     "arr": "17:06",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "V005->F001",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    },
+    {
+     "l": "F001->S0",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    }
+   ]
+  },
+  {
+   "trip_id": "R310_bwd_t35",
+   "route": "R310",
+   "direction": "-1",
+   "stops": [
+    {
+     "station": "V005",
+     "arr": null,
+     "dep": "16:12"
+    },
+    {
+     "station": "F001",
+     "arr": "17:00",
+     "dep": "17:03"
+    },
+    {
+     "station": "S0",
+     "arr": "17:24",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "V005->F001",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    },
+    {
+     "l": "F001->S0",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    }
+   ]
+  },
+  {
+   "trip_id": "R310_bwd_t36",
+   "route": "R310",
+   "direction": "-1",
+   "stops": [
+    {
+     "station": "V005",
+     "arr": null,
+     "dep": "16:30"
+    },
+    {
+     "station": "F001",
+     "arr": "17:18",
+     "dep": "17:21"
+    },
+    {
+     "station": "S0",
+     "arr": "17:42",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "V005->F001",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    },
+    {
+     "l": "F001->S0",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    }
+   ]
+  },
+  {
+   "trip_id": "R310_bwd_t37",
+   "route": "R310",
+   "direction": "-1",
+   "stops": [
+    {
+     "station": "V005",
+     "arr": null,
+     "dep": "16:48"
+    },
+    {
+     "station": "F001",
+     "arr": "17:36",
+     "dep": "17:39"
+    },
+    {
+     "station": "S0",
+     "arr": "18:00",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "V005->F001",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    },
+    {
+     "l": "F001->S0",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    }
+   ]
+  },
+  {
+   "trip_id": "R310_bwd_t38",
+   "route": "R310",
+   "direction": "-1",
+   "stops": [
+    {
+     "station": "V005",
+     "arr": null,
+     "dep": "17:06"
+    },
+    {
+     "station": "F001",
+     "arr": "17:54",
+     "dep": "17:57"
+    },
+    {
+     "station": "S0",
+     "arr": "18:18",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "V005->F001",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    },
+    {
+     "l": "F001->S0",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    }
+   ]
+  },
+  {
+   "trip_id": "R310_bwd_t39",
+   "route": "R310",
+   "direction": "-1",
+   "stops": [
+    {
+     "station": "V005",
+     "arr": null,
+     "dep": "17:24"
+    },
+    {
+     "station": "F001",
+     "arr": "18:12",
+     "dep": "18:15"
+    },
+    {
+     "station": "S0",
+     "arr": "18:36",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "V005->F001",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    },
+    {
+     "l": "F001->S0",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    }
+   ]
+  },
+  {
+   "trip_id": "R310_bwd_t40",
+   "route": "R310",
+   "direction": "-1",
+   "stops": [
+    {
+     "station": "V005",
+     "arr": null,
+     "dep": "17:42"
+    },
+    {
+     "station": "F001",
+     "arr": "18:30",
+     "dep": "18:33"
+    },
+    {
+     "station": "S0",
+     "arr": "18:54",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "V005->F001",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    },
+    {
+     "l": "F001->S0",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    }
+   ]
+  },
+  {
+   "trip_id": "R310_bwd_t41",
+   "route": "R310",
+   "direction": "-1",
+   "stops": [
+    {
+     "station": "V005",
+     "arr": null,
+     "dep": "18:00"
+    },
+    {
+     "station": "F001",
+     "arr": "18:48",
+     "dep": "18:51"
+    },
+    {
+     "station": "S0",
+     "arr": "19:12",
+     "dep": null
+    }
+   ],
+   "cap_r_passenger": 25,
+   "segments": [
+    {
+     "l": "V005->F001",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    },
+    {
+     "l": "F001->S0",
+     "residual_cargo_kg": 18.0,
+     "drone_slots": 4
+    }
+   ]
+  }
+ ]
+}

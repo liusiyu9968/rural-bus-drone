@@ -1,0 +1,87 @@
+{
+ "meta": {
+  "instance": "case_shuyang",
+  "note": "G0全覆盖;低成本高服务损失(校准)",
+  "N_aux_max": 6
+ },
+ "routes": [
+  {
+   "route_id": "g1",
+   "villages": [
+    "F002",
+    "F003",
+    "F004",
+    "F005"
+   ],
+   "cost_aux": 210.0,
+   "loss_aux": 12.8
+  },
+  {
+   "route_id": "g2",
+   "villages": [
+    "F006",
+    "F007",
+    "C_dying",
+    "C_shahe"
+   ],
+   "cost_aux": 210.0,
+   "loss_aux": 12.8
+  },
+  {
+   "route_id": "g3",
+   "villages": [
+    "C_gaozh",
+    "C_yisen",
+    "C_huaxi",
+    "C_jinxin"
+   ],
+   "cost_aux": 210.0,
+   "loss_aux": 12.8
+  },
+  {
+   "route_id": "g4",
+   "villages": [
+    "C_zhaxia",
+    "C_miaotou",
+    "C_dongliu",
+    "C_tongyang"
+   ],
+   "cost_aux": 210.0,
+   "loss_aux": 12.8
+  },
+  {
+   "route_id": "g5",
+   "villages": [
+    "C_yeyu",
+    "V003"
+   ],
+   "cost_aux": 120.0,
+   "loss_aux": 6.4
+  },
+  {
+   "route_id": "g_all",
+   "villages": [
+    "F002",
+    "F003",
+    "F004",
+    "F005",
+    "F006",
+    "F007",
+    "C_dying",
+    "C_shahe",
+    "C_gaozh",
+    "C_yisen",
+    "C_huaxi",
+    "C_jinxin",
+    "C_zhaxia",
+    "C_miaotou",
+    "C_dongliu",
+    "C_tongyang",
+    "C_yeyu",
+    "V003"
+   ],
+   "cost_aux": 870.0,
+   "loss_aux": 57.6
+  }
+ ]
+}
