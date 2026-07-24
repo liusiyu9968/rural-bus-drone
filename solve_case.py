@@ -57,7 +57,8 @@ def build_col(k,sL,tL,seq,sR):
     for i in seq:
         arr_i=t+dd[prev][i]/v
         e_i=m(dem[i]["e_i"]);l_i=m(dem[i]["l_i"]);xb=dem[i]["xi_bar"];rd=m(dem[i]["r_d"])
-        srv=max(e_i,rd,arr_i);hov.append(max(0.0,e_i-arr_i))
+        ra_i=m(dem[i]["r_a"]) if dem[i].get("q_a",0)>1e-9 else 0.0
+        sready=max(e_i,ra_i);srv=max(sready,rd,arr_i);hov.append(max(0.0,e_i-arr_i))
         if srv>l_i+xb:return None
         tsrv[i]=srv;Ld=Ld-dem[i]["q_d"]+dem[i]["q_u"]+dem[i]["q_a"]
         if Ld<-1e-6 or Ld>p["payload_max_kg"]+1e-6:return None
@@ -89,7 +90,7 @@ print("枚举原始任务列: %d"%len(cols))
 def cfe(c):p=dpar(c["k"]);return p["cost_fly_km"]*c["D"]+p["cost_energy_wh"]*c["E"]
 def lk(c):return sum(c["xi"].values())
 grp=defaultdict(list)
-for c in cols:grp[(c["k"],c["sL"],c["sR"],frozenset(c["seq"]))].append(c)
+for c in cols:grp[(c["k"],c["sL"],round(c["tL"],1),c["sR"],round(c["tR"],1),frozenset(c["seq"]))].append(c)
 pruned=[]
 for g in grp.values():
     keep=[]

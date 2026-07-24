@@ -29,9 +29,7 @@ All experiments reported in the paper can be reproduced from the materials in th
 ├── data_case/                  ← Shuyang case (18 customers, WGS84 coords)
 │
 ├── — Variant instances (Section 5, capacity-fidelity ablations) —
-├── data_cargo_tight/           ← Q̄ = 25 kg stress variant
-├── data_cargo_ms/              ← multi-section Q̄ = 18 kg stress variant
-├── data_slot_tight/            ← H̄ = 1 drone-slot stress variant
+├── data_m50_qtight/            ← M50 tight-capacity variant (M1/M2 ablation instances)
 ├── data_sparse/                ← sparse long-range light-load variant (K1 value)
 ├── data_dispersed/             ← high-dispersion boundary variant
 │
@@ -80,14 +78,14 @@ All experiments reported in the paper can be reproduced from the materials in th
 ├── gen_multi.py                ← generate multi-instance replication sets (_m0…_m4)
 ├── gen_case_nodes.py           ← build Shuyang node set from flower-hub coordinates
 ├── gen_case.py                 ← generate data_case/
-├── gen_variant.py              ← generate cargo_tight/cargo_ms/slot_tight/sparse/dispersed
+├── gen_variant.py              ← generate sparse/dispersed variant instances
 ├── gen_columns.py              ← enumerate and prune task columns for XS8
 ├── gen_case_plans.py           ← GIS plan details for Fig. 6
 │
 ├── — Case analysis scripts —
 ├── solve_case.py               ← solve data_case/ (standalone CLI)
 ├── ablation_M.py               ← capability-enhancing ablations M4/M6/M7/M8/M9 (Table 4)
-├── plan_validate_M.py          ← capacity-fidelity ablations M1/M2/M3 (Section 5.2.2)
+├── ablation_dims.py            ← capacity-fidelity ablations M1/M2/M3 (Fig. 8, §5.2.2)
 ├── sensitivity_T.py            ← threshold / parameter sensitivity (Fig. 9)
 │
 ├── — Plotting —
@@ -227,8 +225,7 @@ python plot_ablation_M.py       # → fig_ablation_capability.pdf (Fig. 7)
 ### Section 5.2 — Capacity-fidelity ablations (Fig. 8)
 
 ```bash
-python plan_validate_M.py       # → data_cargo_tight/plan_validate_result.json,
-                                 #   data_cargo_ms/..., data_slot_tight/...
+python ablation_dims.py         # → ablation_dims_result.json
 python plot_ablation_dims.py    # → fig_ablation_capacity_heat.pdf (Fig. 8)
 ```
 
@@ -291,6 +288,7 @@ All result JSON files are included. To verify or extend results, re-run the scri
 | `data_case/case_v4_result.json` | Fig. 3, Table 3, §5.1 case frontier |
 | `data_case/ablation_M_result.json` | Table 4, Fig. 7 mechanism ablations |
 | `data_case/sensitivity_T_result.json` | Fig. 9 threshold analysis |
+| `ablation_dims_result.json` | Fig. 8 capacity-fidelity heat map (M1/M2/M3, data_m50) |
 | `data_s30_multi_result.json` | Fig. 5 multi-instance S30 robustness |
 | `data_m50_multi_result.json` | Fig. 5 multi-instance M50 robustness |
 | `data_l100_multi_result.json` | Fig. 5 multi-instance L100 robustness |

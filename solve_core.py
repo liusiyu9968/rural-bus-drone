@@ -108,7 +108,7 @@ def run(dirname, ABL=None, npts=13, verbose=True, tl=120):
     def cfe(c):p=dpar(c["k"]);return p["cost_fly_km"]*c["D"]+p["cost_energy_wh"]*c["E"]
     def lk(c):return sum(c["xi"].values())
     grp=defaultdict(list)
-    for c in cols:grp[(c["k"],c["sL"],c["sR"],frozenset(c["seq"]))].append(c)
+    for c in cols:grp[(c["k"],c["sL"],round(c["tL"],1),c["sR"],round(c["tR"],1),frozenset(c["seq"]))].append(c)
     pruned=[]
     for g in grp.values():
         keep=[]

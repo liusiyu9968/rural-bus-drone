@@ -137,3 +137,15 @@ for si, seed in enumerate(SEEDS):
 
 # ---------- 最终汇总 + 写盘 ----------
 _save(P, DIR, BUDGET, SEEDS, ctx, raw, ALGOS, t_all, partial=False)
+
+# ---------- 构建 union 参考前沿(所有方法 × 所有 seed 的可行解取非支配) ----------
+all_pts = []
+for name, _ in ALGOS:
+    for r in raw[name]:
+        all_pts.extend(r.get("front", []))
+ref_front = ab_common._nd(all_pts)
+ref_path = os.path.join(os.path.dirname(__file__), DIR, "reference_front.json")
+json.dump({"front": ref_front, "n_pts": len(ref_front),
+           "source": "union of all methods and runs"},
+          open(ref_path, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+print("参考前沿已存 %s (%d 非支配点)" % (ref_path, len(ref_front)), flush=True)

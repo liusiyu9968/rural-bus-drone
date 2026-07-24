@@ -58,10 +58,16 @@ class Ctx:
             self.ideal = (min(f for f, _ in self.exact_front),
                           min(f for _, f in self.exact_front))
         else:
-            # 无精确前沿(大规模): 用本文 fixopt 前沿作 IGD 参考 + 理想点
+            # 无精确前沿(大规模): 优先用 union 参考前沿, 否则 fallback 到 fixopt 前沿
             self.ideal = None
+            pr = os.path.join(self.dirname, "reference_front.json")
             pf = os.path.join(self.dirname, "moead_fixopt_result.json")
-            if os.path.exists(pf):
+            if os.path.exists(pr):
+                d = json.load(open(pr, encoding="utf-8"))
+                fr = _nd([(f1, f2) for f1, f2 in d["front"]])
+                self.exact_front = fr
+                self.ideal = (min(f for f, _ in fr), min(f for _, f in fr))
+            elif os.path.exists(pf):
                 d = json.load(open(pf, encoding="utf-8"))
                 fr = _nd([(f1, f2) for f1, f2 in d["pareto"]])
                 self.exact_front = fr
