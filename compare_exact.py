@@ -75,6 +75,7 @@ print("启发式前沿     HV = %.1f  (HV比 = %.1f%%)"%(hv_he, hv_he/hv_ex*100 
 print("IGD(启发式→精确) = %.4f  (越小越好, <0.05为优)"%igd(heur_front,exact_front))
 
 json.dump({"instance":DIR,"eps_exact":exact,"heur":heur,
+           "R_enum":out.get("R_enum"),"R_feasible":out.get("R_feasible"),
            "hv_exact":round(hv_ex,1),"hv_heur":round(hv_he,1),
            "hv_ratio_pct":round(hv_he/hv_ex*100,1) if hv_ex else 0,
            "igd":round(igd(heur_front,exact_front),4),

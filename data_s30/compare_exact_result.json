@@ -263,5 +263,6 @@
  "perpoint_gap_mean": -0.0834,
  "perpoint_gap_max": 0.0008,
  "perpoint_gap_min": -0.3779,
- "total_time_s": 3.56
+ "total_time_s": 3.56,
+ "R_enum": 8556
 }
